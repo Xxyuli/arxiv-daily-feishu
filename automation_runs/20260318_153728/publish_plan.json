@@ -1,0 +1,12 @@
+{
+  "source_doc_url": "https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib?from=from_copylink",
+  "source_doc_token": "QkFKdODeuoBqqhx1RCuchwaWnib",
+  "source_wiki_token": null,
+  "target_title": "2026-03-18",
+  "payload_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260318_153728/feishu_payload.json",
+  "notes": [
+    "Use Feishu MCP to locate the parent folder from source_doc_url.",
+    "Create a new sibling document with target_title.",
+    "Upload images for blocks containing source_path before binding image blocks."
+  ]
+}
