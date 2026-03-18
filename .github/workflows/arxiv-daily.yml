@@ -79,7 +79,7 @@ jobs:
 
       - name: Install Feishu-MCP dependencies
         working-directory: Feishu-MCP
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Prepare automation-state workspace
         env:
@@ -138,6 +138,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          if [ ! -d automation-state ]; then
+            echo "automation-state directory does not exist; skipping persistence."
+            exit 0
+          fi
           cd automation-state
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
