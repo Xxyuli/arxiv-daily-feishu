@@ -57,6 +57,23 @@ function parseArgs(argv: string[]): Record<string, string> {
   return args;
 }
 
+function extractDocToken(url: string): string | null {
+  const docxMatch = url.match(/\/docx\/([A-Za-z0-9_-]+)/i);
+  if (docxMatch) {
+    return docxMatch[1];
+  }
+  const docsMatch = url.match(/\/docs\/([A-Za-z0-9_-]+)/i);
+  if (docsMatch) {
+    return docsMatch[1];
+  }
+  return null;
+}
+
+function buildDocUrl(sourceDocUrl: string, documentId: string): string {
+  const url = new URL(sourceDocUrl);
+  return `${url.origin}/docx/${documentId}`;
+}
+
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -76,6 +93,33 @@ async function withRetry<T>(fn: () => Promise<T>): Promise<T> {
     }
   }
   throw lastError;
+}
+
+function normalizeSourceDocUrl(sourceDocUrl: string, documentId: string): string {
+  if (sourceDocUrl.includes('/docx/') || sourceDocUrl.includes('/docs/')) {
+    return buildDocUrl(sourceDocUrl, documentId);
+  }
+  return sourceDocUrl;
+}
+
+function buildDocxAppendContent(payload: { title: string; content: PayloadBlock[] }, title: string): PayloadBlock[] {
+  const trimmedContent = [...payload.content];
+  if (trimmedContent[0]?.tag === 'header') {
+    trimmedContent.shift();
+  }
+  if (trimmedContent[0]?.tag === 'divider') {
+    trimmedContent.shift();
+  }
+
+  const content: PayloadBlock[] = [
+    { tag: 'divider' },
+    {
+      tag: 'heading',
+      style: 'heading_1',
+      text: { content: title, link: null },
+    },
+  ];
+  return content.concat(trimmedContent);
 }
 
 async function main(): Promise<void> {
@@ -138,16 +182,47 @@ async function main(): Promise<void> {
   }
 
   const sourceInfo = await withRetry(() => api.getDocumentInfo(sourceDocUrl, sourceDocUrl.includes('/wiki/') ? 'wiki' : undefined));
-  if (sourceInfo?._type !== 'wiki') {
-    throw new Error('Auto publish currently supports wiki anchor URLs only.');
-  }
+  let documentId: string;
+  let resultUrl: string;
+  let resultTitle: string;
+  let sourceContext: Record<string, unknown>;
+  let appendContent = payload.content;
 
-  const nodeResponse = await withRetry(() => api.createWikiSpaceNode(sourceInfo.space_id, title, sourceInfo.node_token));
-  const node = nodeResponse.node || nodeResponse;
-  const documentId = node.obj_token;
+  if (sourceInfo?._type === 'wiki') {
+    const nodeResponse = await withRetry(() => api.createWikiSpaceNode(sourceInfo.space_id, title, sourceInfo.node_token));
+    const node = nodeResponse.node || nodeResponse;
+    documentId = node.obj_token;
+    resultUrl = `${new URL(sourceDocUrl).origin}/wiki/${node.node_token}`;
+    resultTitle = node.title || title;
+    sourceContext = {
+      source_node_token: sourceInfo.node_token,
+      source_space_id: sourceInfo.space_id,
+      node_token: node.node_token,
+    };
+  } else if (sourceInfo?._type === 'document') {
+    documentId = sourceInfo.document?.document_id || sourceInfo.document_id || extractDocToken(sourceDocUrl);
+    if (!documentId) {
+      throw new Error('Unable to resolve target document_id for docx append publish.');
+    }
+    resultUrl = normalizeSourceDocUrl(sourceDocUrl, documentId);
+    resultTitle = sourceInfo.document?.title || sourceInfo.title || title;
+    appendContent = buildDocxAppendContent(payload, title);
+    sourceContext = {
+      source_document_id: documentId,
+      publish_mode: 'append_to_document',
+    };
+  } else {
+    throw new Error('Auto publish currently supports wiki or docx anchor URLs only.');
+  }
 
   let index = 0;
   let pending: any[] = [];
+  const existingBlocks = await withRetry(() => api.getDocumentBlocks(documentId));
+  const rootBlock = Array.isArray(existingBlocks)
+    ? existingBlocks.find((block: any) => String(block?.block_id || '') === documentId)
+    : null;
+  index = Array.isArray(rootBlock?.children) ? rootBlock.children.length : 0;
+  const startIndex = index;
 
   async function flushPending(): Promise<void> {
     if (pending.length === 0) {
@@ -160,8 +235,12 @@ async function main(): Promise<void> {
     await sleep(500);
   }
 
-  for (const item of payload.content) {
+  for (const item of appendContent) {
     if (item.tag === 'divider') {
+      pending.push(createText('----------------------------------------'));
+      if (pending.length >= 20) {
+        await flushPending();
+      }
       continue;
     }
 
@@ -193,12 +272,12 @@ async function main(): Promise<void> {
   const result = {
     ok: true,
     source_doc_url: sourceDocUrl,
-    source_node_token: sourceInfo.node_token,
-    title: node.title || title,
-    node_token: node.node_token,
+    title: resultTitle,
     document_id: documentId,
-    url: 'https://ea8i4r4rkr.feishu.cn/wiki/' + node.node_token,
+    url: resultUrl,
     block_count: Array.isArray(blocks) ? blocks.length : null,
+    appended_from_index: startIndex,
+    ...sourceContext,
   };
 
   fs.writeFileSync(resultPath, JSON.stringify(result, null, 2), 'utf8');

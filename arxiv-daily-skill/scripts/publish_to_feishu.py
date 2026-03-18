@@ -50,7 +50,7 @@ def resolve_feishu_mcp_root() -> Path | None:
 
 
 def can_auto_publish(url: str) -> bool:
-    return extract_wiki_token(url) is not None
+    return extract_wiki_token(url) is not None or extract_doc_token(url) is not None
 
 
 def _run_node_bridge(script_name: str, args: list[str]) -> subprocess.CompletedProcess[str]:
@@ -78,7 +78,7 @@ def _run_node_bridge(script_name: str, args: list[str]) -> subprocess.CompletedP
 
 def check_local_auth(source_doc_url: str, open_browser: bool = False) -> dict:
     if not can_auto_publish(source_doc_url):
-        return {"status": "skipped", "reason": "auth preflight currently supports wiki anchor URLs only"}
+        return {"status": "skipped", "reason": "auth preflight currently supports wiki/docx anchor URLs only"}
 
     bridge_args = ["--source-doc-url", source_doc_url]
     if open_browser:
@@ -106,10 +106,16 @@ def build_publish_plan(manifest: RunManifest, payload_path: Path) -> dict:
         "Create a new sibling document with target_title.",
         "Upload images for blocks containing source_path before binding image blocks.",
     ]
-    if can_auto_publish(manifest.request.feishu_doc_url):
+    if extract_wiki_token(manifest.request.feishu_doc_url):
         notes = [
             "Auto-publish is supported for wiki anchor URLs through the local Feishu-MCP bridge.",
             "A new child document will be created below the wiki node referenced by source_doc_url.",
+            "Images from source_path will be uploaded and bound automatically.",
+        ]
+    elif extract_doc_token(manifest.request.feishu_doc_url):
+        notes = [
+            "Auto-publish is supported for docx/docs anchor URLs through the local Feishu-MCP bridge.",
+            "The bridge will try to locate the source document's parent folder and create a sibling document there.",
             "Images from source_path will be uploaded and bound automatically.",
         ]
     return {
@@ -160,7 +166,7 @@ def publish_via_local_bridge(manifest: RunManifest, payload_path: Path, output_d
         return {"status": "skipped", "reason": "ARXIV_DAILY_SKIP_FEISHU_PUBLISH is enabled"}
 
     if not can_auto_publish(manifest.request.feishu_doc_url):
-        return {"status": "skipped", "reason": "auto publish currently supports wiki anchor URLs only"}
+        return {"status": "skipped", "reason": "auto publish currently supports wiki/docx anchor URLs only"}
 
     result_path = output_dir / "feishu_publish_result.json"
     completed = _run_node_bridge(

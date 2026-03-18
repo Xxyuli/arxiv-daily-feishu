@@ -27,14 +27,14 @@ class PublishToFeishuTests(unittest.TestCase):
                 "https://example.feishu.cn/wiki/L578w46ZbiDckMkc8lIccpLHnVc"
             )
         )
-        self.assertFalse(
+        self.assertTrue(
             publish_to_feishu.can_auto_publish(
                 "https://example.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib"
             )
         )
 
-    def test_check_local_auth_skips_non_wiki_anchor(self):
-        result = publish_to_feishu.check_local_auth("https://example.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib")
+    def test_check_local_auth_skips_non_feishu_anchor(self):
+        result = publish_to_feishu.check_local_auth("https://example.com/not-feishu")
         self.assertEqual(result["status"], "skipped")
 
     def test_resolve_feishu_mcp_root_prefers_env_override(self):
@@ -53,6 +53,30 @@ class PublishToFeishuTests(unittest.TestCase):
             1,
         )
         self.assertEqual(detail, "tenant needs edit permission | code=131006 | status=error")
+
+    def test_build_publish_plan_marks_docx_as_sibling_style_publish(self):
+        from models import DateRange, RunManifest, RunRequest, TopicSpec
+
+        request = RunRequest(
+            feishu_doc_url="https://example.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib",
+            topic_raw="vla",
+            date=None,
+            last_n_days=None,
+            max_papers=1,
+            categories=["cs.CV"],
+            default_keywords=["vla"],
+            output_root="/tmp",
+        )
+        manifest = RunManifest(
+            run_id="run-1",
+            title="2026-03-19",
+            request=request,
+            topic=TopicSpec(raw="vla", keywords=["vla"], slug="vla"),
+            date_range=DateRange(start="2026-03-19", end="2026-03-19", mode="today_visible"),
+        )
+        plan = publish_to_feishu.build_publish_plan(manifest, Path("/tmp/payload.json"))
+        self.assertEqual(plan["source_doc_token"], "QkFKdODeuoBqqhx1RCuchwaWnib")
+        self.assertIn("docx/docs anchor URLs", plan["notes"][0])
 
 
 if __name__ == "__main__":
