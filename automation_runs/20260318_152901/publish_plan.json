@@ -1,0 +1,12 @@
+{
+  "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/L578w46ZbiDckMkc8lIccpLHnVc",
+  "source_doc_token": null,
+  "source_wiki_token": "L578w46ZbiDckMkc8lIccpLHnVc",
+  "target_title": "2026-03-18",
+  "payload_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260318_152901/feishu_payload.json",
+  "notes": [
+    "Auto-publish is supported for wiki anchor URLs through the local Feishu-MCP bridge.",
+    "A new child document will be created below the wiki node referenced by source_doc_url.",
+    "Images from source_path will be uploaded and bound automatically."
+  ]
+}
