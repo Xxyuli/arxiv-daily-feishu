@@ -1,44 +1,139 @@
 # arxiv-daily-feishu
 
-GitHub Actions deployment repo for the `arxiv-daily` workflow.
+`arxiv-daily-feishu` is the GitHub Actions deployment repo for the `arxiv-daily` workflow.
 
-This repo packages the existing local pipeline into a cloud-run layout without breaking the current local Codex skill workflow.
+It keeps the original local Codex skill untouched and adds a cloud execution path for:
+
+- querying the latest visible arXiv papers by topic
+- downloading PDFs and extracting images
+- analyzing papers with DeepSeek
+- optionally importing PDFs into Zotero via Jianguoyun
+- publishing the daily report to Feishu
+
+## What This Repo Changes
+
+- This repo is for GitHub Actions deployment only.
+- The original local repos and the installed local Codex skill are not the runtime target here.
+- The workflow runs daily at **10:00 Beijing / Hong Kong time**.
+- If there are **no new papers**, the workflow exits early and does not generate an empty report.
+
+## Runtime Behavior
+
+The workflow entry is:
+
+- [.github/workflows/arxiv-daily.yml](.github/workflows/arxiv-daily.yml)
+
+Default behavior:
+
+- query arXiv RSS using the configured categories and keywords
+- skip already processed daily papers using the persisted `automation-state` branch
+- download PDFs, extract assets, analyze papers, and publish the report
+- write lightweight run state back to `automation-state`
+
+Feishu publishing behavior depends on the anchor URL:
+
+- `wiki` URL: create a child wiki document
+- `docx/docs` URL: append a new dated section to the existing document
+
+For `docx/docs`, the workflow **appends after the existing content**. It does not overwrite the document.
 
 ## Repository Layout
 
-- `arxiv-daily-skill/`
+- [arxiv-daily-skill](arxiv-daily-skill)
   - main Python pipeline
-- `Feishu-MCP/`
+- [Feishu-MCP](Feishu-MCP)
   - Feishu document bridge used by the publish step
-- `codex-zotero-jianguoyun-skill-main/`
+- [codex-zotero-jianguoyun-skill-main](codex-zotero-jianguoyun-skill-main)
   - Zotero + Jianguoyun helper scripts
-- `.github/workflows/arxiv-daily.yml`
-  - manual GitHub Actions entrypoint for the cloud migration
-- `docs/github-actions-migration.md`
-  - setup, secrets, and rollout notes
+- [.github/workflows/arxiv-daily.yml](.github/workflows/arxiv-daily.yml)
+  - GitHub Actions workflow
+- [docs/github-actions-migration.md](docs/github-actions-migration.md)
+  - deployment notes
 
-## What This Repo Is For
+## Deployment
 
-- run `arxiv-daily` from GitHub Actions
-- publish reports to Feishu with tenant auth
-- keep daily dedupe state in a dedicated `automation-state` branch
-- preserve the existing local workflow for manual runs and debugging
+1. Create a private GitHub repository and push this repo.
+2. Add the required GitHub Actions secrets:
+   - `ARXIV_DAILY_FEISHU_DOC_URL`
+   - `DEEPSEEK_API_KEY`
+   - `ZOTERO_API_KEY`
+   - `ZOTERO_USER_ID`
+   - `JIANGUOYUN_WEBDAV_URL`
+   - `JIANGUOYUN_WEBDAV_USER`
+   - `JIANGUOYUN_WEBDAV_PASSWORD`
+   - `FEISHU_APP_ID`
+   - `FEISHU_APP_SECRET`
+   - optional: `ARXIV_DAILY_CONTACT_EMAIL`
+3. Confirm the Feishu app has permission to write to the target resource.
+4. Run the workflow manually once for smoke testing.
+5. After the smoke test passes, keep using the built-in daily schedule or trigger manually when needed.
 
-## First Rollout
+## Manual Smoke Test
 
-1. Push this repository.
-2. Add the required GitHub Actions secrets listed in [docs/github-actions-migration.md](docs/github-actions-migration.md).
-3. Run the `arxiv-daily` workflow manually with:
-   - `max_papers = 1`
-   - `skip_zotero = true`
-4. Confirm:
-   - the Feishu document is created successfully
-   - the `automation-state` branch is created and updated
-5. Re-run without `skip_zotero`.
-6. Only then enable a schedule.
+Use the workflow dispatch inputs:
+
+- `max_papers = 1`
+- `skip_zotero = true`
+- `include_processed = false`
+
+This is the fastest way to validate:
+
+- dependency installation
+- DeepSeek connectivity
+- Feishu publishing
+- `automation-state` persistence
+
+## Daily Schedule
+
+The workflow is already configured to run every day at **10:00 Beijing / Hong Kong time**.
+
+Cron in UTC:
+
+- `0 2 * * *`
+
+If you want to change the schedule later, edit:
+
+- [.github/workflows/arxiv-daily.yml](.github/workflows/arxiv-daily.yml)
+
+## Where To Change Things
+
+Prompt template:
+
+- [default_prompt.md](arxiv-daily-skill/references/default_prompt.md)
+
+Feishu report rendering and document block structure:
+
+- [report_renderer.py](arxiv-daily-skill/scripts/report_renderer.py)
+
+Feishu publish behavior:
+
+- [publish_to_feishu.py](arxiv-daily-skill/scripts/publish_to_feishu.py)
+- [feishu_local_publish.ts](arxiv-daily-skill/scripts/feishu_local_publish.ts)
+
+Default keywords, categories, runtime env, and schedule:
+
+- [.github/workflows/arxiv-daily.yml](.github/workflows/arxiv-daily.yml)
+
+Zotero import bridge:
+
+- [zotero_attach_pdf.py](codex-zotero-jianguoyun-skill-main/scripts/zotero_attach_pdf.py)
+
+## State Persistence
+
+Processed runs are persisted to the `automation-state` branch.
+
+That branch stores lightweight outputs such as:
+
+- `manifest.json`
+- `report.md`
+- `feishu_payload.json`
+- `feishu_publish_result.json`
+
+Large binaries are pruned before the branch is updated.
 
 ## Notes
 
-- The workflow is manual-only on first commit.
-- The cloud path uses Feishu `tenant` auth, not local `user` auth.
-- The local Codex skill remains the source for interactive use.
+- This repo is the cloud deployment path.
+- The original local Codex skill remains available for local interactive use.
+- `tenant` auth is used in GitHub Actions.
+- For `docx/docs` anchors, publishing means append-to-document, not create-a-new-document.

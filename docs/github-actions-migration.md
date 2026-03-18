@@ -24,6 +24,8 @@ Optional:
 - `Feishu-MCP` is executed inside the GitHub runner, not on your local machine.
 - Feishu uses `tenant` auth in CI.
 - daily dedupe state is persisted in the `automation-state` branch.
+- the workflow is scheduled to run every day at `10:00` Beijing / Hong Kong time
+- when no new papers are found, the workflow exits early and does not generate an empty report
 
 ## First Validation
 
@@ -36,7 +38,7 @@ After Feishu publishing succeeds:
 
 1. run again with `skip_zotero = false`
 2. inspect Zotero import results
-3. enable schedule later if desired
+3. keep the scheduled run enabled
 
 ## State Persistence
 
@@ -54,20 +56,47 @@ The workflow removes large binaries before pushing state:
 
 ## Feishu Requirements
 
-The target wiki or folder must grant edit permission to the Feishu app used by:
+The publish path depends on the anchor URL:
+
+- `wiki` URL: create a child wiki document
+- `docx/docs` URL: append a dated section into the existing document
+
+The app used by CI is:
 
 - `FEISHU_APP_ID`
 - `FEISHU_APP_SECRET`
 
-If the app can read but cannot create child docs, the publish step will fail.
+For `wiki` targets, the app must be able to create child docs.
 
-## Schedule Recommendation
+For `docx/docs` targets, the app must be able to append blocks into the existing document.
 
-Do not enable cron until manual runs are stable.
+For `docx/docs`, the workflow appends after the current content and does not overwrite the document.
 
-Suggested production schedule later:
+## Current Schedule
 
-- weekdays only
-- 2 evening runs in Hong Kong time
+UTC cron:
 
-This matches the current `today visible` RSS logic and gives room for delayed arXiv updates.
+- `0 2 * * *`
+
+Equivalent local time:
+
+- `10:00` Beijing / Hong Kong time every day
+
+## Main Change Points
+
+Prompt template:
+
+- [arxiv-daily-skill/references/default_prompt.md](../arxiv-daily-skill/references/default_prompt.md)
+
+Feishu report rendering:
+
+- [arxiv-daily-skill/scripts/report_renderer.py](../arxiv-daily-skill/scripts/report_renderer.py)
+
+Feishu publishing behavior:
+
+- [arxiv-daily-skill/scripts/publish_to_feishu.py](../arxiv-daily-skill/scripts/publish_to_feishu.py)
+- [arxiv-daily-skill/scripts/feishu_local_publish.ts](../arxiv-daily-skill/scripts/feishu_local_publish.ts)
+
+Workflow env and schedule:
+
+- [.github/workflows/arxiv-daily.yml](../.github/workflows/arxiv-daily.yml)

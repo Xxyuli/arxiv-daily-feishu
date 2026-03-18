@@ -4,19 +4,21 @@ on:
   workflow_dispatch:
     inputs:
       max_papers:
-        description: Optional max papers for a lightweight run
+        description: Optional max papers override
         required: false
-        default: "1"
+        default: ""
       skip_zotero:
         description: Skip Zotero import
         required: false
         type: boolean
-        default: true
+        default: false
       include_processed:
         description: Reprocess already handled daily papers
         required: false
         type: boolean
         default: false
+  schedule:
+    - cron: "0 2 * * *"
 
 permissions:
   contents: write
@@ -113,13 +115,13 @@ jobs:
         run: |
           set -euo pipefail
           args=()
-          if [ -n "${{ inputs.max_papers }}" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.max_papers }}" ]; then
             args+=(--max-papers "${{ inputs.max_papers }}")
           fi
-          if [ "${{ inputs.skip_zotero }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.skip_zotero }}" = "true" ]; then
             args+=(--skip-zotero)
           fi
-          if [ "${{ inputs.include_processed }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.include_processed }}" = "true" ]; then
             args+=(--include-processed)
           fi
           python arxiv-daily-skill/scripts/run_arxiv_daily.py "${args[@]}"
