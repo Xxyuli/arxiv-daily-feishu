@@ -126,6 +126,35 @@ def save_publish_plan(plan: dict, path: Path) -> None:
     path.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def _extract_bridge_error_detail(stderr: str, stdout: str, returncode: int) -> str:
+    for raw in (stderr, stdout):
+        candidate = raw.strip()
+        if not candidate:
+            continue
+        for line in reversed(candidate.splitlines()):
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                payload = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(payload, dict):
+                message = payload.get("message") or payload.get("err")
+                code = payload.get("code")
+                status = payload.get("status")
+                parts = [str(message)] if message else []
+                if code is not None:
+                    parts.append(f"code={code}")
+                if status is not None:
+                    parts.append(f"status={status}")
+                if parts:
+                    return " | ".join(parts)
+                return json.dumps(payload, ensure_ascii=False)
+        return candidate
+    return f"bridge exited with code {returncode}"
+
+
 def publish_via_local_bridge(manifest: RunManifest, payload_path: Path, output_dir: Path) -> dict:
     if os.getenv("ARXIV_DAILY_SKIP_FEISHU_PUBLISH", "").strip().lower() in {"1", "true", "yes"}:
         return {"status": "skipped", "reason": "ARXIV_DAILY_SKIP_FEISHU_PUBLISH is enabled"}
@@ -151,7 +180,7 @@ def publish_via_local_bridge(manifest: RunManifest, payload_path: Path, output_d
     if completed.returncode != 0:
         stderr = (completed.stderr or "").strip()
         stdout = (completed.stdout or "").strip()
-        detail = stderr or stdout or f"bridge exited with code {completed.returncode}"
+        detail = _extract_bridge_error_detail(stderr, stdout, completed.returncode)
         raise RuntimeError(f"Feishu publish failed: {detail}")
 
     if not result_path.exists():

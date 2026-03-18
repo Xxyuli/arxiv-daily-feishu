@@ -4,6 +4,46 @@ import { pathToFileURL } from 'node:url';
 
 type PayloadBlock = Record<string, any>;
 
+function safeSerialize(value: unknown): string {
+  const seen = new WeakSet<object>();
+  return JSON.stringify(
+    value,
+    (_key, current) => {
+      if (typeof current === 'object' && current !== null) {
+        if (seen.has(current)) {
+          return '[Circular]';
+        }
+        seen.add(current);
+      }
+      return current;
+    },
+    2,
+  );
+}
+
+function formatUnknownError(error: unknown): string {
+  if (error instanceof Error) {
+    return error.stack || error.message;
+  }
+  if (typeof error === 'string') {
+    return error;
+  }
+  if (error && typeof error === 'object') {
+    const candidate = error as Record<string, unknown>;
+    const payload: Record<string, unknown> = {};
+    for (const key of ['name', 'message', 'err', 'code', 'status', 'response', 'data']) {
+      if (candidate[key] !== undefined) {
+        payload[key] = candidate[key];
+      }
+    }
+    if (Object.keys(payload).length > 0) {
+      return safeSerialize(payload);
+    }
+    return safeSerialize(error);
+  }
+  return String(error);
+}
+
 function parseArgs(argv: string[]): Record<string, string> {
   const args: Record<string, string> = {};
   for (let index = 0; index < argv.length; index += 2) {
@@ -167,6 +207,6 @@ async function main(): Promise<void> {
 }
 
 main().catch((error) => {
-  console.error(error instanceof Error ? error.stack || error.message : String(error));
+  console.error(formatUnknownError(error));
   process.exit(1);
 });

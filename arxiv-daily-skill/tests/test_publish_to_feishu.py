@@ -46,6 +46,14 @@ class PublishToFeishuTests(unittest.TestCase):
             os.environ["ARXIV_DAILY_FEISHU_MCP_ROOT"] = str(root)
             self.assertEqual(publish_to_feishu.resolve_feishu_mcp_root(), root)
 
+    def test_extract_bridge_error_detail_prefers_structured_message(self):
+        detail = publish_to_feishu._extract_bridge_error_detail(
+            '{"message":"tenant needs edit permission","code":131006,"status":"error"}',
+            "",
+            1,
+        )
+        self.assertEqual(detail, "tenant needs edit permission | code=131006 | status=error")
+
 
 if __name__ == "__main__":
     unittest.main()

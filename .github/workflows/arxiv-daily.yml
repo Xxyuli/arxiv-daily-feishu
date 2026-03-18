@@ -6,7 +6,7 @@ on:
       max_papers:
         description: Optional max papers for a lightweight run
         required: false
-        default: ""
+        default: "1"
       skip_zotero:
         description: Skip Zotero import
         required: false
