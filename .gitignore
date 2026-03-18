@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+**/node_modules/
+
+# Local env
+.env
+.env.local
+**/.env
+**/.env.local
+
+# Runtime outputs
+automation-state/
+**/runs/
+**/papers/
+**/images/
+**/*.pdf
+**/*.png
+**/*.jpg
+**/*.jpeg
+
+# Local editor state
+.idea/
+.vscode/

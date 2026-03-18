@@ -1,0 +1,24 @@
+{
+  "title": "{{title}}",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "{{run_overview}}",
+        "link": null
+      }
+    }
+  ]
+}

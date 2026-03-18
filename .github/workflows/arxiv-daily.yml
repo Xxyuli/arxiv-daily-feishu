@@ -1,0 +1,149 @@
+name: arxiv-daily
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_papers:
+        description: Optional max papers for a lightweight run
+        required: false
+        default: ""
+      skip_zotero:
+        description: Skip Zotero import
+        required: false
+        type: boolean
+        default: true
+      include_processed:
+        description: Reprocess already handled daily papers
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: arxiv-daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      ARXIV_DAILY_FEISHU_DOC_URL: ${{ secrets.ARXIV_DAILY_FEISHU_DOC_URL }}
+      ARXIV_DAILY_DEFAULT_KEYWORDS: vision language action model,vision-language-action,vla
+      ARXIV_DAILY_CATEGORIES: cs.CV,cs.AI,cs.LG,cs.CL,cs.RO
+      ARXIV_DAILY_ZOTERO_ROOT_COLLECTION: arxiv-daily
+      ARXIV_DAILY_CONTACT_EMAIL: ${{ secrets.ARXIV_DAILY_CONTACT_EMAIL }}
+      ARXIV_DAILY_OUTPUT_ROOT: ${{ github.workspace }}/automation-state/automation_runs
+      ARXIV_DAILY_FEISHU_MCP_ROOT: ${{ github.workspace }}/Feishu-MCP
+      ARXIV_DAILY_ZOTERO_ATTACH_SCRIPT: ${{ github.workspace }}/codex-zotero-jianguoyun-skill-main/scripts/zotero_attach_pdf.py
+      ARXIV_DAILY_AUTO_OPEN_FEISHU_AUTH: "0"
+
+      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+      DEEPSEEK_BASE_URL: https://api.deepseek.com
+      DEEPSEEK_MODEL: deepseek-chat
+
+      ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+      ZOTERO_USER_ID: ${{ secrets.ZOTERO_USER_ID }}
+
+      JIANGUOYUN_WEBDAV_URL: ${{ secrets.JIANGUOYUN_WEBDAV_URL }}
+      JIANGUOYUN_WEBDAV_USER: ${{ secrets.JIANGUOYUN_WEBDAV_USER }}
+      JIANGUOYUN_WEBDAV_PASSWORD: ${{ secrets.JIANGUOYUN_WEBDAV_PASSWORD }}
+
+      FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+      FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+      FEISHU_AUTH_TYPE: tenant
+      FEISHU_DOMAIN: https://open.feishu.cn
+      FEISHU_ENABLED_MODULES: document
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: Feishu-MCP/package-lock.json
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r arxiv-daily-skill/requirements.txt
+
+      - name: Install Feishu-MCP dependencies
+        working-directory: Feishu-MCP
+        run: npm ci
+
+      - name: Prepare automation-state workspace
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          STATE_REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "${STATE_REPO_URL}" automation-state >/dev/null 2>&1; then
+            git clone --depth 1 --branch automation-state "${STATE_REPO_URL}" automation-state
+          else
+            mkdir -p automation-state/automation_runs
+            touch automation-state/automation_runs/.gitkeep
+            printf '%s\n\n%s\n' \
+              '# automation-state' \
+              'Lightweight persisted state for the GitHub Actions arxiv-daily workflow.' \
+              > automation-state/README.md
+            (
+              cd automation-state
+              git init
+              git checkout -b automation-state
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git remote add origin "${STATE_REPO_URL}"
+              git add README.md automation_runs/.gitkeep
+              git commit -m "Initialize automation state"
+              git push -u origin automation-state
+            )
+          fi
+
+      - name: Run arxiv-daily
+        run: |
+          set -euo pipefail
+          args=()
+          if [ -n "${{ inputs.max_papers }}" ]; then
+            args+=(--max-papers "${{ inputs.max_papers }}")
+          fi
+          if [ "${{ inputs.skip_zotero }}" = "true" ]; then
+            args+=(--skip-zotero)
+          fi
+          if [ "${{ inputs.include_processed }}" = "true" ]; then
+            args+=(--include-processed)
+          fi
+          python arxiv-daily-skill/scripts/run_arxiv_daily.py "${args[@]}"
+
+      - name: Prune large runtime artifacts
+        if: always()
+        run: |
+          set -euo pipefail
+          find automation-state/automation_runs -type f \( -name "*.pdf" -o -name "*.png" -o -name "*.jpg" -o -name "*.jpeg" \) -delete || true
+          find automation-state/automation_runs -type d -name papers -prune -exec rm -rf {} + || true
+          find automation-state/automation_runs -type d -name images -prune -exec rm -rf {} + || true
+
+      - name: Persist automation-state branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd automation-state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git add automation_runs README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update arxiv-daily state"
+            git push origin automation-state
+          fi
