@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import time
 from pathlib import Path
@@ -55,7 +56,7 @@ def import_paper(paper: PaperRecord, collection_key: str) -> dict[str, Any]:
         "--published-date",
         paper.published_date,
         "--authors-json",
-        json.dumps(paper.authors, ensure_ascii=False),
+        json.dumps(_sanitize_authors(paper.authors), ensure_ascii=False),
     ]
     result = subprocess.run(
         command,
@@ -78,6 +79,7 @@ def import_all_papers(papers: list[PaperRecord], date_range: DateRange, topic: T
     root_key = ensure_root_collection()
     run_name = build_run_collection_name(date_range, topic)
     run_key = ensure_run_collection(root_key, run_name)
+    print(f"Target Zotero collection: {run_name} ({run_key})", flush=True)
     imported = 0
     failed = 0
     for index, paper in enumerate(papers, start=1):
@@ -100,6 +102,37 @@ def import_all_papers(papers: list[PaperRecord], date_range: DateRange, topic: T
         "imported": imported,
         "failed": failed,
     }
+
+
+def _sanitize_authors(author_names: list[str]) -> list[str]:
+    cleaned: list[str] = []
+    for raw_name in author_names:
+        name = _sanitize_author_name(raw_name)
+        if name:
+            cleaned.append(name)
+    return cleaned
+
+
+def _sanitize_author_name(raw_name: str) -> str:
+    name = re.sub(r"\s+", " ", str(raw_name or "").strip())
+    if not name:
+        return ""
+
+    # RSS occasionally includes affiliation or notes in parentheses; Zotero rejects very long creator fields.
+    name = re.sub(r"\s*[\(\（].*?[\)\）]\s*$", "", name).strip(" ,;")
+    for open_bracket in ("(", "（"):
+        if open_bracket in name:
+            name = name.split(open_bracket, 1)[0].strip(" ,;")
+    if ", " in name and len(name) > 40:
+        name = name.split(", ", 1)[0].strip(" ,;")
+    if len(name) > 120:
+        for separator in ("...", "……", " - ", " — ", ", "):
+            if separator in name:
+                name = name.split(separator, 1)[0].strip(" ,;")
+                break
+    if len(name) > 120:
+        name = name[:120].rstrip(" ,;")
+    return name
 
 
 def _zotero_context() -> tuple[str, dict[str, str]]:

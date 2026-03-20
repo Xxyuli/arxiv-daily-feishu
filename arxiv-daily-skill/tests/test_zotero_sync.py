@@ -1,7 +1,9 @@
+import io
 import os
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest import mock
 
@@ -10,7 +12,13 @@ SCRIPT_DIR = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(SCRIPT_DIR))
 
 from models import DateRange, PaperRecord, TopicSpec
-from zotero_sync import _resolve_attach_script, _zotero_pause_seconds, build_run_collection_name, import_all_papers
+from zotero_sync import (
+    _resolve_attach_script,
+    _sanitize_authors,
+    _zotero_pause_seconds,
+    build_run_collection_name,
+    import_all_papers,
+)
 
 
 class ZoteroSyncTests(unittest.TestCase):
@@ -46,12 +54,13 @@ class ZoteroSyncTests(unittest.TestCase):
             PaperRecord("2603.1v1", "Paper 1", [], "abstract", ["cs.RO"], "2026-03-18", 1.0),
             PaperRecord("2603.2v1", "Paper 2", [], "abstract", ["cs.RO"], "2026-03-18", 1.0),
         ]
+        stdout = io.StringIO()
         with mock.patch("zotero_sync.ensure_root_collection", return_value="ROOT"), mock.patch(
             "zotero_sync.ensure_run_collection", return_value="RUN"
         ), mock.patch(
             "zotero_sync.import_paper",
             side_effect=[{"item_key": "ITEM1", "attachment_key": "ATT1"}, RuntimeError("429")],
-        ), mock.patch("zotero_sync.time.sleep", return_value=None):
+        ), mock.patch("zotero_sync.time.sleep", return_value=None), redirect_stdout(stdout):
             result = import_all_papers(
                 papers,
                 DateRange(start="2026-03-18", end="2026-03-18", mode="today_visible"),
@@ -61,6 +70,7 @@ class ZoteroSyncTests(unittest.TestCase):
         self.assertEqual(result["failed"], 1)
         self.assertEqual(papers[0].status["zotero"], "ok")
         self.assertEqual(papers[1].status["zotero"], "failed")
+        self.assertIn("Target Zotero collection: 2026-03-18 (RUN)", stdout.getvalue())
 
     def test_zotero_pause_seconds_defaults_to_one_second(self):
         original = os.environ.get("ARXIV_DAILY_ZOTERO_PAUSE_SECONDS")
@@ -72,6 +82,18 @@ class ZoteroSyncTests(unittest.TestCase):
                 os.environ.pop("ARXIV_DAILY_ZOTERO_PAUSE_SECONDS", None)
             else:
                 os.environ["ARXIV_DAILY_ZOTERO_PAUSE_SECONDS"] = original
+
+    def test_sanitize_authors_removes_affiliation_suffix_and_overlong_tail(self):
+        self.assertEqual(
+            _sanitize_authors(
+                [
+                    "Utkarsh Grover (University of South Florida, Tampa……",
+                    "Alice Example, Robotics Lab, Example University",
+                    "Normal Name",
+                ]
+            ),
+            ["Utkarsh Grover", "Alice Example", "Normal Name"],
+        )
 
 
 if __name__ == "__main__":
