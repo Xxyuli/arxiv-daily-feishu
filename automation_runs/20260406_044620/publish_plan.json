@@ -1,0 +1,12 @@
+{
+  "source_doc_url": "https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib?from=from_copylink",
+  "source_doc_token": "QkFKdODeuoBqqhx1RCuchwaWnib",
+  "source_wiki_token": null,
+  "target_title": "2026-04-06",
+  "payload_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260406_044620/feishu_payload.json",
+  "notes": [
+    "Auto-publish is supported for docx/docs anchor URLs through the local Feishu-MCP bridge.",
+    "The bridge will try to locate the source document's parent folder and create a sibling document there.",
+    "Images from source_path will be uploaded and bound automatically."
+  ]
+}
