@@ -1,0 +1,158 @@
+{
+  "run_id": "20260409_043536",
+  "title": "2026-04-09",
+  "request": {
+    "feishu_doc_url": "https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib?from=from_copylink",
+    "topic_raw": null,
+    "date": null,
+    "last_n_days": null,
+    "max_papers": null,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "default_keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "output_root": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs",
+    "auto_open_auth_browser": false,
+    "include_processed": false,
+    "skip_zotero": false
+  },
+  "topic": {
+    "raw": null,
+    "keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "slug": "vision-language-action-model-vision-language-action-vla"
+  },
+  "date_range": {
+    "start": "2026-04-09",
+    "end": "2026-04-09",
+    "mode": "today_visible"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2601.07154v3",
+      "title": "Motion Focus Recognition in Fast-Moving Egocentric Video",
+      "authors": [
+        "Si-En Hong, James Tribble, Alexander Lake, Hao Wang, Chaoyi Zhou, Ashish Bastola, Siyu Huang, Eisa Chaudhary, Brian Canada, Ismahan Arslan-Ari, Abolfazl Razi"
+      ],
+      "abstract": "arXiv:2601.07154v3 Announce Type: replace Abstract: From Vision-Language-Action (VLA) systems to robotics, existing egocentric datasets primarily focus on action recognition tasks, while largely overlooking the inherent role of motion analysis in sports and other fast-movement scenarios. To bridge this gap, we propose a real-time motion focus recognition method that estimates the subject's locomotion intention from any egocentric video. We leverage the foundation model for camera pose estimation and introduce system-level optimizations to enable efficient and scalable inference. Evaluated on a collected egocentric action dataset, our method achieves real-time performance with manageable memory consumption through a sliding batch inference strategy. This work makes motion-centric analysis practical for edge deployment and offers a complementary perspective to existing egocentric studies on sports and fast-movement activities.",
+      "categories": [
+        "cs.CV"
+      ],
+      "published_date": "2026-04-09",
+      "score": 3.0,
+      "pdf_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260409_043536/papers/2601.07154v3/2601.07154v3.pdf",
+      "full_text": "Motion Focus Recognition in Fast-Moving Egocentric Video\nSi-En Hong1, James Tribble1, Alexander Lake1, Hao Wang1, Chaoyi Zhou1, Ashish Bastola1,\nSiyu Huang1, Eisa Chaudhary2, Brian Canada2, Ismahan Arslan-Ari3, and Abolfazl Razi1*\n1Clemson University, SC, USA\n2University of South Carolina Beaufort, SC, USA\n3University of South Carolina, SC, USA\n{sienh, jjtribb, lake8, hao9, chaoyiz, abastol, siyuh, arazi}@clemson.edu\neisa@email.uscb.edu, bcanada@uscb.edu, arslanai@mailbox.sc.edu\nAbstract\nFrom\nVision–Language–Action\n(VLA)\nsystems\nto\nrobotics,\nexisting egocentric datasets primarily focus\non action recognition tasks, while largely overlooking\nthe inherent role of motion analysis in sports and other\nfast-movement scenarios.\nTo bridge this gap, we pro-\npose a real-time motion focus recognition method that\nestimates the subject’s locomotion intention from any\negocentric video.\nWe leverages the foundation model\nfor camera pose estimation and introduces system-level\noptimizations to enable efficient and scalable inference.\nEvaluated on a collected egocentric action dataset, our\nmethod achieves real-time performance with manageable\nmemory consumption through a sliding batch inference\nstrategy. This work makes motion-centric analysis prac-\ntical for edge deployment and offers a complementary\nperspective to existing egocentric studies on sports and\nfast-movement activities.1 Our code and dataset are avail-\nable on: https://arazi2.github.io/aisends.\ngithub.io/project/VisionGPT\n1. Introduction\nIn fast human movement, egocentric perception is funda-\nmentally more challenging than vision tasks developed for\nautonomous vehicles or rigid robotic platforms [6]. Un-\nlike vehicle-mounted cameras operating under stable kine-\nmatic constraints, egocentric video is shaped by frequent\nhead movements, body sway, and intentional gaze shifts,\nleading to unstable viewpoints and noisy motion feedback\n[2]. In such settings, common assumptions, such as image-\n*Corresponding author.\n1Research reported in this publication was supported in part by the\nNSF and SC EPSCoR Program under award number (NSF Award # OIA-\n2242812 and SC EPSCoR 26-CRP03). The views, perspective, and content\ndo not necessarily represent the official views of the SC EPSCoR Program\nnor those of the NSF.\ncenter relevance and consistent camera orientation, break\ndown, making reliable real-time ego-motion estimation par-\nticularly challenging [4].\nMost existing attention and relevance estimation meth-\nods for egocentric vision rely primarily on static or\nappearance-based saliency to identify important regions\nand objects [5].\nWhile effective in relatively stable set-\ntings, such approaches can introduce substantial bias in\nhigh-motion environments, as visually salient but motion-\ninconsistent objects often appear only transiently and dis-\nappear within a few frames. Consequently, static saliency\nfails to capture the temporally persistent information that is\nmost informative for understanding ego-motion and short-\nterm movement intent [7].\nFigure 1. (a) Selected frame from the dataset collected during the\nwinter season. (i) is the raw city street image, (ii) is the motion-\nfocus map, and (iii) is the motion-guided depth map. (b) is the\nexample camera system for data capturing.\nTo address this limitation, we propose a real-time motion\nfocus recognition method that estimates human locomotion\ntrends from egocentric video while being robust to irreg-\nular camera movement noise induced by natural head and\nbody movements. Our approach is grounded in physical\npriors of camera pose dynamics and does not require ad-\nditional training, enabling flexible motion trend estimation\nunder highly dynamic viewpoints. Furthermore, the pro-\nposed method can be embedded into arbitrary camera pose\narXiv:2601.07154v3  [cs.CV]  7 Apr 2026\n\nFigure 2. Framework for motion focus prediction and projection.\nestimation frameworks with minimal computational cost,\nsupporting real-time deployment on resource-constrained\nsystems in fast-movement settings.\nSpecifically, we adopt the camera pose prediction from\nan existing foundation model and apply deep systematic op-\ntimization for real-time egocentric motion recognition [3].\nTo overcome the shortage of existing egocentric datasets\nin fast-movement scenarios, we collect a lightweight ego-\ncentric action dataset and incorporate real camera intrin-\nsics as physical constraints for error compensation, enabling\nmore stable motion focus recognition under real-world cap-\nture conditions.\nExperimental results show that the pre-\ndicted motion focus highlights the videographer’s locomo-\ntion trend.\n2. Method\n2.1. Data Collection\nWe collect an egocentric action video dataset through in-\nperson acquisition to capture realistic human locomotion\nunder dynamic environments. All videos are recorded us-\ning a single monocular handheld mobile phone carried by\na walking subject, resulting in camera motion that reflects\nnatural translation, head turns, and body-induced perturba-\ntions.\nScene\nClips\nResolution\nFPS\nTotal length\nTotal Frames\nSuburban\n42\n960x544\n30\n37 mins\n65934\nCity\n56\n1920x1080\n30\n79 mins\n5464\nTown\n36\n3840x2160\n30\n24 mins\n21528\nCampus\n72\n1920x1080\n60\n75 mins\n269550\nTable 1. Collected egocentric video clips for motion analysis tasks.\nData is collected during winter conditions across diverse\nand challenging environments, including outdoor sidewalks\nand pedestrian walkways with uneven surfaces and icy\nroads, as shown in Figure 1. The dataset further includes\nmultiple locomotion patterns, such as walking, scooter rid-\ning, and biking, together with motion variations including\nturning, slowing down, and brief stopping, producing rich\nego-motion dynamics. In total, the dataset contains action\nvideo clips captured at varying resolutions and frame rates,\nas summarized in Table 1.\n2.2. System Optimization for Real-Time Inference\nSince Depth Anything 3 is primarily designed for offline\ninference in industrial applications [3], processing an en-\ntire long video in one pass quickly exceeds GPU memory.\nDuring our testing on a 24 GB desktop GPU, sequences ex-\nceeding 1000 frames fail due to running out of memory. To\navoid this, we split the video into overlapping batches, per-\nform inference per batch, and align them temporally. This\nreduces peak memory usage while preserving a complete,\nconsistent sequence of depth maps and camera poses, as\nshown in Figure 3.\nFigure 3. Depth alignment in the real-time inference. We applied\na sliding window for consecutive inference in real time.\nSpecifically, to handle extended video streams {It} un-\nder memory constraints while maintaining real-time perfor-\nmance, we adopt a sliding-window inference strategy. The\ncontinuous stream is partitioned into overlapping segments\n(batches) of size L, where consecutive windows share O\nframes to ensure temporal context, as shown in Figure 3.\nFor each batch, the model predicts depth maps {Dt}\nand camera extrinsics {Tw→c\nt\n} in a local coordinate frame.\nTo resolve the coordinate ambiguity between consecutive\n\nbatches, we perform an incremental anchoring process. Let\ntanchor denote the transition frame shared by the current\nand previous windows. We compute a rigid transformation\nto align the current batch’s local origin to the terminal pose\nof the previous trajectory, effectively stitching the segments\ninto a unified world coordinate system.\nSpecifically, to maintain the physical consistency of the\nmotion, we lock the gravity-aligned rotation (pitch and\nroll) and propagate only the horizontal yaw and translation\nacross batch boundaries. This incremental anchoring avoids\nthe global drift typical of large-scale Sim(3) optimization\nwhile preserving the predictive power of the foundation\nmodel for long-range navigation [3]. Following the align-\nment, only the newly processed, non-overlapping frames\nare emitted, ensuring a continuous and temporally coherent\nflow of depth and pose estimates for downstream motion\nanalysis.\nModel\nResolution\nBatch Size\nFPS\nGPU Mem.\nDA3 Base\n504\n60\n31.53\n8113 MB\nDA3 Base\n384\n60\n34.01\n5556 MB\nDA3 Base\n384\n30\n28.65\n4501 MB\nDA3 Small\n504\n60\n32.95\n4609 MB\nDA3 Small\n384\n60\n38.44\n3437 MB\nDA3 Small\n504\n30\n35.87\n3677 MB\nDA3 Small\n384\n30\n32.32\n3064 MB\nTable 2. Performance of DA3.\nWe evaluate the batch inference strategy under different\nconfigurations to assess its suitability for real-time deploy-\nment. As shown in Table 2, the DA3 base model achieves\n31.53 FPS with approximately 8 GB GPU memory at a\nbatch size of 60, and further improves to 34.01 FPS with\nreduced memory usage when the resolution is lowered to\n384 px.\nWhile smaller batch sizes reduce memory con-\nsumption, they also lead to decreased throughput due to in-\ncreased I/O and scheduling overhead. By replacing the base\nmodel with the DA3 small variant, our framework main-\ntains stable real-time performance above 30 FPS with GPU\nmemory usage below 5 GB, enabling practical deployment\non consumer-grade hardware.\n2.3. Motion Focus Recognition\nTo enable motion-aware prioritization in fast movements,\nwe introduce a lightweight Motion Focus Recognition mod-\nule that estimates the impact region induced by the user’s\nlocomotion. The core intuition is that the acceleration vec-\ntor induced by camera translation, when projected onto the\nimage plane, provides a physically grounded focus of at-\ntention indicating where near-field interactions or potential\ncollisions are most likely to occur [1].\nLet Tw→c\nt\n∈R4×4 denote the camera pose at time t,\nexpressed as a world-to-camera transformation. We first re-\ncover the camera positions in the world coordinate system\nby inverting the poses:\nTc→w\nt\n= (Tw→c\nt\n)−1 ,\npt = Tc→w\nt\n[1:3, 4].\n(1)\nTo characterize the dynamic trend of the trajectory, we\ncompute the discrete acceleration vector in world space, aw,\nby considering three consecutive pose samples:\nvt = pt −pt−1,\nvt−1 = pt−1 −pt−2\n(2)\naw = vt −vt−1 = pt −2pt−1 + pt−2.\n(3)\nTo align this motion trend with the user’s current egocen-\ntric perspective, the acceleration vector is transformed from\nthe world frame into the local camera coordinate frame:\nac = Rw→c\nt\naw,\n(4)\nwhere Rw→c\nt\nis the rotation matrix of Tw→c\nt\n. The local vec-\ntor ac = (ax, ay, az)⊤encapsulates the directional change\nof motion relative to the optical axis.\nAssuming a pinhole camera model with an intrinsic ma-\ntrix\nK =\n\n\nfx\n0\ncx\n0\nfy\ncy\n0\n0\n1\n\n,\n(5)\nWe project the motion direction onto the image plane to ob-\ntain an estimated impact point:\nuacc = cx + fx\nax\naz\n,\nvacc = cy + fy\nay\naz\n.\n(6)\nThe coordinate (uacc, vacc) serves as the center of a\nmotion-induced saliency map. Unlike velocity-based pro-\njection, this acceleration-based focus effectively anticipates\nthe user’s intent to turn or decelerate, as shown in Figure 4.\nFigure 4. Motion focus calculation process. We first calculate the\ncamera center and project the acceleration vector to the n-th frame.\nThen we aggregate N camera centers and apply Gaussian kernels\nfor rendering. The final results represent the camera movement\ntrends, which aligned with the defined motion focus.\nAs shown in Figure 4, we then construct a motion focus\nmap by aggregating N motion points (e.g., N = 15) in the\nimage plane. Each motion point contributes a Gaussian ker-\nnel centered at its projected pixel location, with the kernel\n\nFigure 5. Visualization of motion focus. Left: raw image with predicted motion focus map; Right: depth map guided by motion direction.\nspread modulated by the corresponding motion magnitude\nto reflect its spatial influence. The final focus map is ob-\ntained by summing all kernels and normalizing the result:\nM(u, v) = 1\nZ\nN\nX\ni=1\nexp\n\u0012\n−(u −ui)2 + (v −vi)2\n2(σsi)2\n\u0013\n,\n(7)\nwhere (ui, vi) denotes the i-th motion point, si its motion\nmagnitude, σ a scale factor, and Z a normalization constant.\nThe resulting motion focus allowing the system to pri-\noritize recognition in regions that align with the predicted\nfuture path.\n2.4. Qualitative Analysis for Motion Focus\nWe conduct qualitative analysis on 30 video clips and se-\nlect 3 representative scenes. Visual inspection reveals that\nthe proposed motion focus mechanism operates robustly\nacross diverse navigation scenarios, consistently highlight-\ning motion-relevant regions.\nAs illustrated in Figure 5, the proposed motion focus\nconsistently highlights motion-relevant regions across di-\nverse egocentric scenarios.\nIn Scene 1 (scooter), static\nbut semantically salient objects such as parked vehicles are\nsuppressed, while nearby obstacles along the walking path\n(e.g., poles, trees, and trash bins) are emphasized, demon-\nstrating effective filtering of action-irrelevant visual clutter.\nIn Scene 2 (walking), the predicted motion center adapts to\nvertical locomotion, shifting toward the ascending direction\nrather than remaining fixed at the image center. Further-\nmore, during Scene 3 (biking), when head orientation and\nbody movement direction diverge, motion focus remains\naligned with the torso-driven locomotion trend, prioritizing\nareas along the actual movement path.\n3. Conclusion\nThis work shows that motion–driven analysis can serve\nas a lightweight and practical foundation for real-time\negocentric perception, complementing existing action- and\nsemantics-driven approaches in sports and fast-movement\nscenarios. More broadly, our findings suggest that ground-\ning egocentric perception in physically significant motion\nis essential for understanding sports, robotics, and other dy-\nnamic embodied activities. By enabling lightweight, real-\ntime ego-motion reasoning, this work takes a step toward\nmore reliable and human-centered perception systems that\ncan support safety, performance analysis, and assistive feed-\nback in challenging real-world environments.\nReferences\n[1] Masaki Fukuchi, Naotsugu Tsuchiya, and Christof Koch. The\nfocus of expansion in optical flow fields acts as a strong cue\nfor visual attention. Journal of Vision, 9(8):137–137, 2009. 3\n[2] Hassan A Karimi, Ming Jiang, and Rui Zhu. Pedestrian navi-\ngation services: challenges and current trends. Geomatica, 67\n(4):259–271, 2013. 1\n[3] Haotong Lin, Sili Chen, Junhao Liew, Donny Y Chen, Zhenyu\nLi, Guang Shi, Jiashi Feng, and Bingyi Kang. Depth anything\n3: Recovering the visual space from any views. arXiv preprint\narXiv:2511.10647, 2025. 2, 3\n[4] Miao Liu, Siyu Tang, Yin Li, and James M Rehg. Forecasting\nhuman-object interaction: joint prediction of motor attention\nand actions in first person video. In European conference on\ncomputer vision, pages 704–721. Springer, 2020. 1\n[5] Minglang Qiao, Mai Xu, Shijie Wen, Lai Jiang, Shengxi Li,\nTao Xu, Yunjin Chen, and Leonid Sigal. Saliency prediction\nof sports videos: A large-scale database and a self-adaptive\napproach. In ICASSP 2024-2024 IEEE International Confer-\nence on Acoustics, Speech and Signal Processing (ICASSP),\npages 6615–6619. IEEE, 2024. 1\n[6] Pei Sun, Henrik Kretzschmar, Xerxes Dotiwalla, Aurelien\nChouard, Vijaysai Patnaik, Paul Tsui, James Guo, Yin Zhou,\nYuning Chai, Benjamin Caine, et al. Scalability in perception\nfor autonomous driving: Waymo open dataset. In Proceedings\nof the IEEE/CVF conference on computer vision and pattern\nrecognition, pages 2446–2454, 2020. 1\n[7] Lingfeng Yang, Zhenyuan Chen, Xiang Li, Peiyang Jia,\nLiangqu Long, and Jian Yang. Agent-based video trimming.\narXiv preprint arXiv:2412.09513, 2024. 1",
+      "image_type": "main_figure",
+      "image_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260409_043536/papers/2601.07154v3/images/2601.07154v3_p2_1.jpeg",
+      "image_caption": "Figure 2. Framework for motion focus prediction and projection.",
+      "result_image_type": "key_result",
+      "result_image_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260409_043536/papers/2601.07154v3/images/2601.07154v3_p3_1.jpeg",
+      "result_image_caption": "Table 2. Performance of DA3.",
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": {
+        "paper_intro": "本文提出了一种面向快速移动场景的实时运动焦点识别方法，旨在从第一人称视角视频中估计主体的运动意图。现有研究多关注动作识别，而忽略了运动分析在体育等高速场景中的核心作用。本研究通过利用基础模型进行相机姿态估计，并引入系统级优化，实现了高效可扩展的实时推理，为边缘部署提供了实用的运动中心分析方案。",
+        "image_caption": "图5展示了原始图像与预测的运动焦点图（左）以及由运动方向引导的深度图（右）的对比可视化。",
+        "sections": [
+          {
+            "title": "研究动机",
+            "type": "paragraph",
+            "content": "现有第一人称视角数据集主要服务于动作识别任务，但在体育等快速运动场景中，对运动本身的分析至关重要且被长期忽视。此外，第一人称视频因频繁的头部运动、身体晃动和视线转移而具有不稳定的视点和噪声运动反馈，使得传统的基于静态或外观显著性的方法在高速动态环境中失效，无法捕捉对理解自我运动和短期意图至关重要的持续性时间信息。",
+            "items": []
+          },
+          {
+            "title": "核心贡献",
+            "type": "bullet_list",
+            "content": null,
+            "items": [
+              "提出了一种实时运动焦点识别方法，能够从任意第一人称视频中稳健地估计人体运动趋势，并对由自然头部和身体运动引起的不规则相机运动噪声具有鲁棒性。",
+              "方法基于相机姿态动力学的物理先验，无需额外训练，即可在高度动态的视点下进行灵活的运动趋势估计。",
+              "通过滑动窗口批量推理等系统级优化，在自收集的数据集上实现了实时性能与可控的内存消耗，使运动中心分析在资源受限的边缘设备上具备实际部署可行性。"
+            ]
+          },
+          {
+            "title": "方法概述",
+            "type": "paragraph",
+            "content": "该方法的核心是利用基础模型（如Depth Anything 3）进行相机姿态估计。首先，为应对长视频处理的内存挑战，采用了滑动窗口推理策略，将视频流分割为重叠的批次进行处理，并通过增量锚定过程将各批次对齐到统一的世界坐标系。随后，基于连续相机位姿计算世界坐标系中的离散加速度向量，并将其转换到局部相机坐标系后投影到图像平面，得到一个表示运动影响的焦点坐标。最后，通过聚合多个运动点并应用高斯核生成运动焦点图，该图能突出显示与预测未来路径一致的区域。",
+            "items": []
+          },
+          {
+            "title": "实验与评估",
+            "type": "bullet_list",
+            "content": null,
+            "items": [
+              "数据收集：为弥补快速运动场景数据集的不足，研究团队在冬季多样化的挑战性环境中（如人行道、结冰路面）收集了包含步行、滑板车骑行、自行车骑行等多种运动模式的第一人称视频数据集。",
+              "系统性能：通过调整模型变体（Base/Small）、分辨率和批次大小，评估了推理框架的性能。DA3 Small模型在批次大小为60、分辨率为384像素时，能以38.44 FPS运行，GPU内存占用低于3.5 GB，满足消费级硬件的实时部署要求。",
+              "定性分析：在30个视频片段上的可视化结果表明，所提出的运动焦点机制能鲁棒地突出运动相关区域，有效过滤静态但语义显著的物体（如停放的车辆），并能在头部朝向与身体运动方向不一致时，保持与躯干驱动运动趋势的一致性。"
+            ]
+          },
+          {
+            "title": "局限与未来工作",
+            "type": "paragraph",
+            "content": "尽管本研究在实时运动焦点识别上取得了进展，但方法性能仍依赖于基础相机姿态估计模型的准确性。在极端运动或视觉特征匮乏的场景下，姿态估计误差可能影响运动焦点预测的可靠性。未来工作可探索更鲁棒的姿态估计方法，或将运动焦点信息与语义理解相结合，以构建更全面的第一人称感知系统。此外，可将该方法扩展到更广泛的动态 embodied 活动分析中，如机器人导航和增强现实交互。",
+            "items": []
+          }
+        ]
+      },
+      "status": {
+        "pdf": "ok",
+        "assets": "ok",
+        "zotero": "failed",
+        "analysis": "ok",
+        "feishu": "ok"
+      },
+      "errors": [
+        "ERROR: WebDAV PUT failed for https://dav.jianguoyun.com/dav/zotero/C5UKVX6P.zip: HTTP 403 <?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"no\"?><d:error xmlns:d=\"DAV:\" xmlns:s=\"http://ns.jianguoyun.com\"><s:exception>TrafficRateExhausted</s:exception><s:message>The upstream traffic rate is exhausted. The free rate is 384506 while you want to consume 2250369</s:message></d:error>"
+      ]
+    }
+  ],
+  "stats": {
+    "total_papers": 1,
+    "grouped_dates": 1,
+    "images_found": 1,
+    "analysis_failed": 0,
+    "run_overview": "本次分析覆盖 1 篇论文，研究主题为快速移动的第一人称视频中的运动焦点识别。以上内容由 AI 自动生成。"
+  },
+  "feishu": {
+    "source_doc_url": "https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib?from=from_copylink",
+    "target_doc_id": null,
+    "target_title": "2026-04-09",
+    "publish_ready": true,
+    "ok": true,
+    "title": "arxiv-daily",
+    "document_id": "QkFKdODeuoBqqhx1RCuchwaWnib",
+    "url": "https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib",
+    "block_count": 3153,
+    "appended_from_index": 3123,
+    "source_document_id": "QkFKdODeuoBqqhx1RCuchwaWnib",
+    "publish_mode": "append_to_document",
+    "bridge_stdout": "{\"ok\":true,\"source_doc_url\":\"https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib?from=from_copylink\",\"title\":\"arxiv-daily\",\"document_id\":\"QkFKdODeuoBqqhx1RCuchwaWnib\",\"url\":\"https://qcnl6d35gduv.feishu.cn/docx/QkFKdODeuoBqqhx1RCuchwaWnib\",\"block_count\":3153,\"appended_from_index\":3123,\"source_document_id\":\"QkFKdODeuoBqqhx1RCuchwaWnib\",\"publish_mode\":\"append_to_document\"}"
+  },
+  "zotero": {
+    "root_collection": "arxiv-daily",
+    "run_collection": null,
+    "root_collection_key": "QICPKYTN",
+    "run_collection_key": "PQ2H5D69",
+    "run_collection_name": "2026-04-09",
+    "imported": 0,
+    "failed": 1
+  },
+  "outputs": {
+    "report_markdown": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260409_043536/report.md",
+    "feishu_payload": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260409_043536/feishu_payload.json",
+    "publish_plan": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260409_043536/publish_plan.json"
+  },
+  "errors": [],
+  "status": "completed"
+}
