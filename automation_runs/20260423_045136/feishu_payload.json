@@ -1,0 +1,1286 @@
+{
+  "title": "2026-04-23",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了6篇论文，研究主题集中于视觉-语言-动作模型及其在机器人、医疗等领域的应用与优化。以上内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.20012v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Vision-Language-Action Model for Adaptive Ultrasound-Guided Needle Insertion and Needle Tracking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.20347v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.20834v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Temporal Difference Calibration in Sequential Tasks: Application to Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.20472v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Cortex 2.0: Grounding World Models in Real-World Industrial Deployment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.20246v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "JoyAI-RA 0.1: A Foundation Model for Robotic Autonomy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.20100v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-04-23",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出EmbodiedMidtrain框架，旨在弥合视觉语言模型（VLM）与视觉语言动作模型（VLA）之间的数据分布鸿沟。现有VLA通常直接采用未经具身领域适配的通用VLM作为骨干，导致下游性能受限。通过分析发现，VLA数据在特征空间中形成紧凑且与广泛VLM分布分离的簇，而VLM数据内部与VLA的对齐程度存在显著异质性。为此，我们设计了一种基于邻近度估计的数据选择引擎，从大规模VLM池中筛选出与VLA领域最对齐的样本进行中间训练，从而为下游VLA微调提供更强的初始化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前大多数视觉语言动作模型（VLA）直接继承自通用视觉语言模型（VLM）的视觉与语言能力。然而，这些VLM在预训练时主要面向图像描述、视觉问答等通用任务，其数据分布与VLA训练所依赖的、基于物理交互的机器人操作轨迹数据存在根本性不匹配。这种分布差距导致即使VLM骨干提供了强大的初始表征，其内部表示也可能不适用于具身推理与动作生成，从而限制了VLA的下游性能。现有方法表明，简单地在具身数据上微调VLM并不能可靠地提升VLA性能，因此需要一种更原则性的方法来适配VLM至VLA领域。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了EmbodiedMidtrain框架，这是一个基于邻近度的中间训练数据引擎。它通过一个轻量级可学习的邻近度估计器，从大规模VLM候选池中筛选出与VLA数据分布最对齐的样本，构建一个经过筛选的混合数据集用于VLM的中间训练。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在三个机器人操作基准测试（Calvin ABC-D, SimplerEnv Bridge, Libero-10）上进行了广泛实验，证明中间训练能持续提升不同VLM骨干的下游VLA性能，其效果可与规模更大、训练预算更高的专家VLA或通用VLM相竞争。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过深入分析揭示了中间训练的有效机制：它提供了更强的VLA微调初始化，其优势从训练初期便开始显现并持续扩大；所学习的数据选择策略能捕获数据集级和样本级的对齐信号，偏好空间推理任务而非以文本为中心的任务，同时保留了VLM数据的多样性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "方法核心分为两步：首先，系统性地分析VLM与VLA之间的数据分布差距。通过在共享特征空间（使用冻结VLM提取特征）中计算最大均值差异（MMD）并进行t-SNE可视化，定量和定性地揭示了VLA数据形成紧凑簇并与广泛的VLM分布分离，且VLM数据内部对齐程度存在显著异质性。其次，基于此分析，构建了一个中间训练数据引擎。该引擎训练一个轻量级二元分类器作为邻近度估计器，以VLA数据为正样本，VLM数据为负样本，学习区分两者。训练完成后，该估计器为每个VLM样本输出一个分数，衡量其与VLA领域的接近程度。随后，选择分数最高的VLM样本子集，构成一个经过筛选的、分布对齐的中间训练数据集，用于对VLM进行中间训练，从而为后续的VLA微调提供更好的初始化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实验设置：使用包含通用（如LAION-400M, CC-12M）和具身导向（如RefSpatial, RoboPoint）的多样化VLM数据集构建候选池。在InternVL3.5-1B和Qwen3VL-2B等VLM骨干上进行中间训练，随后按照VLM4VLA的架构初始化VLA并进行微调。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "评估基准：在三个模拟机器人操作基准上评估：Calvin ABC-D（测试对新场景配置的泛化）、SimplerEnv Bridge（桌面操作任务）和LIBERO-10（具有挑战性的长视野任务）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "对比基线：与两类基线比较：1) 专家VLA模型（如OpenVLA, π0）；2) 直接从各类现成VLM（如Qwen-VL系列、Paligemma系列）微调得到的VLA。实验同时考虑了模型规模和总训练样本数以评估效率。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "主要结果：中间训练显著提升了所有测试VLM骨干在下游VLA任务上的性能。分析表明，基于邻近度选择的数据混合具有跨骨干的可迁移性，且学习到的估计器优于基于特征空间距离或困惑度的手工指标。训练动态分析显示，中间训练模型从微调第一步起就优于基线，且差距随时间扩大，证实了其提供了根本性更好的初始化。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "论文未明确列出局限，但根据内容可推断：当前工作主要集中于模拟环境中的机器人操作任务，其在真实物理机器人上的有效性有待进一步验证。此外，邻近度估计器的性能依赖于用于提取特征的冻结VLM的质量，这可能引入偏差。未来工作可以探索将数据选择引擎扩展到更广泛的具身智能领域（如导航、人机交互），并研究如何将中间训练与更高效的VLA架构设计相结合。作者承诺将发布所有代码、数据和模型以促进未来研究。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. A Vision-Language-Action Model for Adaptive Ultrasound-Guided Needle Insertion and Needle Tracking",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n超声引导下的针头插入是一项关键但具有挑战性的医疗程序，其难点在于动态的成像条件和针头可视化的困难。本文提出了一种用于机器人超声系统的视觉-语言-动作模型，旨在实现自适应、自动化的超声引导针头插入与跟踪。该框架将针头跟踪与插入控制统一起来，基于实时感知的针头位置和环境信息进行动态调整，以提高手术的安全性和成功率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "超声引导针头插入在经皮手术中应用广泛，但高度依赖操作者的技能，在资源有限的环境中尤为困难。传统的自动化方法依赖于手工设计的模块化流程，在面临遮挡、成像伪影和针尖间歇性不可见等动态挑战时性能下降。这些方法缺乏对动态环境的高层推理和泛化能力。因此，需要一种能够统一感知与动作、具备上下文感知能力的智能控制框架来提升手术的鲁棒性和适应性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一个统一的视觉-语言-动作框架，首次将自适应、自动化的超声引导针头插入与跟踪集成于机器人超声系统。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了跨深度融合跟踪头，整合视觉骨干网络的浅层位置特征和深层语义特征，实现实时、端到端的针头跟踪。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入了轻量级的跟踪条件寄存器，以参数高效的方式对预训练视觉骨干进行任务导向的特征调节。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了不确定性感知控制策略和异步VLA管道，确保在成像不确定情况下的手术安全，并解耦视觉分析与动作生成以满足不同实时性要求。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "该方法基于Qwen2.5-VL-3B模型构建。系统接收超声图像观测和语言指令，首先通过集成了跟踪条件寄存器的预训练视觉编码器提取特征。随后，专用的跨深度融合跟踪头利用来自视觉编码器不同深度的特征，通过语义融合和位置相关操作预测针头位置。获取针头位置后，不确定性感知控制策略指导大型语言模型生成插入动作（包括针头角度、插入速度和探头移动速度）。整个流程通过异步管道运行，跟踪分支（~25 FPS）与动作生成分支（~10 FPS）解耦，从而同时保证实时跟踪和精确控制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明与性能",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在针头跟踪任务上，所提方法在跟踪精度上 consistently 优于最先进的跟踪器。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在针头插入任务上，与手动操作和传统自动化方法相比，该方法实现了更高的插入成功率并显著减少了手术时间。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "异步管道设计确保了系统能够同时维持高帧率的实时跟踪（~25 FPS）和基于LLM的精确动作生成（~10 FPS）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实验结果表明，该VLA框架为基于机器人超声的智能干预提供了有前景的方向。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "论文指出，由于超声图像固有的高动态性、噪声以及与其他模态相比目标特征不清晰，且机器人超声动作数据集稀缺，针对超声程序的VLA模型研究仍然有限。尽管所提框架展现了优越性能，但其依赖于大型预训练模型，计算和数据需求较高。未来工作可探索在更广泛的临床场景和数据集上验证模型的泛化能力，并进一步优化模型效率以适配资源受限的部署环境。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出PokeVLA，一个轻量级但功能强大的具身操作基础模型，旨在解决现有视觉-语言-动作模型效率低下、缺乏高层知识和空间感知的问题。该模型通过两阶段训练范式，将视觉-语言理解有效注入动作学习，并在仿真和真实世界实验中展现了卓越的性能与泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有视觉-语言-动作模型在机器人操作中存在效率低下、计算成本高以及预训练视觉语言模型与具身操作任务之间存在领域鸿沟等问题。具体表现为缺乏对操作相关表征的细粒度刻画、多视角空间一致性不足以及无法预测高层任务相关知识，导致模型在复杂指令和扰动环境下的泛化能力受限。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了一个包含约240万样本的大规模具身多模态预训练数据集，涵盖空间定位、功能可供性和具身推理任务，用于预训练轻量级视觉语言模型PokeVLM。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种学习操作相关表征的新方法，包括多视角一致的目标语义学习和几何特征对齐，并设计了一个新颖的动作头，通过动作查询高效地将这些表征注入动作学习空间。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO-Plus基准测试和真实世界部署中进行了广泛实验，证明了模型在成功率和抗扰动鲁棒性方面均达到最先进水平，并计划开源代码、模型权重和数据集脚本以促进社区发展。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "PokeVLA采用两阶段训练框架。第一阶段，基于Prismatic-VLM框架，使用精心策划的多模态数据集预训练一个紧凑的视觉语言模型，使其获得对具身场景的理解和空间参考能力。第二阶段，通过多视角目标感知语义学习、几何对齐和一个新颖的动作专家，将操作相关表征注入动作空间。具体包括引入可学习特殊令牌进行多视角一致的目标分割，利用前馈几何基础模型增强空间感知，以及采用交叉注意力机制聚合视觉特征、语义令牌等信息并注入动作专家。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在大型仿真基准LIBERO-Plus上，PokeVLA取得了最先进的性能，总成功率分别超过基线模型OpenVLA-OFT和VLA-Adapter 4.0%和2.5%。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在泛化实验中，模型仅在原始LIBERO数据集上训练，然后在多种环境变化和扰动下直接评估，其平均成功率分别超过OpenVLA-OFT和VLA-Adapter 9.7%和20.2%，展示了强大的泛化能力。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实世界环境中，PokeVLA在涉及空间和颜色参考的任务上，成功率比同类规模的基线方法提高了12.5%；当引入扰动时，性能差距进一步扩大到20.0%，凸显了其增强的鲁棒性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管论文未明确阐述局限，但基于现有方法推断，模型可能仍受限于预训练数据的质量和覆盖范围，以及在极端复杂或动态未知环境中的长期规划能力。未来工作可探索更高效的数据收集与合成方法，扩展模型对物理交互和长期任务序列的理解，并进一步压缩模型规模以适配更广泛的边缘计算平台。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. Temporal Difference Calibration in Sequential Tasks: Application to Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文针对机器人视觉-语言-动作（VLA）模型在序列任务中的不确定性量化问题，提出了一个时序校准的正式框架。通过将时序校准问题与强化学习中的价值函数估计相联系，我们引入了基于时序差分（TD）的校准方法。实证结果表明，该方法在模拟和真实机器人数据上均能提升校准性能，并揭示了VLA的单步动作概率在TD校准下可作为有效的黑盒不确定性估计器。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管VLA模型在机器人学中取得了显著进展，但在序列决策任务中，如何评估和改进模型置信度的校准（即置信度与实际成功概率的对齐）仍是一个未充分探索的挑战。传统校准研究主要集中于单步分类或回归问题，而序列任务中成功标签延迟、当前决策置信度依赖于未来及过去决策等特点，使得直接应用现有方法变得困难。因此，亟需一个能够处理部分观测轨迹和延迟反馈的序列校准框架。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "首次为序列任务中的校准问题提供了正式的问题表述，将VLA故障检测的最新研究与更广泛的校准文献统一到一个连贯的框架中。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "建立了序列校准与强化学习中价值预测之间的根本性联系，证明了在二元结果下，时序Brier分数的风险最小化器与VLA策略的价值函数一致。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "基于此联系，提出了名为时序差分Q校准（TDQC）的新方法，将时序差分价值估计作为一种原则性的时序校准机制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实证表明，TDQC方法仅使用动作概率即可达到或超越需要访问策略隐藏状态的先进方法（如SAFE）的校准性能，这对于评估黑盒模型至关重要。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "作为TDQC方法的副产品，所得的价值预测器可用于通过引导动作选择来进一步提升基线策略的成功率。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本研究将序列任务建模为部分可观测马尔可夫决策过程（POMDP）。核心方法是引入时序Brier分数作为评估序列校准的指标，并证明其最小化问题等价于学习策略的价值函数。这一关键联系使得能够利用强化学习中的时序差分（TD）学习算法进行校准。TDQC方法利用从策略π采样的带标签轨迹校准数据集，通过TD损失来训练一个成功预测函数f，该函数可以仅基于动作概率（黑盒）或结合模型内部特征（白盒）进行预测。TD的引导机制提供了更优的偏差-方差权衡，从而实现了更有效的时序校准。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个VLA模型（如OpenVLA, π0, π0-FAST, UniVLA）和基准测试（如LIBERO）上进行了评估，并使用了基于π0-FAST收集的真实机器人Franka数据集。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "关键指标是时序Brier分数，实验结果显示TDQC方法 consistently优于使用二元交叉熵训练的传统预测器。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "有趣的是，与近期使用不同校准技术的研究结论相反，本研究发现当使用TD进行校准时，VLA的单步动作概率能够产生具有竞争力的不确定性估计。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TDQC损失无论是应用于SAFE的特征还是直接应用于动作概率，都是实现在LIBERO基准上达到最先进早期检测结果的关键要素。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "附加实验表明，利用TDQC得到的价值预测器来引导策略的动作选择，可以将OpenVLA在LIBERO上的成功率提升约15%。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文工作主要集中于情节式任务和二元成功结果的校准。未来研究方向包括将框架扩展到连续结果或更复杂的奖励信号，探索在线或持续学习环境下的校准，以及研究如何将校准后的不确定性估计更有效地集成到机器人安全机制和决策循环中。此外，虽然TDQC在黑盒设置下表现良好，但在模型内部特征完全可用时，如何最优地结合白盒信息仍有进一步探索的空间。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. Cortex 2.0: Grounding World Models in Real-World Industrial Deployment",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n工业机器人操作需要跨平台、跨任务和动态物体分布的可靠长时程执行能力。现有视觉-语言-动作模型虽具泛化性，但其反应式本质难以应对长时程任务的累积失败风险。Cortex 2.0通过引入基于世界模型的规划范式，在视觉潜在空间中生成并评估未来轨迹，实现了从反应式控制到规划-执行范式的转变。该系统在复杂工业任务中展现出超越现有方法的鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260423_045136/papers/2604.20246v1/images/2604.20246v1_p1_1.jpeg",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "图1展示了Cortex 2.0从当前观测生成多个候选未来轨迹，并通过PRO模块评分选择最优轨迹的规划-执行流程。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "工业级机器人操作面临不可逆动作、长时程任务中失败会累积、以及单一未恢复错误可能中断整个生产流程的严峻挑战。尽管现有视觉-语言-动作模型在跨任务和跨平台泛化方面表现出色，但其本质是反应式的：每个动作仅基于当前观测选择，缺乏对未来结果的显式推理。这种设计在面对杂乱、频繁遮挡和接触密集的非结构化工业环境时尤为脆弱，导致在长时程任务中失败率较高。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "世界模型增强的VLA架构：将视觉潜在世界模型集成到Cortex中，实现了k步前瞻规划，从反应式模式转向规划-执行模式。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PRO评分模块：引入多标准评分函数，评估候选轨迹的任务进度、完成可能性和风险可能性，为动作头生成优势信号。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "跨平台规划能力：由于规划在视觉空间中进行，同一规划循环可无缝迁移至单臂、双臂乃至人形机器人平台。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "工业级基准验证：在四种复杂度递增的真实世界任务上进行了系统评估，在所有任务中均取得了最高成功率且无需人工干预。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Cortex 2.0采用四层分层设计，统一了感知、规划、推理与控制。高层视觉-语言模型编码场景并生成结构化任务上下文。世界模型在视觉潜在空间中生成k个候选未来轨迹。过程-奖励算子模块根据任务进度、风险和完成可能性对这些轨迹进行评分和排序。最终，基于流匹配的动作头根据选定的最优轨迹和优势信号生成连续的动作块。规划在视觉潜在空间中进行，确保了跨平台的可迁移性，而平台特定的适配则通过轻量级动作映射模块处理。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "评估平台：在单臂和双臂操作平台上进行验证。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "任务设置：包含拾取放置、物品与垃圾分拣、螺丝分拣和鞋盒拆包四种复杂度递增的任务。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "环境挑战：系统在具有严重杂乱、频繁遮挡和接触密集操作特征的非结构化环境中进行测试。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "对比基线：与最先进的视觉-语言-动作基线模型进行比较。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "主要结果：Cortex 2.0在所有任务中均一致优于基线模型，在反应式策略容易失败的环境中保持了高可靠性，证明了基于世界模型的规划在复杂工业环境中的有效运行能力。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "论文指出，尽管Cortex 2.0取得了显著进展，但仍存在一些局限。世界模型在视觉潜在空间中生成轨迹，其保真度可能影响PRO评分的准确性，且规划过程增加了推理时间开销。力反馈作为可选输入，其集成程度可能因平台而异。未来工作方向包括：进一步优化世界模型的预测精度和推理效率；探索更紧密的多模态传感融合；将系统扩展至更动态和协作的工业场景；并持续利用从实际部署中收集的海量数据来迭代改进模型性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "6. JoyAI-RA 0.1: A Foundation Model for Robotic Autonomy",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n开放世界中的机器人自主性长期受限于数据多样性不足与跨具身泛化能力薄弱。本文提出JoyAI-RA，一个专为通用机器人操作设计的视觉-语言-动作具身基础模型。该模型通过整合多源异构数据与统一动作空间，有效弥合了不同具身形态间的语义鸿沟，在仿真与真实世界任务中均展现出卓越的泛化性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实现开放世界中的鲁棒机器人自主性需要策略能泛化至多样化的任务、场景与环境。尽管大规模机器人学习与具身基础模型已取得进展，但两大挑战依然存在：一是现有机器人数据集在规模与任务覆盖上不足，限制了行为先验的广度与分布外鲁棒性；二是不同机器人具身形态间的巨大差异阻碍了有效的跨具身行为知识迁移。JoyAI-RA旨在通过一个整合多源数据的VLA基础模型，同时应对数据多样性与具身鸿沟这两个紧密耦合的瓶颈。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了JoyAI-RA，一个面向开放世界通用机器人操作的视觉-语言-动作具身基础模型。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了一个多源多级预训练框架，首次将网络数据、自我中心人类操作视频、仿真生成轨迹和真实机器人数据统一在一个训练流程中。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过统一动作空间与多级训练策略，有效减少了具身鸿沟，提升了跨具身行为迁移能力，并在仿真与真实世界评估中取得了领先的下游性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "JoyAI-RA采用模块化架构，包含负责视觉语言理解的VLM骨干和基于Perceiver架构的感知-动作专家。其核心创新在于多源数据整合与统一动作空间设计。模型从四类数据源学习：多模态网络数据提供语义先验；大规模自我中心人类视频（EgoLive数据集）提供丰富的操作多样性；仿真数据提供可扩展的动作监督；真实机器人数据则捕捉物理部署中的接触不确定性与硬件约束。为桥接不同数据源，模型定义了相机坐标系下的末端执行器表示和固定维度的统一动作向量，通过掩码机制适配不同形态的机器人。训练采用三阶段渐进策略：VLM协同预训练、VLA协同预训练和VLA后训练，以稳定整合异构知识。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "数据构成与分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "预训练数据由四部分构成：跨具身仿真数据（24%）、人类自我中心数据（33%）、多模态网络数据（12%）和真实机器人数据（31%）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "人类数据集EgoLive覆盖1969个物体类别和1796个动作类别，包含超过一万个任务，涵盖家庭、零售、物流等多种场景，并提供了细粒度的逐帧子任务标注。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "真实机器人数据集整合了开源多具身数据集与自采数据集JDAgibot，其统计显示了丰富的子任务、操作技能、动作与物体类别分布。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验与性能",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "论文指出，JoyAI-RA在仿真和真实世界基准测试中均优于现有最先进方法，尤其是在具有泛化需求的多样化任务上。这验证了多源异构预训练与动作空间统一对于提升机器人自主性的价值。模型通过整合互补的数据源，获得了必要的语义覆盖、行为多样性和具身感知的监督，从而能够泛化到多样的任务和机器人具身体。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "尽管整合了多源数据，但大规模数据收集不可避免地会引入噪声，如何更有效地清洗和利用噪声数据是未来的方向。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "当前工作侧重于操作策略学习，对于更复杂的动态环境交互、长期规划以及与人类的紧密协作等开放挑战，仍需进一步探索。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "模型架构和训练流程相对复杂，未来的工作可能致力于简化流程、提升训练效率，并探索更高效的跨模态与跨具身知识迁移机制。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
