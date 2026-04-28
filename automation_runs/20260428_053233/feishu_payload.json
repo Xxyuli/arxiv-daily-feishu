@@ -1,0 +1,1909 @@
+{
+  "title": "2026-04-28",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了12篇论文，研究主题聚焦于视觉-语言-动作（VLA）模型在机器人领域的集成、部署、安全、数据工程及人机交互等方向，输出内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Modular Sensory Stream for Integrating Physical Feedback in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.23272v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CF-VLA: Efficient Coarse-to-Fine Action Generation for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.24622v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.24447v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RL Token: Bootstrapping Online RL with Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.23073v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Vision-Language-Action Safety: Threats, Challenges, Evaluations, and Mechanisms",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.23775v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "$M^2$-VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.24182v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AsyncShield: A Plug-and-Play Edge Adapter for Asynchronous Cloud-based VLA Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.24086v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Breaking Lock-In: Preserving Steerability under Low-Data VLA Post-Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.23121v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.01581v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.23001v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning Human-Intention Priors from Large-Scale Human Demonstrations for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.24681v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Move-Then-Operate: Behavioral Phasing for Human-Like Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.23620v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-04-28",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. Modular Sensory Stream for Integrating Physical Feedback in Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出MoSS（Modular Sensory Stream）框架，旨在将多种物理感官信号（如触觉与力矩）集成到预训练的视觉-语言-动作模型（VLA）中，以提升机器人在接触丰富操作任务中的性能。通过解耦的模态流与联合跨模态自注意力机制，MoSS能够灵活处理异构物理反馈，并采用两阶段训练策略与未来物理信号预测辅助任务，实现稳定且协同的性能增益。实验表明，MoSS在真实世界的接触丰富操作任务中显著优于现有基线方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "人类在现实世界中依赖视觉之外的多种物理反馈（如触觉、力矩）进行灵巧操作。然而，现有的视觉-语言-动作模型（VLA）仅依赖视觉观察生成动作，在处理接触丰富操作时存在根本性局限。近期工作尝试将单一物理感官信号融入VLA，但未能捕捉真实世界交互的异构性与互补性，且简单扩展至多模态时无法稳定获得性能增益。因此，亟需一个通用且可扩展的框架，能够有效整合多种物理信号，实现可靠的灵巧操作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出MoSS模块化框架，通过解耦模态流与联合跨模态注意力机制，无缝增强预训练VLA以利用物理感官信号。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入两阶段训练方案与未来物理信号预测辅助目标，保留预训练VLA先验的同时确保新模态的有效利用。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计接触丰富的真实世界操作任务（含触觉与力矩反馈），证明MoSS在性能上持续且累积地超越基线方法。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MoSS基于预训练的扩散式VLA构建。首先，在动作专家模块中附加解耦的模态流（如触觉流、力矩流），每个流独立处理对应物理信号，并通过联合跨模态自注意力层实现信息交换。为避免新流破坏预训练参数，采用两阶段训练：第一阶段冻结预训练VLA，仅训练物理信号流以预对齐表示；第二阶段联合微调整个模型。此外，引入未来物理信号预测作为辅助任务，鼓励模型内化物理交互动态，提升动作生成质量。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在四个接触丰富的真实世界操作任务（Unstack Cup、PnP Egg、Board Erase、Plug Insertion）上评估MoSS。硬件平台为7自由度Franka Research 3机械臂与Robotiq 2F-85夹爪，配备AnySkin触觉传感器（每指5个传感单元，共30维）与关节力矩传感器（7维）。基线包括GR00T N1.5、π0及其单模态增强版本（Tactile-VLA、ForceVLA、TA-VLA）。结果显示，MoSS在单模态与多模态设置下均取得最佳或次优平均成功率（如多模态时49.0%），且多模态融合带来累积性能增益。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前MoSS主要针对触觉与力矩两种物理信号进行验证，未来可扩展至更多模态（如力、温度、振动）。此外，两阶段训练虽稳定，但第一阶段冻结预训练参数可能限制新模态的表示能力，未来可探索更灵活的渐进式训练策略。最后，MoSS在Plug Insertion任务上性能提升有限（25.0%），表明高精度接触任务仍需更细粒度的物理反馈或感知融合机制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. CF-VLA: Efficient Coarse-to-Fine Action Generation for Vision-Language-Action Policies",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出CF-VLA，一种面向视觉-语言-动作（VLA）策略的高效粗到细动作生成框架。针对基于流的VLA策略因从无信息高斯噪声开始、需多步迭代推理而导致的效率低下问题，CF-VLA将动作生成重构为两个阶段：粗初始化阶段构建一个动作感知的起始点，细阶段则执行单步局部修正。该方法在CALVIN和LIBERO基准测试以及真实机器人实验中，以极低的函数评估次数（NFE=2）实现了与高NFE基线相当甚至更优的性能，并将动作采样延迟降低了75.4%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "基于流的VLA策略虽然能对多模态连续动作进行强表达建模，但其实际部署受限于一个根本性的效率问题：动作生成从无信息的高斯噪声开始，需要多步迭代修正才能恢复有意义的动作结构，导致在实时约束下效率与质量难以兼顾。现有分析表明，流匹配的动力学过程具有内在的两阶段结构：早期主要执行从高斯先验到相关模态的全局传输，后期则聚焦于局部细节修正。然而，标准方法用一个统一的模型和同质的迭代求解器处理这两个阶段，导致在严格推理预算下，全局传输与局部修正相互竞争，产生次优的效率-质量权衡。因此，核心问题在于如何重构生成过程的起点，而非简单缩短采样轨迹。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种粗到细的两阶段VLA框架，显式分离全局对齐与局部修正，该框架即插即用，可无缝应用于任意基于流的VLA策略。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种方差感知的端点分布公式，将高斯噪声转化为更接近有效动作流形的动作先验引导（AP-guided）初始化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种分步训练策略，稳定了跨阶段耦合，实现了高效的低步生成。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "CF-VLA将动作生成分解为两个功能阶段。粗初始化阶段的目标不是预测最终动作，而是塑造AP-guided初始化分布的几何形状。它通过KL散度优化一个关于端点速度的条件后验分布，将高斯噪声转化为一个偏向动作流形的结构化初始化。细阶段则在此初始化基础上，执行一个固定时间步的单步局部修正，以恢复最终动作。为稳定训练，该方法采用分步策略：第一阶段（稳定预热）在受控监督下训练端点表示，并使用代理输入训练修正分支；第二阶段（联合优化）在粗输出变得足够结构化后，切换至完整的粗到细目标进行联合训练。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO和CALVIN两个标准语言条件操作基准上进行模拟评估，并在真实机器人上验证泛化能力。所有模型在8块NVIDIA A100 GPU上使用PyTorch FSDP训练，全局批次大小为16，学习率为5e-5。主要基线包括强流匹配策略π0.5和最相关的低NFE基线MIP。评估以NFE（函数评估次数）作为核心效率轴，对比了不同NFE设置下的方法。CF-VLA在NFE=2的严格预算下，在LIBERO的四个子套件上平均成功率达到96.5%，在CALVIN的D→D协议下平均任务长度为3.67，均优于或匹配NFE=10的π0.5基线。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前CF-VLA的粗阶段通过KL散度学习一个高斯后验分布来塑造初始化，其表达能力受限于高斯假设。未来工作可以探索更灵活的分布形式（如混合高斯或归一化流）来进一步提升初始化质量。此外，虽然本文在模拟和真实机器人上验证了有效性，但方法在更复杂、更动态的环境以及更长的操作序列上的泛化能力仍有待进一步研究。将粗到细的生成思想扩展到其他类型的生成式策略（如扩散策略）也是一个有价值的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文针对视觉-语言-动作（VLA）模型在机器人上部署时面临的实时推理瓶颈，系统分析了异构边缘加速器（GPU/XPU/NPU）上的模型-硬件协同特性。通过构建跨加速器排行榜，揭示了VLA推理中计算密集的VLM骨干与内存密集的动作专家两阶段模式，并据此提出DP-Cache和V-AEFusion优化方法，在GPU和边缘NPU上分别实现最高2.9倍和6倍的加速。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLA模型在通用机器人控制中展现出巨大潜力，但其在机器人上的部署受限于实时推理、成本和能耗约束。现有评估多依赖桌面级GPU，忽略了异构边缘加速器（如NPU、XPU）带来的权衡与机遇。本文旨在通过模型-硬件协同表征，为低成本VLA部署提供系统分析，回答两个核心问题：哪些模型-硬件组合能在成本/能耗约束下满足控制频率要求？VLA推理在实际端到端循环中的瓶颈究竟是什么？",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了异构VLA-XPU排行榜，系统评估了代表性VLA流水线在多种加速器上的端到端性能，支持成本、能耗和时间（CET）多维度排序。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过细粒度分析和Roofline模型，揭示了VLA推理中计算密集的VLM骨干阶段与内存密集的动作专家阶段的两阶段瓶颈模式。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "基于瓶颈洞察，提出了DP-Cache（减少扩散冗余）和V-AEFusion（异步流水线并行）优化方法，在GPU和边缘NPU上分别实现最高2.9倍和6倍的端到端加速。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文首先将VLA模型按参数量分为小消费者（<1B）和大消费者（≥1B），将硬件按峰值算力分为基础、标准和超算三级，并构建兼容性矩阵。然后，建立跨加速器排行榜，以延迟为可行性门控，结合成本、能耗和时间（CET）进行多维度评估。通过Roofline分析和端到端剖析，发现VLA推理呈现两阶段特征：VLM骨干为计算密集（操作强度840 FLOPs/Byte，高于RTX 4090脊点330 FLOPs/Byte），动作专家为内存密集（操作强度64.5 FLOPs/Byte，低于所有测试平台的脊点）。基于此，提出DP-Cache（利用扩散过程的时间冗余）和V-AEFusion（将VLM与动作专家异步流水线化）两种加速策略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在多种硬件平台上进行，包括NVIDIA RTX 4090、Jetson Thor、AGX Orin、Intel B60 Pro、Ascend 310B/310P等。使用LIBERO基准的四个子任务（Spatial、Object、Goal、Long）评估模型能力（成功率），通过物理功率计测量能耗。主要发现包括：模型大小并非推理速度的可靠指标（如小模型Diffusion Policy因100步去噪而慢于大模型π0的4步去噪）；多维度CET分析显示最优硬件选择因模型和指标而异（如π0在延迟优先时选RTX 4090，成本优先时选Intel B60 Pro，能耗优先时选Jetson Thor）。优化方法DP-Cache和V-AEFusion在GPU上实现1.9倍和1.3倍加速，联合优化达2.9倍；在边缘NPU上达6倍，且任务成功率仅轻微下降。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文的评估主要基于LIBERO仿真环境，未来需在真实机器人（如Franka臂）上验证。当前优化方法针对特定模型结构（如π0），未来可探索更通用的加速框架。此外，排行榜目前仅覆盖有限硬件平台，未来将扩展至更多XPU和新兴加速器。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. RL Token: Bootstrapping Online RL with Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出了一种名为RL Token (RLT) 的轻量级方法，旨在高效地对预训练的视觉-语言-动作模型进行在线强化学习微调。该方法通过引入一个紧凑的“RL Token”作为状态表示，并训练轻量级的Actor-Critic网络，使得大型VLA模型能够在仅需数小时真实机器人实践的情况下，显著提升操作任务的精度与速度。实验证明，RLT在多项高精度任务上，不仅将关键阶段的速度提升了3倍，成功率也大幅提高，甚至在某些任务上超越了人类遥操作的速度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管预训练的视觉-语言-动作模型（VLA）能够“开箱即用”地执行多种操作技能，但在需要毫米级精度的真实世界任务中，其执行速度慢、成功率低，且容易在关键阶段因微小误差而失败。强化学习（RL）提供了一种通过在线实践来优化策略的自然途径，但直接对大型VLA模型进行在线RL微调面临计算成本高、样本效率低下的挑战。因此，核心问题在于如何结合VLA强大的泛化能力与轻量级在线RL的高样本效率，以实现快速、精确的机器人操作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出RL Token (RLT) 方法，通过一个轻量级的编码器-解码器结构，从冻结的VLA中提取一个紧凑的“RL Token”表示，作为在线RL的高效状态接口。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了一种轻量级的Actor-Critic在线RL框架，该框架以VLA的参考动作块为条件进行动作细化，并通过正则化项将学习策略锚定在VLA行为附近，将在线RL转变为对已有良好行为的局部优化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在四项高精度真实机器人任务（螺丝安装、扎带紧固、充电器插入、以太网线插入）上验证了RLT的有效性，在数小时甚至数分钟的在线训练内，显著提升了任务成功率和执行速度，部分任务速度超越人类遥操作。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "RLT方法分为两个阶段。第一阶段是VLA适配：在少量任务特定演示数据上，训练一个附加的编码器-解码器Transformer，以从VLA的深层特征中提取一个紧凑的“RL Token”（z_rl）。该过程通过自回归重建损失进行训练，确保RL Token保留了任务相关的预训练知识。第二阶段是在线RL微调：冻结VLA和RL Token提取器，训练轻量级的Actor（π_θ）和Critic（Q_ψ）网络。Actor以RL Token和VLA的参考动作块（ã）为输入，输出一个高斯动作分布，并通过最大化Critic评估值与最小化与参考动作的KL散度（或L2距离）来优化。Critic则通过标准的离策略TD学习来评估状态-动作块的价值。此外，还引入了参考动作丢弃（Reference Action Dropout）技巧，防止Actor过早地依赖参考动作而停止学习改进。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验设置与结果",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在四项需要高精度的真实机器人操作任务上进行：螺丝安装、扎带紧固、充电器插入和以太网线插入。RLT使用π0.6作为基础VLA模型，并采用SERL框架进行在线RL训练。实验结果表明，RLT在所有任务上均显著提升了成功率，例如在最具挑战性的螺丝安装任务中，成功率从20%提升至65%。在任务的关键高精度阶段，RLT将执行速度提升了高达3倍。值得注意的是，在部分任务（如扎带紧固）中，RLT训练出的策略在速度上甚至超越了专家遥操作，同时保持了高可靠性。这些结果证明了RLT在无需大量任务特定工程的情况下，实现高性能机器人操作的潜力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前RLT方法依赖于一个预训练的VLA模型，其性能上限受限于VLA的初始能力。此外，RL Token的提取需要少量任务特定的演示数据，这在一定程度上限制了其零样本泛化能力。未来的工作可以探索如何进一步减少对任务特定演示的依赖，例如通过无监督或自监督的方式学习RL Token。另一个方向是将RLT扩展到更复杂的长期任务，并研究如何自动调整正则化系数β以平衡探索与利用。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. Vision-Language-Action Safety: Threats, Challenges, Evaluations, and Mechanisms",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n视觉-语言-动作（VLA）模型正成为具身智能的统一基础，但其物理具身特性带来了全新的安全挑战，包括不可逆的物理后果、多模态攻击面、实时性约束、长程轨迹误差传播以及数据供应链漏洞。本文首次对VLA模型安全进行了全面综述，沿着攻击时机（训练时 vs. 推理时）和防御时机（训练时 vs. 推理时）两条平行时间轴，系统梳理了威胁、防御、评估与部署四个维度的研究现状，并指出了关键开放问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLA模型在机器人领域取得了前所未有的泛化能力，但其物理具身特性引入了与纯文本LLM和经典机器人安全截然不同的安全挑战：不可逆的物理后果、跨视觉-语言-状态的多模态攻击面、实时防御的延迟约束、长程轨迹中的误差传播，以及数据供应链的独特脆弱性。然而，现有文献分散在机器人学习、对抗机器学习、AI对齐和自主系统安全等多个社区，缺乏统一视角。因此，本文旨在提供一个系统化的VLA安全全景图，将安全确立为与能力同等重要的首要设计目标。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了统一的威胁与防御分类法，沿攻击时机（训练时/推理时）和防御时机（训练时/推理时）两条时间轴组织现有工作，并识别覆盖缺口。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "系统综述了针对VLA模型的攻击（数据投毒、后门、对抗补丁、跨模态扰动、语义越狱、冻结攻击等）及相应防御机制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "首次结构化分析了现有VLA安全基准与评估指标，指出了当前评估方法的关键不足。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "从真实世界部署视角，调查了六大领域的安全挑战，并提炼了跨领域安全模式与最紧迫的开放问题。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文采用综述方法，首先界定VLA安全范围，将其与纯文本LLM安全和经典机器人安全区分开来，并回顾VLA模型的基础（架构、训练范式、推理机制）。随后，通过攻击、防御、评估和部署四个透镜审视文献：训练时威胁包括数据投毒和后门（含物理触发、时间一致性和状态空间后门）；推理时攻击涵盖语义越狱、视觉扰动和物理干预；防御则覆盖训练时对齐、策略优化和人类反馈，以及推理时的决策层护栏、运行时监控和物理故障安全机制。评估部分分析了多级基准、不确定性校准及各类指标。最后，在六个部署领域（自动驾驶、家庭、工业、医疗、服务、户外）中讨论安全挑战。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文作为综述，不包含新实验，但系统梳理了现有基准与评估方法。在评估部分，详细分析了五类安全基准：对抗鲁棒性基准、任务级安全基准、综合能力与安全基准、越狱与对齐基准、运行时监控与语义对齐基准。同时，归纳了任务级、行为级、鲁棒性以及复合与部署导向的四类指标，并指出当前评估在标准化、物理可实现性和长程轨迹鲁棒性方面的不足。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "具身轨迹的认证鲁棒性：需要为多步动作序列提供可证明的安全保证。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "物理可实现的防御：防御机制必须能在真实世界的延迟和感知约束下有效运行。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "安全感知训练：将安全约束直接融入VLA模型的训练目标中。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "统一运行时安全架构：设计能够实时监控并干预不安全行为的系统级框架。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "标准化评估：建立跨领域、可复现的VLA安全基准与指标。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "生命周期安全：涵盖持续学习、模型更新和车队级部署中的安全维护。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "6. $M^2$-VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 M²-VLA，一种基于通用视觉语言模型（VLM）的机器人操作框架。通过引入层混合（Mixture of Layers, MoL）策略和元技能模块（Meta Skill Module, MSM），该框架在不微调 VLM 参数的前提下，有效弥合了高层语义理解与低层精确控制之间的鸿沟，并在仿真和真实环境中展现出强大的泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前视觉-语言-动作（VLA）模型普遍采用端到端微调范式，这虽然有效，但会损害视觉语言模型（VLM）固有的泛化能力，并导致灾难性遗忘。例如，现有 VLA 模型在域内任务上表现良好，但在面对新颖指令或物体时性能骤降，且视觉问答（VQA）能力严重退化。本文认为，保留语义理解是鲁棒操作的基本前提，因此旨在探索如何在不牺牲 VLM 泛化能力的前提下，将其适配为机器人操作的强大骨干。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出层混合（MoL）机制，通过从 VLM 各层中动态筛选和聚合任务关键信息，弥合高层语义与低层控制之间的鸿沟。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出元技能模块（MSM），通过构建和检索历史成功轨迹中的元技能，在轻量级动作头中引入强归纳偏置，提升模型容量和轨迹学习效率。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在仿真和真实环境中验证了 M²-VLA 的有效性，表明通用 VLM 可直接作为高性能机器人操作骨干，且无需微调其参数。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "M²-VLA 采用冻结的预训练 VLM 作为感知骨干，以保留其泛化能力。模型包含特征提取和动作生成两个主要流。特征提取流使用 DINOv2 和 SigLIP 编码视觉观测，并与语言指令和可学习查询一起输入 VLM，得到多尺度隐状态。动作生成流则采用去噪 Transformer 头，以迭代方式从噪声中重建动作。MoL 在每个动作头层中通过三个解耦的注意力分支（分别处理查询、视觉和动作隐变量）动态筛选 VLM 各层特征。MSM 则维护一个外部记忆队列，存储感知-动作对作为元技能，在去噪过程中通过交叉注意力检索并融合相关元技能，以指导动作精化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 LIBERO 仿真套件（包括 Spatial、Object、Goal 和 Long 四个子套件）和真实机器人平台上进行。在泛化任务中，M²-VLA 在指令跟随（同义改写指令下性能下降仅 29.4%）和新颖物体操作（性能下降仅 30.4%）上显著优于 OpenVLA 和 VLA-Adapter 等基线。在仿真标准套件上，M²-VLA 在所有四个子套件上均达到或超越现有最先进方法。真实世界实验进一步验证了其在多种操作任务中的鲁棒性。消融研究证实了 MoL 和 MSM 各自的关键贡献。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "当前方法主要依赖单步或短视的动作预测，未来可探索长时域任务中的时序依赖建模。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MSM 的记忆队列在训练过程中动态更新，未来可研究更高效的记忆压缩和检索策略以支持大规模部署。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "模型在真实环境中的泛化能力仍需在更多样化的物体和场景下进一步验证。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "7. AsyncShield: A Plug-and-Play Edge Adapter for Asynchronous Cloud-based VLA Navigation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 AsyncShield，一种即插即用的边缘适配框架，用于解决云端视觉-语言-动作（VLA）模型在移动机器人导航中因网络抖动和推理延迟导致的时空错位问题。该框架摒弃了传统的黑盒时序预测，转而采用确定性的物理白盒空间映射，通过维护时序位姿缓冲区和运动学变换，将时间延迟精确转换为空间位姿偏移，从而恢复 VLA 的原始几何意图。为了在意图恢复保真度和物理安全性之间取得平衡，边缘适配被建模为约束马尔可夫决策过程（CMDP），并通过 PPO-Lagrangian 算法求解，使强化学习适配器能够自适应地权衡跟踪 VLA 意图与响应高频激光雷达避障硬约束。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管 VLA 模型在机器人控制中展现出强大的零样本泛化能力，但其庞大的参数量通常需要云端部署。然而，云端部署会引入网络抖动和推理延迟，导致移动机器人在连续位移下产生严重的时空错位：过去自车帧中表达的过时意图在当前帧中可能空间上不正确，从而引发碰撞。现有的异步控制框架（如 RTC 和 A2C2）主要关注时间对齐，通过平滑动作块拼接或局部残差校正来缓解延迟，但这些方法在经历连续、大规模位移的移动机器人上存在根本性的逻辑缺陷——盲目平滑拟合过时路径会使机器人无法充分响应动态障碍物。此外，端到端的延迟注入训练方法难以应对现实世界中长尾、不规则的网络抖动，而基于黑盒时序预测的传统控制框架在极端通信延迟下也极易导致灾难性任务失败。因此，如何安全地将云端大模型的强大能力迁移到高度动态的移动导航任务中，仍是一个紧迫的挑战。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 AsyncShield 框架，用确定性白盒空间映射替代黑盒时间预测，并通过构建基于 CMDP 的安全执行闭环，实现大模型几何意图恢复与底层高频避障之间的自适应动态权衡。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出轻量级、独立的边缘适配策略及标准化接口，无需对云端基础模型进行任何微调，即可零样本无缝适配多种云端 VLA 模型，并可靠地泛化到多个异构移动机器人底盘。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "AsyncShield 框架的核心包括时空意图重对齐和基于 CMDP 的安全执行闭环。在时空意图重对齐中，边缘设备维护一个时序位姿缓冲区，当收到带有锚定时间戳的 VLA 数据包时，通过 SE(2) 空间中的线性插值和最短路径角度插值检索历史位姿，并利用解析运动学变换将延迟的航点从锚定自车帧重投影到当前自车帧，从而精确地将时间滞后映射为空间偏移。该机制严格将里程计漂移限制在单个通信周期内，并在收到新航点时立即重置先前误差。在安全执行闭环中，边缘适配被建模为 CMDP，状态空间融合了几何特征（重对齐路径的 5 个前瞻点）和反应式特征（2D 激光雷达数据），动作空间定义为当前自车帧中的通用局部子目标。奖励函数专注于轨迹保真度和平滑性，而安全约束则基于最小激光雷达距离独立计算成本，并通过 PPO-Lagrangian 算法自适应地平衡意图跟踪奖励与安全成本。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 OmniSafe 构建的 3D 导航环境中进行仿真实验，机器人根据 VLA 生成的局部航点导航至目标点。测试场景随机化包括空间复杂度（10m×10m 随机地图）、混合障碍物干扰（7 个静态和 4 个动态障碍物）以及跨本体动力学随机化（对机器人运动学约束施加 ±40% 的域随机化）。网络条件分为理想（确定性约 200ms 延迟、零丢包）和非理想（混合退化模型，包含重尾延迟、随机丢包和瞬态中断）。与 Naive、RTC 和 A2C2 三种基线方法对比，评估指标包括成功率（SR）、横向跟踪误差（CTE）、风险暴露率（RER）和到达时间（TTG）。实验结果表明，AsyncShield 在两种网络条件下均取得最高成功率（80.0%→76.7%）和最低风险暴露率（1.2%→1.3%），而基线方法在随机延迟下性能大幅下降。消融实验进一步验证了时序对齐、RL 适配器和安全约束各模块的必要性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 AsyncShield 主要依赖激光雷达进行局部避障，在纯视觉或传感器受限场景下的泛化能力有待进一步验证。此外，框架中的 CMDP 求解依赖于 PPO-Lagrangian 算法，其超参数（如安全阈值 d）的设定可能影响性能，未来可探索更鲁棒的约束优化方法。同时，虽然框架在仿真和真实实验中展现了零样本泛化能力，但在极端通信中断或高度动态、非结构化环境中的表现仍需更深入的研究。未来工作可考虑将 AsyncShield 扩展到多机器人协同场景，或与更高级的云端语义推理（如场景图构建）结合，进一步提升导航的智能性和安全性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "8. Breaking Lock-In: Preserving Steerability under Low-Data VLA Post-Training",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文针对视觉-语言-动作（VLA）通用策略在低数据后训练中出现的“锁定”现象，即策略过度专精于后训练数据而无法泛化到新指令的问题，提出了DeLock框架。该框架通过视觉编码器权重漂移正则化保留预训练的视觉基础，并在测试时采用对比提示引导来根据新指令调整策略的去噪动态。在八个仿真和真实世界任务上的实验表明，DeLock持续优于强基线，其性能可与使用大量精选演示后训练的最先进通用策略相媲美。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "通用机器人策略（如VLA）在预训练后展现出强大的泛化能力，但为了在特定下游任务或机器人本体上有效执行，通常需要后训练。然而，在实际部署中，收集大规模演示数据成本高昂，因此后训练常处于低数据 regime（即演示数量有限、指令覆盖狭窄）。在这种设置下，标准的监督微调（SFT）虽然能学习目标技能，但容易过度专精于后训练数据分布，导致策略在遇到后训练条件之外的新指令时难以被引导，即出现“锁定”现象。现有缓解方法通常引入额外的监督信号（如来自基础模型或辅助目标）或依赖增强数据集，但这增加了系统复杂性，且回避了一个关键问题：VLA内部的预训练先验知识是否足以在低数据设置下实现泛化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "形式化定义了VLA在低数据后训练中的“锁定”失效模式，并区分为概念锁定和空间锁定两种形式。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了DeLock框架，通过视觉编码器权重漂移正则化保留预训练的视觉基础，并结合测试时的对比提示引导（CPG）来利用保留的视觉基础引导策略。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了一个新的评估套件，包含四个基于LIBERO的仿真任务和四个基于DROID的真实世界任务，用于系统评估概念和空间推理的泛化能力。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "DeLock包含两个紧密耦合的组成部分。首先，在后训练期间，对视觉编码器参数施加L2正则化，以抑制其权重漂移，从而保留预训练的视觉基础，防止表示向狭窄的后训练分布坍缩。其次，在测试时，应用对比提示引导（CPG）：将训练指令作为负条件，新指令作为正条件，利用策略自身的条件去噪向量场之间的差异作为引导信号，调整动作生成轨迹，使其偏向新指令。CPG通过公式 v_CPG = v(τ-) + w * (v(τ+) - v(τ-)) 实现，其中w是可调引导尺度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在包含8个任务的套件上进行，包括4个LIBERO仿真任务和4个DROID真实世界任务。任务设计为成对的锁定探针：后训练演示覆盖有限的概念和/或空间变体，而评估时保持场景不变，仅改变指令中的概念或空间标记。实验对比了DeLock与强低数据后训练基线RETAIN、大规模后训练通用策略π0.5-DROID以及多个消融变体。结果表明，DeLock在OOD位置和OOD指令泛化上均显著优于基线，其性能可媲美使用更多演示的π0.5-DROID。机制分析显示，DeLock通过保留视觉基础（如注意力图所示）和利用对比引导纠正去噪偏差来缓解锁定。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前DeLock框架依赖于一个明确的负提示（即训练指令），这在某些场景下可能不易获得。此外，对比提示引导的引导尺度w需要手动调整，未来工作可探索自适应引导机制。DeLock在纯空间锁定任务上的表现仍有提升空间，未来可研究更精细的空间表示保留策略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "9. KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出了一种名为KERV的运动学修正推测解码框架，旨在加速具身视觉-语言-动作（VLA）模型的推理。该框架创新性地将VLA模型的令牌域与运动学域预测相结合，利用基于运动学的卡尔曼滤波器补偿推测解码中的令牌错误，并动态调整接受阈值，从而在几乎不损失成功率的情况下实现27%~37%的推理加速。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLA模型在机器人控制中采用令牌域范式，但推理速度慢。推测解码（SD）可加速推理，但直接集成面临两个关键问题：一是SD依赖高代价的重新推理来处理令牌错误；二是SD的接受阈值难以确定，现有工作如Spec-VLA采用固定阈值，忽略了任务和环境的动态变化。同时，现有具身智能研究忽视了机器人运动学在优化中的作用。因此，本文旨在结合令牌域VLA模型与运动学域预测，解决上述问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "揭示了令牌域（VLA模型）与运动学域（传统运动学方法）在机器人控制中的差异，证明了二者结合的可行性与优势。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了KERV框架，利用基于运动学的卡尔曼滤波器补偿SD令牌错误，避免重新推理，并基于运动学指标动态调整接受阈值。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在现有硬件平台上实现了KERV，并通过大量实验验证了VLA-运动学结合的有效性，相比SpecVLA实现27%~37%加速且几乎无成功率损失。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "KERV框架包含两个核心机制：基于卡尔曼滤波器的补偿机制和基于运动学的阈值调整策略。补偿机制在SD发生令牌错误时，使用卡尔曼滤波器预测当前动作片段的剩余部分，避免重新推理。阈值调整策略通过计算令牌ID差异并映射为运动学变异性（K_var），结合预采样信息动态调整接受阈值，实现自适应阈值优化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在LIBERO等多个具身环境中的实验表明，KERV相比朴素VLA+SD实现了1.48×~1.57×加速，相比SpecVLA实现了27%~37%加速，且成功率几乎无损失。实验还分析了预测长度（PL）和动作上下文（AC）对卡尔曼滤波器预测精度的影响，并确定了最优配置（PL=1，AC=10）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前KERV的补偿机制间歇性激活（每n步激活一次，n=4），未来可探索更灵活的激活策略。此外，阈值调整算法依赖预采样查找表，未来可研究在线自适应方法以进一步适应未知环境。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "10. Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文从数据基础设施的视角，系统综述了视觉-语言-动作（VLA）模型在机器人领域的研究进展。作者指出，VLA 的未来进步将更依赖于高保真数据引擎与结构化评估协议的协同设计，而非模型架构本身。为此，论文围绕数据集、基准测试和数据引擎三大支柱，对现有工作进行了数据驱动的分类与分析。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管 VLA 模型取得了显著进展，但数据基础设施这一核心瓶颈仍未得到充分审视。真实世界演示数据采集成本高昂且覆盖范围有限，合成数据虽可大规模生成却常缺乏物理真实性，导致模型在场景、机器人或任务变化时失效。同时，评估方面缺乏标准化协议，不同工作使用不同的任务定义、成功标准和数据划分，使得方法比较困难。因此，亟需对 VLA 相关的数据集、基准测试和数据引擎进行系统性的数据驱动分析。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一个统一的数据中心分类法，将现有工作组织为数据集、基准测试和数据引擎三大类，并阐明了它们在训练、评估和可扩展数据生产中的不同角色。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入了一个结构化的分析框架，包括基准测试的二维特征描述以及数据集与数据引擎设计选择的系统比较。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "识别了贯穿所有三个组件的三个结构性挑战：跨具身表征对齐、长时域组合任务的可靠评估、以及保持物理真实性的可扩展数据生成，并为每个挑战指出了未来工作方向。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文采用数据中心的视角，将 VLA 研究组织为三个支柱：数据集、基准测试和数据引擎。数据集分为真实世界数据集和合成数据集，从具身多样性、模态组成和动作空间公式化三个维度进行分析。基准测试根据任务复杂度和环境结构两个维度进行刻画，揭示了现有协议在组合泛化和长时域推理评估方面的结构性缺陷。数据引擎则分为基于模拟、视频重建和自动任务生成三种范式，并指出了它们在物理真实性和模拟到现实迁移方面的共同局限。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文作为综述，不包含新的实验。但通过对代表性数据集（如 Open X-Embodiment、DROID、RH20T、SynGrasp-1B、RoboCasa 等）和基准测试（如 LIBERO、CALVIN、Meta-World、RLBench、BEHAVIOR-1K、VLABench 等）的系统比较，揭示了不同设计选择下的保真度-成本权衡。基准测试的二维分析（图3）展示了任务复杂度与环境结构如何共同影响评估难度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "表征对齐：不同机器人平台和动作空间之间的表征对齐仍是一个开放挑战，需要跨具身的数据引擎和统一表示。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "多模态监督：如何有效融合视觉、语言、触觉、力觉等多模态信号以提升接触丰富操作的性能，需要进一步研究。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "推理评估：现有基准测试缺乏对组合泛化和长时域推理的可靠评估，需要设计更结构化的评估协议。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "可扩展数据生成：在保持物理真实性的前提下实现大规模数据生成，需要更先进的模拟器、生成模型和自动任务生成管道。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "11. Learning Human-Intention Priors from Large-Scale Human Demonstrations for Robotic Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出MoT-HRA，一种层次化视觉-语言-动作框架，旨在从大规模人类演示中学习操作意图先验，并将其迁移至机器人操控任务。通过构建包含220万条动作-语言片段的HA-2.2M数据集，并设计三专家解耦架构，该框架有效分离了空间轨迹、人类意图与机器人具体动作，提升了在分布偏移下的运动合理性与控制鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "人类视频蕴含丰富的操作先验，但直接用于机器人学习面临挑战：原始观测纠缠了场景理解、人体运动与具体形态动作。现有方法将人类视频视为机器人动作的噪声替代品，导致下游机器人损失覆盖有用的人类运动先验，且策略在视觉外观、视角、物体实例或形态变化时变得脆弱。本文的核心观察是，人类演示应被视作关于操作意图的结构化证据，而非机器人动作的替代品：人类手部轨迹提供与具体形态无关的空间骨架，关节手部运动捕捉时间协调与接触导向的运动偏好。因此，需要一种层次化表示来分离空间轨迹、人类意图与机器人具体动作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建HA-2.2M数据集：从异构人类视频中通过手部中心过滤、空间重建、时间分割和语言对齐，重建220万条动作-语言片段，提供可扩展的操作先验来源。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出MoT-HRA架构：一种层次化混合Transformer VLA架构，分离空间轨迹定位、潜在人类意图建模和具体形态机器人动作生成，并通过知识隔离减少人类先验学习与机器人策略学习之间的破坏性干扰。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在手部运动生成、SimplerEnv模拟和真实世界操控任务上验证：人类意图先验提升了运动合理性、空间定位和分布偏移下的控制鲁棒性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MoT-HRA将块策略分解为与具体形态无关的空间计划和学习的意图状态。给定观测图像o、语言指令w和块视界H，模型依次采样3D轨迹τ1:H，通过条件流匹配生成MANO风格手部序列m1:H及潜在意图状态hint_1:H，最后基于意图感知表示生成机器人动作a1:H。架构采用混合Transformer，包含跨任务共享注意力主干和三个任务特定专家：视觉-语言专家自回归预测离散化3D轨迹，意图专家通过条件流匹配将空间计划映射为人类运动先验，精细专家将意图感知表示映射为机器人动作块。只读键值传递实现知识隔离，防止下游损失覆盖上游表示。联合训练时，人类演示片段主要监督轨迹和意图专家，机器人操控片段监督轨迹和精细专家，保持人类运动先验稳定。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在三个场景进行：手部运动生成、SimplerEnv模拟操控和真实世界机器人任务。手部运动生成任务在Ego4D和OakInk数据集上，与Being-H0和VITRA基线比较，使用平均位移误差(ADE)、动态时间规整(DTW)、手腕旋转误差(Rot)和关节旋转误差(Joint-Rot)指标。模拟和真实世界任务评估分布偏移下的控制鲁棒性。模型在64块NVIDIA H20 GPU上训练，使用HA-2.2M和AgiBot-World数据集，全局批大小2048，优化20,000步，块视界H=15。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖重建的MANO手部姿态作为意图先验，其质量受限于手部检测和姿态估计的精度，在严重遮挡或快速运动场景下可能退化。此外，HA-2.2M数据集主要覆盖日常操作场景，对工业或医疗等专业领域覆盖不足。未来工作可探索更鲁棒的手部重建方法，扩展数据集至更多领域，并研究如何将意图先验与更复杂的任务规划结合。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "12. Move-Then-Operate: Behavioral Phasing for Human-Like Robotic Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 Move-Then-Operate，一种受人类运动策略启发的视觉-语言-动作框架，通过显式地将机器人操作解耦为粗放移动和精细操作两个行为阶段，引入结构归纳偏置以隔离阶段特定的动力学特性。该方法采用双专家策略，由可学习的阶段路由器进行选择，并基于多模态大语言模型自动生成阶段标签，在 RoboTwin2 基准上实现了 68.9% 的平均成功率，较单体基线 π0 提升 24%，且数据与训练效率显著优于现有方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260428_053233/papers/2604.23620v1/images/2604.23620v1_p4_1.png",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "图 1：通过等距采样展示的机器人操作阶段示意图。序列包含一个快速、大幅位移的移动阶段，以及一个专注于精细、微小调整的操作阶段。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有视觉-语言-动作模型通常采用单体策略，将粗放移动与精细操作混为一谈，导致优化干扰和梯度冲突，尤其在高精度操作任务中表现不佳。人类运动控制天然具有两阶段组织（先快速接近目标，再反馈驱动精细调整），这一结构在经典速度-精度权衡理论（如菲茨定律）和现代机器人数据集中均有体现。因此，本文旨在通过显式解耦移动与操作阶段，引入结构归纳偏置，以提升机器人操作的性能与学习效率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 Move-Then-Operate 框架，通过双专家策略显式解耦粗放移动与接触关键操作，缓解优化干扰，增强高精度控制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "开发基于多模态大语言模型的自动化数据标注流水线，利用子任务分解和速度等上下文线索生成与人类操作模式对齐的高保真阶段标签。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 RoboTwin2 基准上，该方法在成功率上较单体基线绝对提升 24.1%，且数据效率与训练效率显著优越——仅用 1/10 的数据即可匹敌基线，并在 40% 的训练步数内达到峰值性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Move-Then-Operate 采用层次化门控策略，由共享视觉-语言骨干编码多模态上下文，轻量级阶段路由器推断潜在阶段标签，并据此激活两个专用条件流匹配专家之一（EMove 或 EOperate）。路由器在动作块级别进行硬路由，确保生成动作序列的时间一致性。训练时采用教师强制策略，利用真实阶段标签分别优化专家和路由器，避免梯度冲突。推理时通过贪心解码选择活跃专家，并求解常微分方程合成动作轨迹。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 RoboTwin2 基准的 8 个代表性任务上，使用每任务 50 条演示数据，与 ACT、RDT 和 π0 等基线进行对比。实验表明，Move-Then-Operate 平均成功率达 68.9%，较最优基线 π0（44.75%）提升 24.1%。在数据效率方面，该方法仅用 1/10 的训练数据即可与数据丰富基线（π0.5 和 GO-1）竞争或超越。在训练效率方面，该方法在 60k 步时即达到与基线 100k 步相当的性能，显著缩短训练时间。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖于预定义的移动-操作两阶段划分，对于更复杂、多阶段或循环操作任务可能不够灵活。未来工作可探索更细粒度的阶段分解（如引入中间过渡阶段），或结合强化学习信号进一步优化阶段路由策略。此外，自动化标注流水线对多模态大语言模型的依赖可能引入偏差，未来可研究更鲁棒的、基于物理模型的阶段分割方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
