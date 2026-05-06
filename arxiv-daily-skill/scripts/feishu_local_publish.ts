@@ -103,6 +103,9 @@ function normalizeSourceDocUrl(sourceDocUrl: string, documentId: string): string
 }
 
 function demoteHeadingBlock(item: PayloadBlock): PayloadBlock {
+  if (item.tag === 'header') {
+    return { ...item, tag: 'heading', style: 'heading_2' };
+  }
   if (item.tag !== 'heading') {
     return item;
   }
