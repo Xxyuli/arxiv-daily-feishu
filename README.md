@@ -36,6 +36,7 @@ Feishu publishing behavior depends on the anchor URL:
 - `docx/docs` URL: append a new dated section to the existing document
 
 For `docx/docs`, the workflow **appends after the existing content**. It does not overwrite the document.
+The appended daily section uses a level-2 date heading, so you can create level-1 month headings manually and fold each day below them.
 
 ## Repository Layout
 
@@ -109,6 +110,8 @@ Feishu publish behavior:
 
 - [publish_to_feishu.py](arxiv-daily-skill/scripts/publish_to_feishu.py)
 - [feishu_local_publish.ts](arxiv-daily-skill/scripts/feishu_local_publish.ts)
+
+For `docx/docs` append mode, [feishu_local_publish.ts](arxiv-daily-skill/scripts/feishu_local_publish.ts) controls the outline levels. The daily date heading is level 2, and the report's internal headings are demoted by one level during append.
 
 Default keywords, categories, runtime env, and schedule:
 

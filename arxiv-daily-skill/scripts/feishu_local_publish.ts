@@ -102,7 +102,20 @@ function normalizeSourceDocUrl(sourceDocUrl: string, documentId: string): string
   return sourceDocUrl;
 }
 
-function buildDocxAppendContent(payload: { title: string; content: PayloadBlock[] }, title: string): PayloadBlock[] {
+function demoteHeadingBlock(item: PayloadBlock): PayloadBlock {
+  if (item.tag !== 'heading') {
+    return item;
+  }
+  const levelMap: Record<string, string> = {
+    heading_1: 'heading_2',
+    heading_2: 'heading_3',
+    heading_3: 'heading_4',
+    heading_4: 'heading_5',
+  };
+  return { ...item, style: levelMap[item.style] || item.style };
+}
+
+export function buildDocxAppendContent(payload: { title: string; content: PayloadBlock[] }, title: string): PayloadBlock[] {
   const trimmedContent = [...payload.content];
   if (trimmedContent[0]?.tag === 'header') {
     trimmedContent.shift();
@@ -115,11 +128,11 @@ function buildDocxAppendContent(payload: { title: string; content: PayloadBlock[
     { tag: 'divider' },
     {
       tag: 'heading',
-      style: 'heading_1',
+      style: 'heading_2',
       text: { content: title, link: null },
     },
   ];
-  return content.concat(trimmedContent);
+  return content.concat(trimmedContent.map(demoteHeadingBlock));
 }
 
 async function main(): Promise<void> {
@@ -285,7 +298,9 @@ async function main(): Promise<void> {
   process.exit(0);
 }
 
-main().catch((error) => {
-  console.error(formatUnknownError(error));
-  process.exit(1);
-});
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
+  main().catch((error) => {
+    console.error(formatUnknownError(error));
+    process.exit(1);
+  });
+}
