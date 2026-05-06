@@ -12,7 +12,7 @@ from config_loader import load_runtime_env
 from models import AnalysisSection, PaperAnalysis, PaperRecord
 
 
-DEFAULT_MODEL = "deepseek-chat"
+DEFAULT_MODEL = "deepseek-v4-pro"
 DEFAULT_BASE_URL = "https://api.deepseek.com"
 DEFAULT_ANALYSIS_TIMEOUT_SECONDS = 90
 DEFAULT_OVERVIEW_TIMEOUT_SECONDS = 60
