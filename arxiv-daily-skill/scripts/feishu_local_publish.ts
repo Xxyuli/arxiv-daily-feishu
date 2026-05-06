@@ -202,15 +202,18 @@ async function main(): Promise<void> {
   let appendContent = payload.content;
 
   if (sourceInfo?._type === 'wiki') {
-    const nodeResponse = await withRetry(() => api.createWikiSpaceNode(sourceInfo.space_id, title, sourceInfo.node_token));
-    const node = nodeResponse.node || nodeResponse;
-    documentId = node.obj_token;
-    resultUrl = `${new URL(sourceDocUrl).origin}/wiki/${node.node_token}`;
-    resultTitle = node.title || title;
+    documentId = sourceInfo.documentId || sourceInfo.obj_token;
+    if (!documentId) {
+      throw new Error('Unable to resolve target document_id for wiki append publish.');
+    }
+    resultUrl = sourceDocUrl;
+    resultTitle = sourceInfo.title || title;
+    appendContent = buildDocxAppendContent(payload, title);
     sourceContext = {
       source_node_token: sourceInfo.node_token,
       source_space_id: sourceInfo.space_id,
-      node_token: node.node_token,
+      source_document_id: documentId,
+      publish_mode: 'append_to_wiki_document',
     };
   } else if (sourceInfo?._type === 'document') {
     documentId = sourceInfo.document?.document_id || sourceInfo.document_id || extractDocToken(sourceDocUrl);

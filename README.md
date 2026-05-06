@@ -32,10 +32,10 @@ Default behavior:
 
 Feishu publishing behavior depends on the anchor URL:
 
-- `wiki` URL: create a child wiki document
+- `wiki` URL: append a new dated section to the wiki node's underlying document
 - `docx/docs` URL: append a new dated section to the existing document
 
-For `docx/docs`, the workflow **appends after the existing content**. It does not overwrite the document.
+For `wiki` and `docx/docs`, the workflow **appends after the existing content**. It does not overwrite the document.
 The appended daily section uses a level-2 date heading, so you can create level-1 month headings manually and fold each day below them.
 
 ## Repository Layout
@@ -139,4 +139,4 @@ Large binaries are pruned before the branch is updated.
 - This repo is the cloud deployment path.
 - The original local Codex skill remains available for local interactive use.
 - `tenant` auth is used in GitHub Actions.
-- For `docx/docs` anchors, publishing means append-to-document, not create-a-new-document.
+- For `wiki` and `docx/docs` anchors, publishing means append-to-document, not create-a-new-document.

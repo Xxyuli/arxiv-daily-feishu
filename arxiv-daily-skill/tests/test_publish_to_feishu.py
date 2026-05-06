@@ -54,7 +54,7 @@ class PublishToFeishuTests(unittest.TestCase):
         )
         self.assertEqual(detail, "tenant needs edit permission | code=131006 | status=error")
 
-    def test_build_publish_plan_marks_docx_as_sibling_style_publish(self):
+    def test_build_publish_plan_marks_docx_as_append_publish(self):
         from models import DateRange, RunManifest, RunRequest, TopicSpec
 
         request = RunRequest(
@@ -77,6 +77,32 @@ class PublishToFeishuTests(unittest.TestCase):
         plan = publish_to_feishu.build_publish_plan(manifest, Path("/tmp/payload.json"))
         self.assertEqual(plan["source_doc_token"], "QkFKdODeuoBqqhx1RCuchwaWnib")
         self.assertIn("docx/docs anchor URLs", plan["notes"][0])
+        self.assertIn("appends a dated section", plan["notes"][1])
+
+    def test_build_publish_plan_marks_wiki_as_append_publish(self):
+        from models import DateRange, RunManifest, RunRequest, TopicSpec
+
+        request = RunRequest(
+            feishu_doc_url="https://example.feishu.cn/wiki/QMGlwMIF8iBt8UkahUPcf4Sknbe",
+            topic_raw="vla",
+            date=None,
+            last_n_days=None,
+            max_papers=1,
+            categories=["cs.CV"],
+            default_keywords=["vla"],
+            output_root="/tmp",
+        )
+        manifest = RunManifest(
+            run_id="run-1",
+            title="2026-05-06",
+            request=request,
+            topic=TopicSpec(raw="vla", keywords=["vla"], slug="vla"),
+            date_range=DateRange(start="2026-05-06", end="2026-05-06", mode="today_visible"),
+        )
+        plan = publish_to_feishu.build_publish_plan(manifest, Path("/tmp/payload.json"))
+        self.assertEqual(plan["source_wiki_token"], "QMGlwMIF8iBt8UkahUPcf4Sknbe")
+        self.assertIn("wiki anchor URLs", plan["notes"][0])
+        self.assertIn("appends a dated section", plan["notes"][1])
 
 
 if __name__ == "__main__":

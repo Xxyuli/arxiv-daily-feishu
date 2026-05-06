@@ -58,7 +58,7 @@ The workflow removes large binaries before pushing state:
 
 The publish path depends on the anchor URL:
 
-- `wiki` URL: create a child wiki document
+- `wiki` URL: append a dated section into the wiki node's underlying document
 - `docx/docs` URL: append a dated section into the existing document
 
 The app used by CI is:
@@ -66,11 +66,8 @@ The app used by CI is:
 - `FEISHU_APP_ID`
 - `FEISHU_APP_SECRET`
 
-For `wiki` targets, the app must be able to create child docs.
-
-For `docx/docs` targets, the app must be able to append blocks into the existing document.
-
-For `docx/docs`, the workflow appends after the current content and does not overwrite the document.
+For `wiki` and `docx/docs` targets, the app must be able to append blocks into the existing document.
+The workflow appends after the current content and does not overwrite the document.
 
 ## Current Schedule
 

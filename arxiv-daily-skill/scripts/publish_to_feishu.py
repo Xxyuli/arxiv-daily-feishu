@@ -109,13 +109,13 @@ def build_publish_plan(manifest: RunManifest, payload_path: Path) -> dict:
     if extract_wiki_token(manifest.request.feishu_doc_url):
         notes = [
             "Auto-publish is supported for wiki anchor URLs through the local Feishu-MCP bridge.",
-            "A new child document will be created below the wiki node referenced by source_doc_url.",
+            "The bridge appends a dated section to the wiki node's underlying document.",
             "Images from source_path will be uploaded and bound automatically.",
         ]
     elif extract_doc_token(manifest.request.feishu_doc_url):
         notes = [
             "Auto-publish is supported for docx/docs anchor URLs through the local Feishu-MCP bridge.",
-            "The bridge will try to locate the source document's parent folder and create a sibling document there.",
+            "The bridge appends a dated section to the existing document.",
             "Images from source_path will be uploaded and bound automatically.",
         ]
     return {
