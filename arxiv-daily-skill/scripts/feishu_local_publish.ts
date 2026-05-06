@@ -102,6 +102,17 @@ function normalizeSourceDocUrl(sourceDocUrl: string, documentId: string): string
   return sourceDocUrl;
 }
 
+export function mapHeadingStyleToLevel(style: string): number {
+  const levelMap: Record<string, number> = {
+    heading_1: 1,
+    heading_2: 2,
+    heading_3: 3,
+    heading_4: 4,
+    heading_5: 5,
+  };
+  return levelMap[style] || 2;
+}
+
 function demoteHeadingBlock(item: PayloadBlock): PayloadBlock {
   if (item.tag === 'header') {
     return { ...item, tag: 'heading', style: 'heading_2' };
@@ -170,13 +181,7 @@ async function main(): Promise<void> {
       return [createHeading(item.text?.content || '', 1)];
     }
     if (item.tag === 'heading') {
-      const levelMap: Record<string, number> = {
-        heading_1: 1,
-        heading_2: 2,
-        heading_3: 3,
-        heading_4: 4,
-      };
-      return [createHeading(item.text?.content || '', levelMap[item.style] || 2)];
+      return [createHeading(item.text?.content || '', mapHeadingStyleToLevel(item.style))];
     }
     if (item.tag === 'text') {
       return [createText(item.text?.content || '')];
