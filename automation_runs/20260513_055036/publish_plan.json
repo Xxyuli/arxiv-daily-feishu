@@ -1,0 +1,12 @@
+{
+  "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/QMGlwMIF8iBt8UkahUPcf4Sknbe",
+  "source_doc_token": null,
+  "source_wiki_token": "QMGlwMIF8iBt8UkahUPcf4Sknbe",
+  "target_title": "2026-05-13",
+  "payload_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260513_055036/feishu_payload.json",
+  "notes": [
+    "Auto-publish is supported for wiki anchor URLs through the local Feishu-MCP bridge.",
+    "The bridge appends a dated section to the wiki node's underlying document.",
+    "Images from source_path will be uploaded and bound automatically."
+  ]
+}
