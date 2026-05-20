@@ -1,0 +1,1162 @@
+{
+  "title": "2026-05-20",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了7篇论文，研究主题聚焦于视觉-语言-动作模型（VLA）的规划感知优化、鲁棒性训练、延迟鲁棒执行及安全对齐等前沿方向，输出内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PAPO-VLA: Planning-Aware Policy Optimization for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.19580v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hybrid Training for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.00600v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoVLA: Multi-Consistency Constraints for Robust Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.19678v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DEFLECT: Delay-Robust Execution via Flow-matching Likelihood-Estimated Counterfactual Tuning for VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.19294v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rethinking Muon Beyond Pretraining: Spectral Failures and High-Pass Remedies for VLA and RLVR",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.19282v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SafeAlign-VLA: A Negative-Enhanced Safe Alignment Framework for Risk-Aware Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.19524v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Binary Success: A Diagnostic Meta-Evaluation Framework for Fine-Grained Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.19986v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-05-20",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. PAPO-VLA: Planning-Aware Policy Optimization for Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出了一种面向视觉-语言-动作模型（VLA）的规划感知策略优化方法（PAPO-VLA）。该方法通过识别操作轨迹中的规划动作，并利用因果充分性与必要性评估其重要性，从而在策略优化中给予关键动作更大的权重，显著提升了VLA策略在语言引导机器人任务中的可靠性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLA模型在语言引导的机器人操作任务中展现出巨大潜力，但其策略的可靠性仍面临挑战。由于操作任务通过闭环交互完成，每个动作都会影响后续执行，因此策略不仅需要生成局部合理的动作，还需确保整个执行过程朝向任务成功。现有优化方法（如模仿学习或轨迹级GRPO）通常无法显式识别对任务成功至关重要的规划动作（如从接近切换到抓取），导致关键动作与普通执行动作受到同等程度的优化，限制了策略的可靠性提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "重新审视VLA策略在执行中的双重角色：规划者（做出任务导向决策）和执行者（通过密集连续动作实现决策），并指出规划者的可靠性对整体策略可靠性至关重要。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出规划感知策略优化方法（PAPO-VLA），通过联合考虑动作变化与轨迹结果识别规划动作，利用因果充分性与必要性评估其重要性，并将重要性融入GRPO优势估计。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个基准上进行了广泛实验，验证了方法的有效性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "PAPO-VLA方法包含三个关键步骤。首先，通过计算动作变化幅度（与相邻动作的差异）并结合轨迹结果（奖励归一化值）得到规划动作得分，选取得分最高的前k个动作作为规划动作。其次，对于每个规划动作，分别计算因果充分性重要性（保持该动作相比替换为扰动动作后后续轨迹期望奖励的提升）和因果必要性重要性（替换该动作相比保持原动作后后续轨迹期望奖励的下降），并将两者相加得到总体规划动作重要性。最后，将总体重要性作为权重与GRPO中的组相对优势相乘，得到规划感知优势，用于策略优化，使重要动作获得更强的优化强调。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在多个机器人操作基准上进行，包括模拟环境和真实世界任务。对比基线包括OpenVLA、TGRPO等现有VLA优化方法。评估指标包括任务成功率、轨迹奖励等。实验结果表明，PAPO-VLA在多个任务上显著优于基线方法，尤其在需要精确规划动作的任务（如抓取、放置）中提升明显。消融实验验证了规划动作识别、因果充分性与必要性各组件的重要性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖于轨迹级奖励来识别规划动作和评估因果重要性，在奖励稀疏或噪声较大的环境中可能效果受限。此外，规划动作的识别阈值（top-k）需要手动设定，缺乏自适应机制。未来工作可探索更鲁棒的规划动作识别方法，如基于学习的方式，并研究如何将因果重要性估计扩展到更复杂的多步任务中。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. Hybrid Training for Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出混合训练（HyT）框架，旨在解决视觉-语言-动作模型（VLA）在推理时因生成思维链（CoT）而导致的动作频率降低问题。HyT通过训练单一模型学习多种条件输出分布，使模型在推理时可直接预测动作，同时保留从CoT训练中获得的性能提升。实验表明，HyT在多个模拟基准和真实机器人任务中均能取得与ECoT相当的性能，同时保持与标准VLA相同的快速推理速度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有VLA模型通过生成中间思维（CoT）来提升性能，但这一过程显著增加了推理时间，在需要高频动作的机器人操作场景中严重影响了方法的实用性。本文旨在探索是否可以在不牺牲推理速度的前提下，仍然获得CoT训练带来的性能提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出HyT框架，使VLA能够从思维链中学习，同时允许在推理时跳过CoT生成，保持快速推理。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过引入模态变量，HyT支持模型在推理时灵活切换多种输出模式：直接预测动作（act）、生成思维（think）或遵循指令（follow）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在ClevrSkills、LIBERO模拟基准和真实机器人任务上验证了HyT的有效性，证明其性能与ECoT相当，但推理速度与标准VLA一致。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "HyT通过定义条件分布p(at|xt, l) = Σ pθ(at, τ, m|xt, l)来训练单一VLA模型，其中m为模态变量。训练时采用蒙特卡洛估计，以不同概率采样act、think和follow三种模式的数据，使模型学习相应的条件输出分布。推理时，通过设置模态变量为<act>，模型可直接预测动作，无需生成思维。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在ClevrSkills基准上，HyT在9个任务上的平均成功率与ECoT相当（约50%），显著高于标准VLA（约35%）和HiRobot（约40%）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO基准上，HyT在3个任务上的平均成功率约为55%，同样优于标准VLA和ECoT。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实机器人任务（UFactory xArm 6）上，HyT成功完成了多种操作任务，验证了其实用性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文未探索在任务执行过程中动态切换模态变量的可能性，这可能是未来提升模型适应性的一个方向。此外，HyT框架的系数设置（如wa=0.25, wτ=0.5, wf=0.25）可能并非最优，需要进一步研究不同系数对性能的影响。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. RoVLA: Multi-Consistency Constraints for Robust Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 RoVLA，一个通过多一致性约束提升视觉-语言-动作（VLA）模型鲁棒性的框架。现有 VLA 模型在视觉变化、指令改写和复合扰动下表现脆弱，根源在于过度依赖训练分布中的浅层关联，而非学习任务语义、环境状态与动作生成之间的稳定耦合。RoVLA 显式地在端到端策略中引入三种互补的一致性约束：指令一致性、演化一致性和观测一致性，以增强模型对任务保持变换的不变性。在 LIBERO-Plus、RoboTwin 2.0 和真实世界操作任务上的实验表明，RoVLA 在多种扰动和任务变化下均优于强基线方法，展现出更强的鲁棒性和泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管视觉-语言-动作（VLA）模型在具身操作任务上表现强劲，但在视觉观测变化、指令改写和复合扰动下仍显脆弱。现有方法通过扩大训练规模、后训练适应或增强预测建模来提升鲁棒性，但很少在端到端策略内部显式地强制执行面向不变性的一致性。这种局限性表明，当前策略仍依赖训练分布中的浅层跨模态关联，而非学习任务相关的稳定不变性。因此，需要一种能够显式建模这些不变性的方法，以减少对表面关联的依赖，提升鲁棒性和泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 RoVLA，一个鲁棒的 VLA 框架，在三种任务保持变换（指令改写、轨迹演化、观测扰动）下显式强制执行不变策略学习。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入三种互补的一致性机制：指令一致性（IC）用于语言不变性，演化一致性（EC）用于跨流匹配阶段的稳定动作意图建模，观测一致性（OC）用于对视觉和本体感觉扰动的鲁棒性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 LIBERO-Plus、RoboTwin 2.0 和真实世界操作任务上的大量实验表明，RoVLA 在多种任务和观测变化下持续取得最佳整体性能和更强的鲁棒性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "RoVLA 采用双系统骨干网络，由预训练视觉语言模型（VLM）作为语义提取器，扩散 Transformer（DiT）作为连续动作生成器。在微调阶段，通过三种一致性约束增强鲁棒性：指令一致性（IC）通过为每条轨迹生成同义指令集并随机采样，隐式正则化策略以映射不同语言表达到一致任务语义；演化一致性（EC）通过强制不同演化时间步的流匹配速度预测一致，提升动作意图建模的稳定性；观测一致性（OC）利用演化一致性损失的梯度对视觉特征和机器人状态进行对抗性扰动，并强制扰动前后的速度预测一致。总训练目标结合了标准流匹配监督损失和自适应加权的正则化项。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 LIBERO-Plus 基准上，RoVLA 在零样本扰动泛化和扰动暴露泛化两种设置下均优于现有方法，尤其在语言、光照和传感器噪声等扰动维度上表现出显著鲁棒性。在 RoboTwin 2.0 的 50 个双臂操作任务上，RoVLA 在干净环境和高度随机化环境下均取得最高平均成功率。在真实世界操作任务中，RoVLA 在五个任务上均优于基线，展示了从仿真到真实场景的强迁移能力。消融实验验证了每种一致性约束的独立贡献，其中观测一致性对视觉扰动的鲁棒性提升最为关键。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 RoVLA 的观测一致性依赖于对 VLM 视觉特征的对抗性扰动，而非直接在原始图像空间操作，这可能限制了其对某些图像级扰动（如极端光照变化）的鲁棒性。此外，指令一致性依赖于大语言模型生成同义指令，其质量和多样性可能影响效果。未来工作可探索在图像空间直接应用观测一致性，以及更自动化的指令生成策略。同时，将 RoVLA 扩展到更复杂的长期任务和多机器人协作场景也是值得研究的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. DEFLECT: Delay-Robust Execution via Flow-matching Likelihood-Estimated Counterfactual Tuning for VLA Policies",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 DEFLECT，一种完全离线的后训练精炼方法，旨在解决视觉-语言-动作（VLA）策略在异步推理中因推理延迟导致的预测-执行错位问题。该方法将延迟本身转化为无标签的偏好信号，通过流匹配似然比代理对反事实动作对进行评分，从而显著提升异步VLA控制在高延迟场景下的成功率。DEFLECT 无需人工标注、奖励模型或在线交互，可作为现有异步VLA堆栈的即插即用升级。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "视觉-语言-动作（VLA）策略在部署时通常采用异步推理：机器人执行先前预测的动作块，同时模型计算下一个。这导致预测-执行错位：动作块基于推理开始前的观测生成，但执行时物理状态已向前漂移多个控制步。在Kinetix仿真中，当推理延迟覆盖多达七个控制步时，朴素异步推理的成功率从89%骤降至不足1%。现有方法如运行时调整（A2C2、RTC、BID）或训练时行为克隆（VLASH、AsyncVLA）未能从根本上解决延迟带来的偏好学习问题，而现有偏好对齐目标（如PFM）因非延迟感知，在陈旧观测下可能产生负迁移。因此，需要一种延迟感知的精炼方法，同时提供延迟诱导的偏好对、部署上下文评分规则和流兼容的似然代理。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "将延迟转化为反事实监督：通过在新鲜和陈旧观测下重放轨迹，冻结参考VLA可识别与执行时场景对齐的动作块与由陈旧感知诱导的动作块，从而生成偏好对。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出DEFLECT：一种无标签的流匹配VLA DPO方法，通过隐式似然代理在部署时上下文下对候选动作块评分，实现偏好对齐，推理过程与基础策略相同，无需人工标注、奖励模型或在线交互。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在仿真和真实世界部署中验证延迟鲁棒性：在Kinetix高延迟区间（d∈{5,6,7}）相比VLASH提升+6.4成功率，在LIBERO上d=7时提升+4.6，并在双机械臂传送带拾放和反应性打地鼠任务上取得一致改进。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "DEFLECT 是一种完全离线的后训练精炼方法。首先，从离线轨迹中构建反事实延迟诱导偏好对：使用冻结参考VLA，在相同采样噪声下，分别基于新鲜对齐上下文（cfresh）和陈旧对齐上下文（cstale）生成偏好动作（A+）和拒绝动作（A-）。然后，在部署时上下文（cmix）下，通过隐式流匹配似然代理（即每样本流匹配损失的负值）对两个候选动作进行评分，形成参考校准的DPO边际。最后，结合DPO损失和专家动作块的流匹配SFT锚点损失，更新可训练策略。推理时，调优后的策略直接读取cmix并运行与基础策略相同的ODE，无额外计算成本。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在Kinetix（12个接触丰富和 locomotion 任务）和LIBERO（真实尺度操作基准）两个仿真平台以及一个双机械臂真实机器人平台上进行。Kinetix评估覆盖延迟d∈{0,...,7}，训练仅见d∈{0,...,4}，测试高延迟泛化。LIBERO评估使用π0.5规模VLA。真实世界任务包括传送带拾放（Conveyor-I和Conveyor-II）和反应性打地鼠（Whack-a-Mole），分别测试延迟容忍和延迟敏感场景。所有基线使用发布的VLASH异步检查点，DEFLECT作为即插即用升级应用。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "DEFLECT 的偏好对构建依赖于冻结参考VLA，其质量受限于参考策略本身。在延迟极低或场景近乎静态时，新鲜/陈旧对比不显著，偏好信号可能较弱。此外，当前方法假设部署时上下文为VLASH风格的cmix（未来 proprioception + 陈旧视觉），对于其他异步运行时（如基于修复的调度器）的适配性有待探索。未来工作可探索更通用的上下文建模，以及将DEFLECT扩展到更复杂的多模态输入和在线适应场景。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. Rethinking Muon Beyond Pretraining: Spectral Failures and High-Pass Remedies for VLA and RLVR",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文重新审视了矩阵感知优化器Muon在预训练之外的应用，发现其在视觉-语言-动作（VLA）模型训练和基于可验证奖励的强化学习（RLVR）后训练中，由于均匀谱白化机制导致性能受限。为此，作者提出了一种名为Pion的替代优化器，通过设计一种两阶段的高通牛顿-舒尔茨迭代，在保持计算效率的同时，有效抑制噪声方向，并在多个基准测试中取得了优于AdamW和Muon的结果。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Muon优化器在大型语言模型预训练中表现出色，但其核心机制——通过牛顿-舒尔茨迭代将动量矩阵的所有奇异值驱动至1以实现均匀谱白化——在预训练之外的两个重要场景中可能带来根本性局限：一是跨模态的视觉-语言-动作（VLA）训练，其中动作模块的梯度本质上是低秩的，均匀白化会放大噪声尾方向；二是基于可验证奖励的强化学习（RLVR）后训练，其中低信噪比梯度与保持预训练中每头特异性的需求使得白化过程不稳定。因此，本文旨在探究Muon在这些新范式中的表现，并设计一种改进的优化器以克服其局限性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "关键突破点",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "首次识别出Muon在VLA和RLVR（预训练之外）中的根本性局限，即其均匀谱白化机制会放大低秩或低信噪比梯度中的噪声。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出Pion优化器，通过重新设计牛顿-舒尔茨迭代为两阶段“提升+抑制”多项式迭代（称为高通NS），在保持主导奇异方向的同时抑制噪声，且每步计算成本与Muon相同。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Pion支持逐头模式，通过简单的重塑操作独立地对注意力头应用高通NS，无需额外成本，从而保留预训练中的每头异质性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在VLA训练（LIBERO、LIBERO-Plus及真实Franka Research 3机器人）和RLVR后训练（Qwen3-1.7B/4B，GRPO/GMPO）中，Pion在性能上持续优于AdamW和Muon，同时匹配Muon的计算效率。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Pion的核心思想是将Muon的均匀谱白化替换为一种高通谱滤波。具体而言，Pion将标准的牛顿-舒尔茨迭代分解为两阶段：首先通过多项式提升主导奇异值（锚定在1附近），然后抑制噪声尾方向（压缩至0附近）。这种设计通过重新确定多项式系数实现，无需引入SVD或随机投影等昂贵操作，因此保持了与Muon相同的每步计算开销。此外，Pion还引入了逐头模式，通过简单的张量重塑操作，对注意力投影的每个头独立应用高通NS，从而在RLVR等后训练场景中保留预训练模型每头的更新尺度异质性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验涵盖两个主要场景：VLA训练和RLVR后训练。在VLA方面，使用LIBERO和LIBERO-Plus基准，评估了基于ℓ1回归（VLA-Adapter）和流匹配（VLANeXt）两种架构，并扩展到真实Franka Research 3机器人上的抓取放置任务。在RLVR方面，使用Qwen3-1.7B和Qwen3-4B模型，在MATH和GSM8K数据集上采用GRPO和GMPO算法进行后训练。结果显示，Pion在所有设置下均优于AdamW和Muon，例如在VLA-Adapter上，Pion在LIBERO Object任务中仅需1500步即达到100%成功率，而Muon为97.0%，AdamW仅为32.2%；在RLVR中，Muon导致模型崩溃（准确率降至零），而Pion则稳定提升并超越AdamW。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管Pion在VLA和RLVR中表现出色，但其设计仍基于固定的多项式系数，可能无法在所有训练动态中达到最优。未来的工作可以探索自适应调整高通滤波器强度的方法，或者将Pion扩展到其他类型的噪声敏感训练场景。此外，Pion的逐头模式目前仅适用于注意力投影，如何将其推广到其他具有类似结构（如卷积核）的模块也是一个值得研究的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "6. SafeAlign-VLA: A Negative-Enhanced Safe Alignment Framework for Risk-Aware Autonomous Driving",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n端到端自动驾驶系统在常见场景中表现出色，但在安全关键的长尾案例中仍面临挑战。视觉-语言-动作（VLA）模型凭借其强大的推理能力展现出潜力，然而现有方法主要依赖正向专家示范，忽视负样本的利用，导致对风险行为和安全边界的理解不足。为此，本文提出SafeAlign-VLA，一个统一的负增强安全对齐框架，通过将负样本融入监督学习和强化学习，显著提升了自动驾驶的安全性与鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有端到端自动驾驶系统在常见场景中表现良好，但在安全关键的长尾案例中泛化能力不足。VLA模型虽引入推理能力，但训练数据主要依赖正向专家示范，缺乏对碰撞、近碰撞等负样本的利用，导致模型难以学习清晰的安全边界，在风险场景中决策不可靠。因此，亟需一种能有效利用负样本进行安全对齐的方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出两阶段安全对齐框架，在监督微调和强化学习中显式利用负样本，实现风险分析、轨迹修正和风险感知决策。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计反事实安全配对数据构建范式，从高风险场景中提取结构化安全标签并生成反事实正向轨迹。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出基于锚点的组相对策略优化方法，利用正负轨迹作为对比锚点，引导策略趋近安全行为并远离高风险模式。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SafeAlign-VLA框架包含三个核心组件：推理驱动的VLA规划架构、反事实安全配对数据构建范式，以及两阶段训练策略。首先，反事实安全配对模块基于最小碰撞时间识别风险场景，并为负样本生成反事实正向轨迹，形成正负配对监督信号。然后，第一阶段采用渐进式课程监督微调，先学习基础场景理解与轨迹规划，再引入负样本进行轨迹修正训练。第二阶段采用基于锚点的组相对策略优化，以正负轨迹为锚点，结合反馈引导的样本精炼，优化策略以抑制高风险行为。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验与结果",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在NAVSIM和DeepAccident基准上进行了广泛实验。在NAVSIM v1测试集上，SafeAlign-VLA达到89.1 PDMS，相比不使用负样本的基线提升1.3%。在DeepAccident上，碰撞率降至3.36%，语言准确率达84.2%，风险预测准确率达85.8%。结果表明，负增强安全对齐框架能有效提升自动驾驶的安全性与鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖预定义的碰撞时间阈值进行安全标签标注，可能无法覆盖所有风险类型。此外，反事实轨迹生成基于规则，在高度交互场景中可能不够灵活。未来工作可探索更细粒度的风险度量，以及将框架扩展到多智能体协同驾驶场景。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "7. Beyond Binary Success: A Diagnostic Meta-Evaluation Framework for Fine-Grained Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出MetaFine，一个用于细粒度操作诊断的元评估框架。该框架将操作能力解耦为理解、感知和控制行为三个维度，通过组合任务图吸收异构外部基准，并在统一协议下重构为不同复杂度的诊断场景。评估表明，传统二元成功率指标可能高估能力高达70%，而MetaFine能够揭示被常规指标掩盖的特定维度失败。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前具身AI基准将细粒度操作能力压缩为二元成功率，导致报告能力被系统性高估高达70%，并掩盖了阻碍实际部署的架构瓶颈。细粒度操作要求局部属性定位、高保真空间感知和约束遵循的紧密耦合，但现有评估无法区分失败源于任务理解错误、目标定位错误还是执行控制失败。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出MetaFine，一个诊断性元评估框架，将操作能力沿理解、感知和控制行为三个维度解耦。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建组合任务图，吸收RoboTwin、CALVIN、LIBERO等异构基准，统一为诊断场景。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过因果干预识别视觉编码器对局部空间结构的保持能力是细粒度精度的关键瓶颈。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "支持混合现实-仿真验证，使用有限真实世界数据校准可扩展的仿真估计。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MetaFine基于组合任务图，其节点编码原子技能（如抓取部件、按压部件、滑动等），路径定义不同复杂度的任务。评估协议包括：理解维度通过语义干预（如改变指令中的属性词）测试；感知维度通过几何和光度扰动（L1-L3级）测试，用成功率和曲线下面积（AUSC）衡量鲁棒性；行为维度将长时任务分解为阶段，报告阶段成功率和轨迹平滑度。框架支持吸收外部任务套件，并利用3D高斯泼溅实现真实到仿真的转移。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在统一条件下，使用每个任务100个演示微调七个代表性策略（ACT、DP3、Octo、OpenVLA、OpenVLA-OFT、π0、π0.5），涵盖四种架构家族。任务包括原子技能（如Grasp Part、Press Part）和多技能组合（如peg-in-hole、plug-in-charger）。实验在仿真中执行，并通过混合现实-仿真验证校准。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "关键发现",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "传统二元指标造成能力幻觉：施加细粒度约束和扰动后，能力被高估高达70%，且掩盖了不同失败机制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "当前VLA模型严重依赖指令-场景相关性：属性级语义干预导致成功率降至0%，复合命令需要统一语言-动作联合优化以避免行为停滞。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "视觉编码器对局部空间结构的保持能力是细粒度精度的因果瓶颈：仅改进编码器即可解锁下游策略无法恢复的能力。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "几何和光度鲁棒性涉及不同机制：前者依赖空间表示，后者受益于模态级不变性和预训练多样性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MetaFine目前主要依赖仿真评估，尽管支持混合现实-仿真验证，但真实世界泛化仍需更多验证。未来工作可扩展任务图以覆盖更广泛的操作技能，并探索如何将诊断结果自动转化为架构修复建议。此外，当前框架对语言理解的评估仍限于属性级和复合命令，更复杂的语言推理（如常识推理）尚未涉及。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
