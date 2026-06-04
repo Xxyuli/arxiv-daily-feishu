@@ -1,0 +1,854 @@
+{
+  "title": "2026-06-04",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了5篇论文，研究主题聚焦于视觉-语言-动作模型（VLA）的改进与扩展，涉及3D先验、流匹配、场景感知及触觉融合等方向，输出内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.04436v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.04968v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VISTA: Vision-Grounded and Physics-Validated Adaptation of UMI data for VLA Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.04708v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.04046v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.04825v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-06-04",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. 3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出3DThinkVLA，一种3D思维引导的协同训练框架，旨在赋予视觉-语言-动作（VLA）模型在动作预测过程中隐式进行3D空间推理的能力。核心洞察在于将3D几何感知与3D空间推理解耦，并在不同特征层级注入模型。通过三个紧密耦合的组件在潜在空间中协同工作，该方法在仅使用2D图像输入的情况下，实现了无需3D传感器、外部模型或显式文本生成的3D感知动作预测，并在多个基准测试中取得了最先进性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有VLA模型主要依赖2D图像作为视觉输入，导致2D语义与3D空间推理之间存在关键鸿沟。虽然一些工作通过注入显式3D信息（如点云、深度图）或隐式对齐3D基础模型来增强3D感知，但这些方法要么依赖外部3D传感器或对VLM主干进行重大修改，要么仅关注低级几何注入，缺乏机器人操作所需的高级3D空间推理（如推断物体位置和相对方向）。此外，在VLA数据与3D数据上进行协同训练虽能缓解灾难性遗忘，却暴露出一个更隐蔽的问题：提示诱导的推理鸿沟——标准动作预测提示会使模型绕过已学习的空间先验，退化为动作捷径。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "识别并刻画了VLA协同训练中的提示诱导推理鸿沟，揭示了标准动作提示会停用已学习的空间先验并导致次优的动作捷径。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了3DThinkVLA，一种3D思维引导的协同训练框架，通过三个紧密耦合的组件（潜在几何感知模块、在线推理蒸馏模块、空间增强动作集成模块）将3D几何感知与空间推理解耦。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入了一种基于共享推理锚令牌的在线3D推理蒸馏机制，能够在潜在空间中完全将高级空间思维从推理提示迁移至动作提示，无需显式文本生成。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO、LIBERO-PLUS、SimplerEnv和真实机器人基准测试中取得了最先进性能，同时实现了无需3D输入的推理。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "3DThinkVLA框架包含三个核心组件：(1) 潜在3D几何感知模块，通过轻量级几何适配器将中间视觉特征与3D基础模型（VGGT）在潜在空间中对齐，获取低级几何线索，无需修改VLM主干。(2) 在线3D推理蒸馏模块，利用共享推理锚令牌，在教师-学生蒸馏框架下，将教师分支（使用3D推理提示）产生的高级空间推理知识迁移至学生分支（使用标准动作提示）的潜在推理空间，弥合提示诱导的推理鸿沟。(3) 空间增强动作集成模块，将解耦的几何特征与推理特征联合注入动作查询令牌，作为层次化空间条件指导动作预测，防止动作捷径。训练时，模型在VLA数据和3D VLM数据上协同训练；推理时，仅保留轻量级适配器，丢弃3D基础模型和教师分支，实现高效隐式3D推理。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在LIBERO、LIBERO-PLUS、SimplerEnv以及真实世界操作任务上进行了广泛实验。实验结果表明，3DThinkVLA在所有基准测试中均取得了最先进性能。与基线方法（如仅协同训练）相比，本文方法在动作预测准确率、任务成功率以及空间注意力聚焦方面均有显著提升。定性结果（如图1所示）显示，本文方法能够精准关注任务相关物体及其3D空间结构，而基线模型则表现出注意力分散或聚焦于机器人臂等无关区域。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖于协同训练中使用的3D推理数据集的质量和多样性，未来工作可探索如何自动生成或扩充此类数据以提升泛化能力。此外，虽然推理时无需3D传感器，但训练阶段仍需3D基础模型和教师分支，未来可研究更高效的训练范式以降低资源消耗。最后，将当前框架扩展至更复杂的长期任务和动态环境也是值得探索的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nForesightFlow 是一种自引导的流匹配策略，旨在提升视觉-语言-动作（VLA）模型在混合质量数据上的表现。该方法通过为每个生成的动作块附加一个学习到的成功潜力轨迹，使得同一生成模型既能提出候选动作，又能对其进行评分，从而无需外部评论家网络。其核心创新在于解耦优势加权流匹配，分别处理动作和潜力坐标的监督信号，并推导出一步边界估计器以实现高效的优势计算。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "大型视觉-语言-动作（VLA）策略通常作为条件生成模型进行训练，但在部署过程中会产生混合质量的体验，包括成功演示、部分完成、可恢复的错误和失败。标准的行为克隆（BC）方法要么模仿失败，要么丢弃有用的子轨迹，而离线强化学习则需要一个大型的独立评论家网络。因此，本文旨在探索生成策略本身能否提供通常由评论家提供的“预见”能力，从而在不增加额外网络开销的情况下提升策略性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 ForesightFlow，一种自引导的流策略，通过为动作块附加学习到的成功潜力，使同一生成模型能够提出和评分候选动作。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "识别出统一动作-潜力流中朴素加权所有坐标会导致价值幻觉，并提出解耦优势加权流匹配，仅对动作速度应用优势权重，而对潜力速度进行均匀监督。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "推导出条件流匹配的一步边界估计器，实现高效的优势计算和最佳K推理，无需集成流ODE。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ForesightFlow 通过四个关键组件实现：首先，将动作块扩展为包含成功潜力向量的动作-潜力端点；其次，为每个训练块分配阶段级成功潜力目标，以利用部分成功子轨迹；第三，采用解耦优势加权流匹配，对动作速度应用指数化优势权重，而对潜力速度进行均匀监督；最后，在推理时，通过生成端点的潜力分数进行最佳K候选选择。此外，利用条件流匹配的边界恒等式，通过单次停止梯度前向传播计算优势基线，避免了昂贵的流积分。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在五个 BEHAVIOR-1K 仿真任务和五个真实世界双臂操作任务上评估 ForesightFlow。仿真中，ForesightFlow 在平均得分上优于所有模仿基线，并在平均成功率上与最强的独立评论家基线 IDQL 持平，同时训练计算量减少 38%。在真实世界任务中，ForesightFlow 在平均得分和成功率上均优于 Filtered BC 和 IDQL。消融实验表明，解耦加权防止了价值幻觉，一步估计器保持了候选排序保真度，自引导采样改善了长时程执行。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管 ForesightFlow 在混合质量数据上表现出色，但其性能依赖于阶段级成功标签的可用性，这在实际应用中可能需要额外的人工标注。此外，当前方法在候选数量 K=1 时性能弱于 IDQL，表明自引导评分在单样本场景下仍有提升空间。未来工作可探索自动化的阶段标签生成方法，以及改进单样本推理时的评分准确性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. VISTA: Vision-Grounded and Physics-Validated Adaptation of UMI data for VLA Training",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nVISTA 提出了一种针对通用操作接口（UMI）数据在视觉-语言-动作（VLA）模型训练中的双重不匹配问题的解决方案。该框架通过构建首个大规模腕部鱼眼视觉问答数据集（UMI-VQA）进行感知对齐，并引入物理验证管道确保轨迹的物理可行性，从而弥合了视觉分布与物理执行之间的鸿沟。实验表明，VISTA 在多种仿真和真实世界任务中显著优于现有基线模型。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "通用操作接口（UMI）提供了一种可扩展的真实世界机器人数据采集方式，无需特定硬件的遥操作。然而，将UMI数据用于训练大规模视觉-语言-动作（VLA）模型时，存在两个关键不匹配：一是腕部鱼眼相机视角存在严重径向畸变和局部夹爪中心视角，与预训练VLM的视觉分布不一致；二是人类采集的轨迹常违反运动学限制、发生碰撞或超出控制器带宽，导致VLA策略学习到物理上不可行的动作。现有方法未能同时解决这两个问题，限制了UMI数据在VLA训练中的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "识别并形式化了VLA模型适配UMI数据的两个关键瓶颈：视觉接地不匹配和物理可行性不匹配。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了VISTA框架，包含UMI-VQA数据集（8M样本）用于感知对齐、系统性的轨迹级物理验证管道，以及两阶段联合训练策略。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在20个真实世界任务和两个UMI风格仿真基准上，VISTA显著优于π0.5、LingBot-VLA和Wall-X等强基线。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "开源了物理验证管道、UMI-VQA数据集、验证后的轨迹数据和预训练模型。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VISTA框架包含三个协同组件。首先，构建UMI-VQA数据集，包含800万个针对腕部鱼眼观测的视觉问答对，用于对齐VLM的视觉表征。其次，提出系统性的物理验证管道，对每条轨迹进行数据完整性预检，并从轨迹连续性、自碰撞风险和执行保真度三个维度评分，仅保留通过验证的轨迹。最后，采用两阶段联合训练：第一阶段在UMI-VQA和验证后的UMI离散动作标记上进行自回归学习，建立对齐的视觉-语言-动作表征；第二阶段通过流匹配动作专家优化连续控制生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验分为三个层级。诊断验证表明，现有VLM在鱼眼适配基准上性能显著下降，且大量原始UMI轨迹因运动学限制、碰撞或跟踪误差无法在真实机器人上回放。数据级验证证实，与UMI-VQA联合训练可提升下游策略性能，且物理验证分数与部署成功率强相关。模型级验证在RoboTwin-UMI和LIBERO-UMI仿真基准以及20个真实世界操作任务上，VISTA在相同数据条件下优于π0.5、LingBot-VLA和Wall-X等基线。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前VISTA的物理验证依赖于目标机器人的精确运动学和碰撞模型，对于未知或动态变化的机器人实体可能需要重新校准。此外，UMI-VQA数据集主要基于静态场景的视觉问答，未来可扩展至动态交互和时序推理。跨实体泛化方面，虽然验证了在三种机器人平台上的有效性，但更广泛的实体适配仍需进一步研究。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文针对具身视觉-语言决策任务中视觉语言模型（VLM）与视觉-语言-动作模型（VLA）普遍存在的感知瓶颈问题，即视觉幻觉导致模型无法区分任务相关物体与干扰物，提出了一种名为SceneDiver的由粗到细的焦点计划生成方法。该方法首先构建全局场景图以建立初步理解，然后通过迭代的识别、理解与分析循环，逐步将任务分解为更简单的子问题，从而引导模型聚焦关键物体。实验表明，SceneDiver在标准具身AI基准测试中显著减少了视觉幻觉，同时保持了计算效率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在机器人操作和导航等具身视觉-语言决策任务中，VLM擅长长期规划，VLA擅长反应式控制，但两者均受限于相同的感知瓶颈：由于模型无法区分任务相关物体与干扰物，导致视觉幻觉（如物体幻觉、属性绑定错误等）。准确识别并聚焦关键物体、过滤无关信息是突破此限制的关键，但简单的单步聚焦方法因缺乏深度场景理解而无效。因此，需要一种能够引导模型进行渐进式场景探索、逐步解耦任务相关物体的方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出SceneDiver，一种由粗到细的焦点计划生成方法，利用VLM的长期规划能力，通过场景图构建和图推理实现渐进式聚焦。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计轻量级适配器，将SceneDiver的显式聚焦能力蒸馏到VLA中，使其在保持推理效率的同时获得抗幻觉能力。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在机器人操作和房间导航任务上实现10%-16%的性能提升，并在LIBERO-Plus基准上验证了VLA鲁棒性的提升（成功率提升9.6%），计算开销仅增加2.64%。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SceneDiver包含三个阶段：首先，在粗粒度阶段，利用场景图（由OvSGTR生成）作为结构化先验，VLM执行图推理以识别任务相关的子场景；其次，在细粒度阶段，VLM以智能体方式依次放大每个子场景，通过验证、语义缩放或局部空间搜索来确认或修正目标物体；最后，通过焦点调制生成像素级焦点分数图，对输入图像进行软调制（衰减背景亮度与高频细节），引导VLM做出最终决策。对于VLA，设计了一个基于槽注意力（Slot Attention）和掩码预测模块的轻量级适配器，通过结构损失和掩码损失蒸馏SceneDiver的推理过程。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在机器人操作（Feng et al., 2025）和房间导航（Yang et al., 2025）任务上进行，SceneDiver在操作任务中取得10%-15%的性能提升，在导航任务中提升高达16%。在LIBERO-Plus基准上，以OpenVLA-OFT为基座模型，SceneDiver适配器将成功率提升9.6%，计算开销仅增加2.64%。消融实验验证了粗粒度图推理和细粒度验证探索阶段各自的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SceneDiver的粗粒度阶段依赖外部场景图构建器（OvSGTR），其质量可能影响后续推理。未来工作可探索端到端场景图生成与焦点计划的联合学习，或进一步优化适配器以支持更复杂的多步骤任务。此外，当前方法在极端遮挡或动态场景中的表现尚待验证。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nHapTile 是一个面向接触丰富模仿学习的多模态数据集，它通过嵌入指尖触觉反馈和操作员侧触觉感知，超越了纯视觉轨迹数据集。该数据集包含1,726个演示，涵盖38个日常操作任务和9种技能，并配有语言指令、同步的视觉触觉观测和动作轨迹。通过将触觉反馈直接集成到遥操作控制器中，HapTile 提升了演示质量，并为接触感知策略学习提供了基准。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260604_064414/papers/2606.04825v1/images/2606.04825v1_p1_1.jpeg",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "图1：HapTile 数据收集架构：(a) 实验设置，(b) 来自触觉变化的触觉反馈，(c) 多模态观测和动作，以及 (d) 数据集概览。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管触觉感知对于可靠操作至关重要，但现有的视觉-语言-动作（VLA）数据集大多仅依赖视觉信息，而少数包含触觉信息的数据集也缺乏任务多样性、语言条件化和动作轨迹的联合组合。此外，现有的遥操作流程很少为操作员提供触觉反馈，尽管触觉反馈在提升演示质量和操作稳定性方面具有公认的作用。因此，构建一个包含触觉反馈、语言指令和动作轨迹的接触丰富操作数据集，对于推动接触感知策略学习至关重要。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了 HapTile，一个多模态、接触丰富的日常操作数据集，包含1,726个演示、38个任务和9种技能，通过可复现的 UR5e 平台收集。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "将触觉反馈嵌入遥操作流程并记录在数据集中，以提升演示质量和操作员感知。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了一种低成本、可复现的视觉触觉传感器，兼容工业级和开源夹爪，适用于大规模数据收集。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "语言指令作为策略条件信号，而非描述性元数据，增强了语言-动作的关联性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "数据集和代码将开源，以促进可复现的数据收集和基准测试。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "HapTile 数据集通过一个集成触觉反馈的遥操作系统收集。系统包括一个 UR5e 机械臂、Robotiq 2F-85 夹爪、两个定制的指尖视觉触觉传感器、腕部和第三视角 RGB 摄像头，以及轨迹记录模块。操作员通过 Meta Quest 头显/控制器控制末端执行器运动，系统实时记录观测-动作元组，包括视觉、触觉、机器人状态、语言指令和时间戳。触觉反馈通过跟踪触觉传感器中的标记点位移生成，并转换为振动信号反馈给操作员，以指示接触状态。数据集包含38个任务，涵盖移动、放置、移除、旋转、折叠、插入、擦拭、按压和堆叠等技能，每个任务配有语言指令。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验选取了四个接触力较大、触觉需求较高的任务进行评估：将瓶子转正、擦拭白板、倒液体和插入销钉。使用 Diffusion Policy 和 π0 两种基线策略，在三种模态配置下进行消融实验：仅视觉（V-only）、视觉加触觉（V+T）、视觉加触觉和标记点跟踪（V+TM）。结果显示，添加触觉输入通常能提升或持平于仅视觉的性能，但最优的触觉表示取决于任务物理特性。例如，π0 在插入销钉任务中，V+T 配置下成功率从0%提升至90%；在擦拭白板任务中，V+TM 配置下达到100%。然而，触觉输入并非总是带来提升，在某些配置下反而导致性能下降，表明需要进一步研究自适应融合和模态门控。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "场景多样性有限：数据收集仅在单一实验室场景中进行，缺乏场景布局、光照和背景的变化，未来应纳入多种场景配置并扩展到真实环境。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "缺乏仿真数据：仅依靠物理收集成本高昂，未来可结合具有真实物理的仿真数据以丰富数据集并促进大规模基准测试。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "触觉反馈分辨率不足：当前触觉机制仅基于力阈值区分两种离散力模式，无法捕捉连续力变化，未来应实现分级力反馈以更真实地反映接触动态。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
