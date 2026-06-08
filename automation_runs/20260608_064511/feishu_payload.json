@@ -1,0 +1,890 @@
+{
+  "title": "2026-06-08",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了6篇论文，研究主题主要围绕视觉-语言-动作模型、机器人策略学习与导航等前沿方向，输出内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LARA: Latent Action Representation Alignment for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.07100v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActionMap: Robot Policy Learning via Voxel Action Heatmap",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.06904v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RhinoVLA Technical Report",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.07383v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robotic Policy Adaptation via Weight-Space Meta-Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.07217v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.06836v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Chameleon: Control-Indexed Prospective Memory for Visuomotor Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.24576v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-06-08",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. LARA: Latent Action Representation Alignment for Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nLARA 提出了一种新颖的潜在动作表征对齐框架，旨在联合优化潜在动作模型（LAM）与视觉-语言-动作（VLA）模型。通过双向表征对齐，LARA 使 LAM 能够利用真实动作轨迹避免学习无关的视觉变化，同时让 VLA 模型借助 LAM 的前向动力学约束减少功能无效的动作轨迹生成。该方法在多个仿真和真实机器人操作基准上取得了显著性能提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLA 模型依赖大规模高质量数据进行训练，但真实机器人动作数据集稀缺且采集成本高昂。现有方法利用无标签人类视频通过潜在动作模型（LAM）学习视觉动态中的潜在动作表征，以提供额外监督。然而，LAM 与 VLA 通常分开训练，导致 LAM 在 VLA 训练时缺乏动作轨迹的引导，而 VLA 模型受限于冻结的 LAM 表征，无法充分利用动作信息进行优化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 LARA 框架，通过潜在动作表征对齐联合优化 LAM 与 VLA 模型，实现双向正则化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LARA 可作为预训练方法、后训练增强模块以及 LAM 精炼工具，具有即插即用的灵活性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 3 个仿真基准和 1 个真实机器人基准上，LARA 在完整训练、后训练增强和 LAM 精炼三种模式下分别取得约 10%、5% 和 15% 的平均性能提升。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "LARA 基于扩散式 VLA 模型与 LAM 的联合训练。在 LAM 预训练阶段，使用无标签视频数据训练逆动态模型（IDM）和前向动态模型（FDM）以学习潜在动作表征。在 LARA 联合训练阶段，通过余弦相似度对齐 LAM 的连续潜在动作与 VLA 模型中 DiT 的中间特征，同时优化动作扩散损失、对齐损失和 LAM 重建损失。该对齐机制使 LAM 关注动作相关的视觉变化，并让 VLA 模型获得前向动态约束，减少动作幻觉。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 LIBERO、SIMPLER-ENV 和 GR1-Sim 三个仿真基准以及一个真实机器人操作基准上进行。采用 OXE 约束比较（所有模型仅使用 Open-X-Embodiment 数据集预训练）和无约束比较（不限制模型设计与预训练数据）两种设置。结果表明，LARA 在多种场景下均优于基线模型，并验证了其作为后训练增强和 LAM 精炼工具的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 LARA 主要针对扩散式 VLA 架构设计，未来可探索将其扩展到其他类型的动作生成模型。此外，LARA 的对齐机制依赖于 LAM 的潜在动作质量，在极端视觉变化或长时域任务中可能面临挑战。进一步研究可关注如何自适应调整对齐权重，以及如何利用更多样化的无标签视频数据提升 LAM 的泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. ActionMap: Robot Policy Learning via Voxel Action Heatmap",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 ActionMap，一种基于体素热图的动作头，可替换现有视觉-语言-动作（VLA）模型中的原生动作解码器。该方法将动作空间离散化为三维体素网格，并预测每个体素对应的概率，从而利用相邻动作的几何结构进行训练。在 LIBERO 仿真和真实 Franka 操作任务上，ActionMap 在匹配训练步数下显著优于两种架构不同的基线模型，并展现出更强的数据效率和更快的收敛速度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 VLA 模型在骨干网络、训练策略和数据规模上取得了快速进展，但动作解码器（将骨干网络隐藏状态转换为连续控制信号的组件）几乎未发生变化，绝大多数 VLA 仍采用单点预测器。无论是通过自回归 token 分箱、L1 回归还是流匹配去噪实现，这些解码器都将动作空间视为无结构空间，在训练中未能利用相邻动作的几何邻近性。这种缺乏空间结构的设计限制了数据效率、收敛速度和末端执行器精度，而仅靠进一步扩大骨干网络规模难以完全解决这些问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出体素热图动作头，可作为任何 VLA 的即插即用替换，通过交叉熵训练，在平移、旋转和夹爪体素网格上预测 softmax 归一化的高斯斑点目标，推理时通过硬 argmax 或 top-k soft argmax 解码。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 LIBERO 仿真中，该热图头替换 OpenVLA-OFT 的 L1 回归头和 π0.5 的流匹配动作专家，在匹配训练步数下将四个套件的平均成功率分别提升 8.2% 和 1.6%，并在 10% 数据下保持 26.0% 的差距。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实 Franka 操作任务（Pick、Sweep、Insert）上，热图头在全数据下每项任务均优于 OpenVLA-OFT 的 L1 回归头（总成功次数 20/30 vs. 7/30），并将抓取位置误差降低 2 到 3 倍。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ActionMap 将动作空间分解为三个独立的分量：平移分布 Pr(x,y,z)、旋转分布 Pr(ϕ,θ,ψ) 和夹爪二元分布 Pr(g)。每个分量由独立的 MLP 分支预测，输出对应体素网格上的 logits。训练时，将真实动作转换为高斯斑点作为软标签，通过交叉熵损失优化。推理时，采用 top-k soft argmax 解码（k=10, T=1.0）从热图中恢复连续动作。该头支持 VLA 的 chunked 输出，可一次性预测 T 个动作的三元组热图。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 LIBERO 仿真（四个套件：Spatial、Object、Goal、Long）和真实 Franka Research 3 机器人（三个任务：Pick、Sweep、Insert）上进行。基线模型包括 OpenVLA-OFT（L1 回归头）和 π0.5（流匹配头）。热图头在 LIBERO 上使用 48×48×24 的平移网格和 24×24×24 的旋转网格，在真实实验中调整为 48×48×48 和 16×16×16 网格。训练采用 LoRA 微调（rank=32, α=16），优化器为 AdamW，学习率 5e-4，批量大小 64。数据效率研究使用 LIBERO-Spatial 的 10%、25%、50% 子集。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法将 7 维动作空间分解为三个独立热图，忽略了平移、旋转和夹爪之间的联合相关性。未来工作可探索联合热图建模或更高效的网格离散化策略。此外，在真实 Insert 任务的 50 个演示数据下，热图头未能成功，表明对于需要多阶段精细操作的任务，数据量仍显不足。未来可结合更丰富的数据增强或分层策略来应对此类长时程任务。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. RhinoVLA Technical Report",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nRhinoVLA 是一种面向边缘部署的视觉-语言-动作（VLA）模型，通过算法-系统协同设计，在 Huixi R1 边缘 SoC 上实现了 11.69 Hz 的实时闭环控制。该模型采用 token 高效的 Qwen3-VL 骨干网络和连续动作专家，显著降低了 VLM 侧的 token 和计算负担，同时保持了预训练的多模态能力。此外，RhinoVLA 引入统一接口（视图注册表、72D 物理状态-动作槽空间和机器人实例 LoRA），支持跨异构机器人平台的学习与部署。实验表明，RhinoVLA 在相似参数量下达到了与 π0.5 相当的下游任务性能，并满足了 10 Hz 实时控制目标。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有 VLA 模型在机器人操作中展现出强大潜力，但在边缘硬件上的实时部署仍面临挑战。主要瓶颈并非模型参数量，而是 VLM 视觉和上下文 token 导致的延迟：在 GEMM 主导的投影算子中，当模型维度固定时，计算量随输入 token 数量线性增长。对 π0.5 的分析表明，VLM 骨干和动作专家占据了端到端延迟的 90% 以上，其中 MLP 投影算子（gate_proj、up_proj、down_proj）占 VLM 延迟的 74.7%。因此，减少 VLM 输入 token 数量是降低延迟的关键。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "识别出 VLM 视觉和上下文 token 是 VLA 部署成本的主要来源，并基于此设计了 token 高效的 Qwen3-VL 骨干网络，实现比 π0.5 更快的推理速度。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入统一的跨机器人训练框架，使 RhinoVLA 能够在异构机器人平台上学习共享的视觉运动结构，同时保留特定于机器人的灵活性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过算法-系统协同优化，RhinoVLA 在 Huixi R1 边缘 SoC 上达到 11.69 Hz 的端到端推理，满足 10 Hz 实时闭环控制目标，且下游任务精度与 π0.5 相当。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "RhinoVLA 采用两模块架构：视觉-语言骨干（Qwen3-VL，2.13B 参数）和连续动作专家（0.40B 参数）。Qwen3-VL 在 224×224 图像下仅使用 64 个合并视觉 token，相比 π0.5 的 PaliGemma-224（256 token）减少 4 倍 token 负担。动作专家基于 Qwen 兼容的 Transformer 组件，在每次去噪步骤中条件于 Qwen3-VL 的最后 18 层 KV 缓存、当前 72D 机器人状态、状态/动作掩码、噪声动作块、流匹配时间和机器人实例索引，预测统一 72D 动作槽空间上的流速度。为支持跨机器人学习，RhinoVLA 引入视图注册表（为每张图像显式标记相机角色和模态）、统一 72D 物理状态-动作槽空间（配合二进制掩码）和机器人实例 LoRA 适配器（建模特定于机器人的残差行为）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 Huixi R1 边缘 SoC（7 nm，500 TOPS INT8）上进行，通过硬件感知编译、混合精度执行和并行视觉编码优化。端到端推理达到 11.69 Hz，满足 10 Hz 实时闭环控制目标。下游任务精度与 π0.5 相当（在相似参数量下），但推理速度显著提升（π0.5 在 Orin 上仅 1.17 Hz）。实验还通过 roofline 分析验证了 token 减少对延迟的直接影响：π0.5 和 RDT 在 5 Hz 时已接近 Orin 的有效计算上限，而 RhinoVLA 在 R1 上轻松达到 10 Hz 以上。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 RhinoVLA 主要针对边缘实时部署优化，其通用性可能受限于特定 SoC（Huixi R1）的硬件特性。未来工作可探索更广泛的硬件平台适配，并进一步扩展统一接口以支持更多机器人类型（如灵巧手、移动基座）。此外，虽然 token 减少提升了速度，但可能影响复杂场景下的视觉理解精度，需在更丰富的任务集上验证。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. Robotic Policy Adaptation via Weight-Space Meta-Learning",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 WIZARD，一种面向机器人视觉-语言-动作（VLA）策略的权重空间元学习框架。该框架通过从语言指令和简短演示视频中直接生成任务特定的 LoRA 参数，实现了对新任务的零样本适应，无需任务特定的微调或动作标签。实验表明，WIZARD 在 LIBERO 基准测试中显著提升了策略在未见数据集和任务上的成功率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有的 VLA 模型在部署到新任务时通常需要任务特定的演示、动作标注和额外的微调，这导致部署成本高昂且难以扩展。尽管 LoRA 等参数高效微调方法降低了存储成本，但仍需针对每个新任务进行优化。元学习虽能避免重复微调，但直接生成完整 VLA 参数对于现代机器人基础模型来说不切实际。因此，本文旨在探索一种无需测试时优化即可适应新任务的策略生成方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了 WIZARD，首个为冻结 VLA 策略生成任务特定 LoRA 参数的权重空间元学习框架。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实现了仅凭语言提示和简短演示视频即可零样本生成任务特定适配器，无需动作标签或测试时优化。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "WIZARD 将机器人适应问题转化为参数推断问题。首先，为每个元训练任务训练一个专家 LoRA 适配器，并使用冻结的 VLA 编码器提取任务嵌入。然后，训练一个元网络将任务嵌入直接映射到专家 LoRA 参数。在推理时，给定新任务的语言指令和演示视频，元网络通过单次前向传播预测 LoRA 参数，并将其注入冻结的 VLA 骨干网络以生成适应后的策略。该方法还引入了多模态权重结构、尺度感知参数生成和对齐导向的权重空间监督等设计原则以稳定训练。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 LIBERO 基准套件（包括 Spatial、Object、Goal 和 10 四个数据集）上进行了评估。采用严格的留出分布协议：元网络在三个数据集上训练，在第四个未见数据集上测试。与任务特定专家、最近邻检索和 MT-VLA 基线相比，WIZARD 在未见数据集上平均成功率提升约 2 倍，在未见任务上提升高达 14 倍。此外，在 Franka Emika Panda 机器人上的真实世界实验也验证了其有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法在 LIBERO-Spatial 的某些任务上表现仍显著低于专家策略，表明生成的适配器在精确匹配专家行为方面存在局限。未来工作可探索更强大的任务表示学习、更高效的元网络架构，以及将 WIZARD 扩展到更复杂的长期任务和真实世界场景中。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文针对语言引导的无人机（UAV）在长时域、细粒度任务中的导航与控制挑战，提出了FLIGHT基准与FLIGHT VLA架构。FLIGHT基准包含细粒度视觉语言导航（Fine-grained VLN）和长时域流（Long-horizon Flow）两个子集，提供多阶段指令与密集6自由度轨迹标注。FLIGHT VLA采用异步架构，将低频流式视觉语言模型（VLM）用于任务状态推理，与高频扩散动作模型用于连续控制相解耦，并通过显式的“飞行员推理”文本进行监督。实验表明，FLIGHT VLA在闭环评估中显著优于现有VLN和VLA基线，验证了其在多阶段任务完成、子目标遵循和终端控制方面的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有视觉语言导航（VLN）基准通常使用离散或粗粒度动作，而无人机视觉-语言-动作（VLA）任务则聚焦于短时、原子化的机动。然而，真实的无人机任务需要同时具备长时域多阶段语义理解与细粒度连续控制能力，例如“飞过两个街区，在路口左转，在庭院邮箱附近悬停投递，最后前进并降落在第二个邮箱旁”。这种长时域、细粒度的任务对模型提出了两大核心挑战：一是模型需在飞行中持续维护任务状态，包括当前子目标、已完成阶段和下一步动作意图，但无人机视角下高速机动和相机姿态变化易导致语义漂移和子目标遗忘；二是高层次的语义理解与推理通常依赖重型VLM，其推理频率与无人机实时控制的高频、低延迟需求存在根本性时间错配。因此，亟需一个统一长时域导航与细粒度控制的基准和架构。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了FLIGHT基准，包含长时域流（Long-horizon Flow）和细粒度VLN（Fine-grained VLN）两个子集，提供多阶段指令与密集6自由度轨迹标注，并引入飞行员推理（Pilot Reasoning）监督以桥接高层导航与低层连续控制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了FLIGHT VLA异步快慢架构，将流式语义推理与实时闭环控制分离，实现长上下文理解与稳定连续飞行。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提供了对代表性VLN和VLA基线的系统性闭环评估，展示了FLIGHT的挑战性以及飞行员推理和FLIGHT VLA在长时域无人机控制中的有效性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "FLIGHT VLA采用异步架构，将低频（约0.5-1Hz）的流式飞行员推理VLM与高频（约10-30Hz）的扩散动作模型解耦。流式VLM负责基于视觉观测和用户指令进行任务状态推理，生成显式的飞行员推理文本（如“状态：到达路口。下一步：在路口左转”），并输出隐状态特征。高频扩散动作模型则基于当前视觉输入、最新推理状态和隐状态特征，生成连续的6自由度动作序列（Δx, Δy, Δz, Δω, L）。这种设计使得模型在满足实时控制需求的同时，保留了长时域语言理解能力。飞行员推理机制通过大规模VLM辅助标注与人工验证，将人类飞行员的决策链外部化，作为“认知锚点”连接高层任务目标与低层控制指令。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在仿真环境中构建了FLIGHT的闭环评估套件，适配了代表性VLN模型（如LAG、NaVid）和VLA模型（如OpenVLA、MemoryVLA）作为基线。实验结果表明，现有方法在多阶段无人机任务中表现不佳，主要受限于长时域状态维护和连续控制能力。相比之下，FLIGHT VLA在所有评估指标上均取得显著性能提升，验证了显式中间推理和异步控制对于语言引导无人机任务的重要性。此外，训练后的流式飞行员推理VLM还提升了无人机视频推理能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前FLIGHT基准和FLIGHT VLA架构主要在仿真环境中进行评估，未来工作可考虑将其迁移至真实无人机平台，以验证其在真实物理世界中的鲁棒性和泛化能力。此外，飞行员推理文本的生成质量依赖于VLM的推理能力，未来可探索更高效的推理机制或结合强化学习来优化推理与动作的一致性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "6. Chameleon: Control-Indexed Prospective Memory for Visuomotor Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文针对机器人操作中普遍存在的观察-动作延迟问题，即机器人观察到关键信息后需经过一段时间才能执行相应动作，提出了一种名为Chameleon的视觉运动策略。该策略通过控制索引的前瞻性记忆机制，实现了对历史事件的可分离、可寻址和前瞻性记忆，从而在延迟决策场景下显著提升操作成功率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在机器人操作中，经常存在观察信息与执行动作之间存在时间延迟的情况，例如在猜球游戏中，机器人需要先观察球被藏在哪个杯子下，然后观看杯子移动，最后才能选择正确的杯子。这种观察-动作延迟使得策略面临记忆问题：策略必须保持相似历史轨迹的可区分性，检索与当前决策相关的过去事件，并将回忆转化为可执行动作的状态。现有记忆增强策略通常使用紧凑摘要或基于相似性的检索，但摘要可能丢失精细事件轨迹，而基于相似性的检索可能返回视觉上相似但控制无关的帧。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "形式化了观察-动作延迟问题，并识别出其关键需求：可分离性、可寻址性和前瞻性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了Chameleon，一种约6000万参数的视觉运动策略，实现了控制索引的前瞻性记忆。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入了Camo-Dataset，一个用于诊断观察-动作延迟的真实机器人基准，并展示了Chameleon在多个基准上的最先进性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Chameleon采用写入-传播-寻址-整合的循环机制。在每个时间步，它首先将当前观测（多视角RGB图像、本体感知和可选语言指令）编码为具身事件令牌，并通过事件绑定模块使令牌间交互。然后，通过慢速状态空间模型（SSM）沿因果时间传播令牌级轨迹，保持历史轨迹的区分性（可分离性）。当需要决策时，从当前具身状态中学习一个控制索引，并利用该索引从轨迹库中检索与当前决策相关的轨迹（可寻址性）。最后，将检索到的轨迹与当前控制上下文融合，更新快速工作状态，并通过Control-JEPA训练该状态预测未来控制上下文，使其具有前瞻性。动作由基于整流流的策略头生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验采用诊断-泛化-机制的结构。首先，在Camo-Dataset上，Chameleon将决策成功率从22.5%提升至80.8%，端到端成功率从21.3%提升至71.3%。其次，在公共长时记忆基准LIBERO-10、MemoryBench和MIKASA-Robo上，Chameleon分别达到87.1%、97.3%和75.1%的成功率，在相同规模模型中达到最先进水平，并超越多个更大的VLA基线。最后，通过表征探测和消融实验验证了可分离性、可寻址性和前瞻性三个功能需求的实际存在和必要性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前Chameleon主要针对视觉-本体感知-语言模态的延迟决策问题，未来工作可探索将其扩展到更复杂的多模态场景，如触觉或力反馈。此外，Camo-Dataset目前仅包含三个任务，未来可扩展更多任务以覆盖更广泛的观察-动作延迟模式。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
