@@ -1,0 +1,4303 @@
+{
+  "title": "2026-06-16",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了20篇论文，研究主题聚焦于视觉-语言-动作模型（VLA）的实时解耦、多语言扩展、预训练方法、压缩、任务泛化、推理优化、安全性、人形机器人控制、共享自主性、无人机感知、动作干预、多模态分词、策略执行、数据策展、可解释性、几何建模、视觉-令牌关系、世界模型及自动驾驶导航等方向。输出内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Acting While Understanding: Asynchronous Semantic-Action Decoupling for Real-Time Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15285v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond English: Uncovering the Multilingual Gap in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15714v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.04061v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learned Image Compression for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.16253v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Retrieve, Don't Retrain: Extending Vision Language Action Models to New Tasks at Test Time",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15631v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15099v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLALeaks: Membership Inference Attacks against Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15165v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MotionVLA: Vision-Language-Action Model for Humanoid Motion",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15142v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SAPS: Shared Autonomy for Policy Steering by Blending Teleoperation with a Pretrained VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15568v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ScoutVLA: UAV-Centric Active Perception via a Dual-Expert VLA Model for Open-World Embodied Question Answering",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.14772v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Steering Autoregressive Vision-Language-Action Policies via Action Token Intervention",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15021v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "X-Tokenizer: A Multimodal Action Tokenizer for Vision-Language-Action Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.14752v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "APEX: Adaptive Policy Execution for Precise Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.16504v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ATHENA: Accelerated Multi-Task Heterogeneous Influence Functions for Robot Data Curation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.16208v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Explainable deep learning improves human mental models of self-driving cars",
+                "link": {
+                  "url": "https://arxiv.org/abs/2411.18714v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Geometric Action Model for Robot Policy Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.17046v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "IVRA: Improving Visual-Token Relations for Robot Action Policy with Training-Free Hint-Based Guidance",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.16207v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Latent Action Pretraining Through World Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2509.18428v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LaWAM: Latent World Action Models for Efficient Dynamics-Aware Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15768v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15869v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OmniVTLA: Vision-Tactile-Language-Action Models with Semantic-Aligned Tactile Sensing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2508.08706v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "QPILOTS: Efficient Test-Time Q-Steering for Flow Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.14801v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.17011v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "T-Rex: Tactile-Reactive Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.17055v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse Episode Outcomes",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.17043v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.17040v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Scaling Short-Term Memory of Visuomotor Policies for Long-Horizon Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.16178v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SimWeaver: Zero-Shot RGB Sim-to-Real for Deformable Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.15338v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-06-16",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. Acting While Understanding: Asynchronous Semantic-Action Decoupling for Real-Time Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出一种异步语义-动作解耦框架，旨在解决视觉-语言-动作模型（VLA）因全模型推理计算成本高而难以部署于低延迟、高频闭环控制的问题。该框架沿现有VLA的内部语义-动作接口进行解耦，无需重新设计视觉-语言骨干网络或引入外部规划器，即可实现低频语义理解与高频动作生成的异步协作。通过在LIBERO仿真环境和真实机器人上的实验，验证了该方法在保持强语义引导的同时，将动作模块的服务器端推理吞吐量提升至35.6 Hz，实现了无需全模型推理的高频闭环控制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "视觉-语言-动作模型（VLA）在机器人操作中展现出强大的任务理解与泛化能力，但其全模型推理的高计算成本限制了在低延迟、高频闭环控制场景中的部署。现有方法通常采用动作分块（action chunking）来缓解推理频率与控制频率之间的不匹配，但并未从根本上消除语义理解与动作控制之间的同步耦合，导致在环境变化或任务执行进展时，机器人可能仍依赖过时的语义和动作意图。因此，如何在可重用但可能过时的语义条件下，以最小修改实现动作生成与全模型前向推理的解耦，并保持高频状态反馈控制，成为关键挑战。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出一种低侵入性的异步语义-动作解耦框架，沿预训练VLA的内部语义-动作接口进行解耦，使重量的理解模块低频运行，而动作模块以控制频率运行。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入历史动作条件化（historical action conditioning）和时间错位训练（time-misalignment training），以提升在过时语义条件下的鲁棒性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在π0.5、UniVLA以及真实机器人上验证了该框架的有效性，实现了高达35.6 Hz的服务器端动作模块推理吞吐量。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "该方法将标准VLA抽象为语义理解模块Uθ和动作生成模块Gϕ，并沿其内部语义-动作接口进行异步解耦。在部署时，理解模块以低频异步更新可重用的语义条件（如UniVLA的最后一层隐藏状态或π0.5的完整KV缓存），而动作模块在每个控制步骤基于最新可用的语义条件、当前机器人状态和近期动作历史连续生成动作。为缓解过时语义与当前执行状态之间的时间错位，进一步引入历史动作条件化（提供短时执行上下文）和时间错位训练（在训练中模拟语义延迟，使动作模块适应过时语义）。动作模块在每个控制步骤重规划一个动作块，并通过ACT风格的时间集成合并重叠的预测。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO仿真环境和真实机器人（SO100和Kinova Gen2）上进行，评估了异步变体在π0.5和UniVLA上的表现。主要指标包括任务成功率、完成时间和服务器端推理吞吐量。在LIBERO上，异步UniVLA和π0.5均保持了较高的任务成功率，其中π0.5-Async在仅15k训练步数下达到98.1%的平均成功率。在真实机器人上，UniVLA-Async在六项任务中平均成功率达93.3%，并将SO100上的加权平均完成时间从17.4秒降至13.1秒，服务器端吞吐量从3.4 Hz提升至35.6 Hz。消融实验表明，单纯缓存重用会导致性能下降（LIBERO-Long上从92.0降至85.2），而结合历史动作条件化和时间错位训练可恢复至91.2。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前框架主要针对预训练VLA的内部语义-动作接口进行解耦，其有效性依赖于语义条件的可重用性。在语义变化极为频繁或需要实时更新视觉-语言理解的任务中，低频语义更新可能成为瓶颈。此外，历史动作条件化依赖于动作历史窗口的长度和质量，在长时域或复杂接触任务中可能需要更精细的上下文建模。未来工作可探索自适应语义更新频率、更鲁棒的过时语义补偿机制，以及将该框架扩展到更多VLA骨干网络和真实机器人平台。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. Beyond English: Uncovering the Multilingual Gap in Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文首次系统性地研究了视觉-语言-动作模型在多语言指令跟随方面的能力。通过构建多语言指令数据集并在多个代表性VLA模型上进行评估，揭示了当前VLA系统在非英语指令下存在显著的性能下降，即多语言鸿沟。基于对行为与表征的深入分析，本文提出了一种简单有效的多语言微调方法——多语言主成分对齐，有效缩小了多语言性能差距。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有VLA模型主要基于英语指令进行训练和评估，忽略了其在多语言环境下的实际部署需求。尽管底层大语言模型通常具备多语言能力，但这种能力能否在VLA训练中有效迁移至动作空间尚不明确。因此，系统性地评估和提升VLA模型的多语言指令跟随能力，对于构建真正通用的具身智能体至关重要。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "首次对VLA模型的多语言指令跟随能力进行了系统性研究，并构建了多语言评估框架。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过跨多个VLA模型、基准和语言设置的全面实验，揭示了当前VLA系统中存在显著的多语言鸿沟。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "从行为和表征两个角度分析了多语言鸿沟的成因，为改进提供了洞见。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种简单有效的多语言微调方法MPCA，通过主成分分析对齐多语言表征，有效提升了VLA的多语言性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文首先构建了多语言指令数据集，通过机器翻译将现有基准（LIBERO、SimplerEnv）的英语指令翻译成中文、法语、俄语和阿拉伯语，并利用LLM生成代码切换指令。然后，设计了一个多语言评估适配器，以最小代码改动将多语言指令集成到现有评估流程中。基于此框架，对多个代表性VLA模型进行了评估，并分析了多语言鸿沟的表现与成因。最后，提出了MPCA方法，该方法对语言表征进行主成分分析，得到主成分子空间，并对齐投影后的多语言表征，从而缩小性能差距。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO和SimplerEnv两个模拟基准上进行，评估了包括π0.5、OpenVLA-OFT、ABot-M0、Cosmos Policy以及多个基于Qwen-VL的VLA模型。主要结果以相对性能（相对于英语指令的成功率变化）呈现。实验发现：多语言鸿沟普遍存在，且与基础VLM的语言来源密切相关；基于多语言VLM（如Qwen-VL）的模型表现相对较好，但仍存在显著差距；代码切换指令下的性能下降更为严重。此外，行为分析表明性能下降与指令理解和动作执行均相关，表征分析则表明多语言指令引起的表征偏移是鸿沟的重要原因。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本文主要基于模拟环境进行评估，未来工作需要在真实机器人平台上验证多语言指令跟随能力。此外，当前研究仅覆盖了四种非英语语言，未来应扩展至更多语言和方言。MPCA方法虽然有效，但其对大规模多语言数据的泛化能力以及与其他微调策略的结合效果仍需进一步探索。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出了一种名为CLAP（对比潜在动作预训练）的框架，旨在从大量无标签人类视频中学习可执行的潜在动作表示，以解决通用视觉-语言-动作（VLA）模型中机器人数据稀缺的问题。通过对比学习将人类视觉状态变化与机器人动作词汇对齐，CLAP能够有效过滤视觉噪声，实现从人类视频到机器人执行的技能迁移。实验表明，CLAP在多个基准任务上取得了优异性能，并展现了强大的物体泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "通用VLA模型受限于高质量机器人数据的稀缺性，而人类视频数据虽然丰富，但缺乏动作标签。现有潜在动作模型（LAM）通过自监督学习从视频中提取潜在动作，但往往与视觉噪声（如背景变化、物体形变）纠缠，导致学到的表示难以直接用于机器人控制。因此，如何利用人类视频数据学习物理可执行的、与机器人动作空间对齐的潜在动作表示，成为提升VLA模型泛化能力的关键。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出Act-VAE，将连续机器人轨迹量化为紧凑、可执行的动作令牌词汇，建立物理基础的动作空间。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出CLAP对比预训练框架，通过对比学习将人类视觉状态变化与Act-VAE词汇对齐，缓解潜在动作学习中的视觉纠缠问题。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "开发CLAP-NTP，一种自回归VLA模型，能够同时从机器人演示和伪标签人类视频中学习，实现鲁棒的指令跟随和零样本物体泛化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出结合CLAP-RF（整流流）和知识匹配（KM）的高效后训练策略，将令牌空间表示转换为低延迟连续动作块，同时保留预训练语义知识。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "CLAP框架包含三个训练阶段。首先，通过Act-VAE将机器人轨迹量化为离散动作令牌，构建物理基础的动作词汇。其次，利用对比学习（CLAP）将人类视频中的视觉状态变化与动作词汇对齐，通过视觉动态VQ-VAE（VD-VAE）提取与动作相关的潜在表示，并采用SigLIP损失进行对比对齐。最后，基于对齐的令牌，训练CLAP-NTP作为自回归VLA策略，并可选地附加CLAP-RF整流流动作头以实现低延迟连续动作预测，同时使用知识匹配（KM）正则化在微调过程中保留预训练知识。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在多个机器人操作基准上进行，包括Astribot S1和AgiBot平台，并与多种基线方法（如RT-2、Octo、LAM等）进行比较。评估指标包括任务成功率、物体泛化能力和指令跟随准确性。结果表明，CLAP在大多数任务上优于现有方法，特别是在零样本物体泛化场景中表现突出。此外，消融实验验证了对比对齐、知识匹配等各组件的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前CLAP框架主要针对双机械臂操作场景，未来可扩展至更多样化的机器人形态。此外，Act-VAE的词汇大小和序列长度需要针对不同任务进行调优，未来可探索自适应词汇学习。在人类视频利用方面，虽然CLAP有效缓解了视觉纠缠，但对于复杂动态场景（如多人交互）的泛化能力仍有待提升。未来工作可结合更丰富的视频理解模型，进一步提升潜在动作的语义抽象能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. Learned Image Compression for Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 SPARC（SPatially Adaptive Rate Control），一种面向视觉-语言-动作（VLA）模型的端到端学习图像压缩框架。SPARC 的核心洞察是，在 VLA 驱动的机器人系统中，不同相机视角和图像空间区域对下游控制任务的重要性存在显著差异。基于此，SPARC 通过轻量级时序掩码选择器在潜在表示中自适应分配码率，并引入倾斜率损失以稳定训练，从而在带宽受限或分布式部署场景下实现更优的比特率-成功率权衡。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "随着 VLA 模型在通用机器人控制中的广泛应用，高频多相机视觉观测的传输成为实时控制的瓶颈，尤其在带宽受限环境（如水下、太空）、延迟关键平台（如无人机）和多相机系统中。现有图像/视频编解码器（如 JPEG、H.265）以通用视觉保真度为目标，而非下游 VLA 策略的控制性能，导致码率浪费在任务无关区域。因此，亟需一种面向 VLA 的、能根据任务相关性自适应分配码率的压缩方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 SPARC，首个专为 VLA 模型设计的端到端学习图像压缩框架。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入时序条件潜在掩码机制，包括轻量级时序掩码选择器（用于自适应码率分配）和倾斜率损失（用于稳定优化）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在模拟和真实机器人部署中，SPARC 均实现了优于传统编解码器和现有学习压缩方法的比特率-成功率权衡，并降低了端到端延迟。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SPARC 基于带超先验的自编码器架构（如 Ballé et al.），并引入时序掩码选择器。该选择器利用历史超先验特征和机器人状态，通过轻量级 Transformer 生成空间二进制掩码，在潜在表示上逐元素掩码以保留任务相关区域。训练分为两阶段：首先冻结其他模块仅微调解码器以对齐 VLA，然后联合优化解码器和掩码选择器。为抑制熵模型对罕见但关键模式的过度抑制，提出倾斜率损失，通过指数缩放局部比特向量并归一化，稳定训练过程。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 RoboCasa365、VLABench、LIBERO 三个模拟基准上，使用 π0、π0.5、GR00T N1.6 等 VLA 模型，与 JPEG2000、VVC、MS-ILLM、HPCM、DCVC-RT 等传统和现代编解码器对比。SPARC 在相同或更低 bpp 下持续获得更高成功率。在真实远程控制实验中，SPARC 在三个长时任务（如叠杯、开抽屉放蔬菜）中显著优于 MS-ILLM。此外，SPARC 因减少熵编码延迟，总编码/解码延迟降低约 27%，VRAM 开销增加可忽略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 SPARC 假设 VLA 模型固定，未考虑联合优化或模型自适应。未来工作可探索将压缩模块与 VLA 策略端到端联合训练，或扩展到视频压缩场景。此外，掩码选择器依赖历史特征，在快速场景变化下可能引入延迟，需进一步优化时序建模效率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. Retrieve, Don't Retrain: Extending Vision Language Action Models to New Tasks at Test Time",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 RECAP（Retrieval-Conditioned Action Policy），一种检索增强的视觉-语言-动作（VLA）策略，旨在无需针对新任务进行微调即可在测试时扩展策略的任务覆盖范围。该方法通过将策略的适应过程从重复优化转变为对廉价源体演示库的检索，从而避免了每任务微调所需的高昂数据采集和计算成本。实验表明，RECAP 在 PushT 和 RoboTwin 2.0 基准上显著优于跨体基线，并能在真实机器人上通过仅添加人类手部演示来吸收新任务。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有的通用机器人策略在面临新任务时，通常需要针对特定任务收集遥操作演示并进行每任务微调，这导致数据采集和计算成本高昂。例如，收集目标体演示的速度比收集等效的人类手部演示慢约 18 倍，而微调现代世界动作模型（WAM）每任务需要约 24 GPU 小时。随着任务数量的增加，这些成本会不断累积，严重限制了策略的可扩展性。因此，本文旨在探索一种无需每任务微调即可将策略扩展到新任务的方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种在测试时完全适应新任务的范式，通过扩展检索池来吸收新任务，而策略保持冻结，无需参数更新。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了一种基于 WAM（Cosmos Policy）的检索条件残差策略，其中检索提供高层运动先验，策略仅学习体特定修正，并由 WAM 的未来图像目标增强。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 PushT 和 RoboTwin 2.0 基准上，RECAP 在未见任务上分别达到 34.9% 和 31.5% 的成功率，显著优于跨体基线，并通过真实机器人实验验证了其有效性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "RECAP 的核心思想是利用检索来替代微调。策略在训练时使用配对的查询体（目标机器人）和池体（如人类手部）演示进行一次性训练，然后冻结。在部署时，通过将新的池体演示附加到检索池中来添加新任务。在每个控制步骤，冻结的策略根据检索到的轨迹进行条件化，从而通过索引数据而非更新参数来吸收新任务。具体地，RECAP 基于 Cosmos Policy 构建，将检索到的池体状态-动作块作为条件输入，并采用残差动作参数化，让动作潜变量仅表示体特定修正。联合训练目标包括动作和未来图像预测损失，以提供更强的视觉一致性信号。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在三个跨体设置中进行：PushT 变体、RoboTwin 2.0 模拟环境和真实机器人。在 PushT 中，RECAP 在七个未见目标角度上达到 34.9% 的成功率，而基线仅为 6.0%，并展示了测试时池扩展如何单调地提高覆盖率。在 RoboTwin 2.0 上，RECAP 在五个未见任务上达到 31.5% 的平均成功率，优于检索仅执行（26.0%）和联合训练（10.0%）等基线。真实机器人实验表明，仅通过添加 10 个人类手部演示，冻结的策略就能成功执行两个未见任务（将瓶子放入塑料盒和关闭橱柜）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法假设池体演示在轨迹层面与目标任务语义相似，这限制了其在运动模式差异极大的任务上的适用性。此外，检索依赖于特征空间的距离度量，可能对噪声和异常值敏感。未来工作可以探索更鲁棒的检索策略，例如基于学习的相似度度量，以及将 RECAP 扩展到更复杂的多步任务和动态环境中。同时，研究如何自动生成或扩充池体演示以进一步降低数据成本也是一个有价值的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "6. Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n现有视觉-语言-动作（VLA）模型主要依赖显式思维链（CoT）推理来连接感知与动作，但该范式存在计算成本高、多步任务中错误累积等问题。为此，本文提出自适应变量对齐VLA（AVA-VLA）框架，将推理建模为不可观测的隐变量序列，并引入基于强化学习的去噪机制和早退策略，在保持高成功率的同时显著提升推理效率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有VLA模型依赖显式CoT推理，虽提升可解释性，但面临两大问题：一是生成完整推理文本带来高计算开销，难以满足实时机器人低延迟需求；二是多步显式推理中早期错误易累积放大，导致中间状态偏离任务目标。此外，这些方法依赖人工设计的文本监督，限制了其在非语言化、直觉性物理技能上的泛化能力。因此，本文旨在探索一种绕过显式文本生成、直接优化隐式推理轨迹的新范式。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出AVA-VLA框架，将推理建模为隐变量序列，绕过显式CoT的计算瓶颈和稳定性问题。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入基于强化学习的推理去噪方法，将隐轨迹生成视为序贯决策过程，通过任务级奖励优化推理策略，确保隐状态与下游目标对齐。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计早退策略，使模型能根据状态置信度自适应终止推理，在“快速思考”与“慢速思考”间动态权衡，优化推理效率与性能。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个多模态推理和具身决策基准上验证，AVA-VLA在显著降低推理延迟的同时，性能达到或超越全推理基线。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "AVA-VLA将隐式推理形式化为一个以推理为中心的偏可观测马尔可夫决策过程（POMDP）。具体地，推理策略πϕ根据当前隐状态zt和多模态观测ot生成隐更新动作ut，通过参数化状态转移函数fθ更新隐状态至zt+1。动作策略πψ则基于zt和ot生成环境动作at。为稳定隐轨迹，引入RL去噪机制，奖励函数包含任务奖励、熵正则化和平滑正则化项。此外，早退门控机制gω监控隐状态置信度，当得分超过阈值τ时提前终止推理，直接输出动作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在LIBERO等具身决策基准上进行大量实验。结果表明，AVA-VLA相比显式CoT方法实现6倍推理加速，同时在LIBERO上达到98.3%的平均成功率，在长时域任务中展现出优于全推理基线的效率和稳定性。实验验证了隐式推理结合RL去噪和早退策略的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法主要针对具身决策任务，其隐式推理的可解释性较弱，未来可探索如何在不牺牲效率的前提下提供部分可解释性。此外，早退策略的阈值τ需手动设定，未来可研究自适应阈值学习机制。RL去噪的奖励设计依赖任务级信号，在更复杂或稀疏奖励场景下的泛化性有待进一步验证。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "7. VLALeaks: Membership Inference Attacks against Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文首次系统性地研究了视觉-语言-动作（VLA）模型中的成员推理攻击（MIA）问题。针对VLA模型训练数据获取成本高昂且隐私泄露风险突出的现状，作者提出了VLALeaks框架，该框架利用VLA模型自注意力机制中的注意力差异，通过两阶段流程（成员特征提取与攻击模型构建）有效推断样本是否属于训练集。实验表明，VLALeaks在多个VLA基准上达到了最优的攻击AUC和TPR@1%FPR，揭示了当前VLA模型部署中存在的严重隐私漏洞。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLA模型在机器人控制领域展现出巨大潜力，但其训练数据获取成本极高（如需要昂贵的动捕设备、专业指导和长周期采集），导致数据稀缺且价值巨大。同时，VLA模型固有的训练数据记忆特性带来了严重的隐私泄露和知识产权侵犯风险。然而，现有的成员推理攻击（MIA）主要针对单模态或简单多模态模型，由于VLA数据存在多模态纠缠、动作输出维度受限以及样本间差异微小等独特挑战，直接应用传统MIA方法效果不佳。因此，亟需专门针对VLA模型的MIA框架来评估和揭示其隐私风险。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "首次正式刻画了VLA模型上的成员隐私泄露风险，填补了该领域的研究空白。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了VLALeaks，首个专为VLA模型设计的MIA框架，通过两阶段策略（成员特征提取与攻击模型构建）利用自注意力机制中的隐藏成员特征进行推断。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个模拟和真实机器人平台上的VLA模型上进行了广泛实验，结果表明VLALeaks在攻击AUC和TPR@1%FPR指标上达到了最优性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "VLALeaks采用两阶段推理流程。第一阶段为成员特征提取：首先根据序列语义将VLA模型的注意力权重矩阵划分为视觉、语言和动作三个模态区域；然后对每个区域提取单层统计特征（均值、标准差、熵、集中度）、跨层时间演化特征（聚焦趋势、层间相似性）以及动作模态特定特征；最后融合所有特征形成多维成员特征向量。第二阶段为攻击模型构建：将第一阶段提取的特征作为输入，训练一个二分类器（如逻辑回归或MLP）来区分训练集成员与非成员。该方法的核心直觉是，成员样本与非成员样本在注意力矩阵的分布上存在显著差异（成员样本更集中）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在多个VLA模型（如OpenVLA）和数据集（包括模拟环境LIBERO-100/LIBERO-Goal和真实机器人数据）上进行。评估指标包括AUC和TPR@1%FPR。与多种基线方法（如基于损失、置信度、困惑度的传统MIA）对比，VLALeaks在所有设置下均取得了最优性能。消融实验验证了各特征组件（单层特征、跨层特征、动作特征）的有效性。此外，实验还分析了不同攻击知识（白盒vs黑盒）、模型规模、训练数据比例等因素对攻击性能的影响。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前工作主要假设攻击者具有白盒访问权限（可获取模型架构和注意力权重），未来可探索更实际的灰盒或黑盒攻击场景。此外，VLALeaks目前针对的是离散化动作输出的VLA模型，对于连续动作输出的模型可能需要调整特征提取策略。未来的工作还包括研究针对VLA模型的防御机制，以及将成员推理攻击扩展到更复杂的多模态机器人学习范式（如模仿学习、强化学习）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "8. MotionVLA: Vision-Language-Action Model for Humanoid Motion",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 MotionVLA，一种基于视觉-语言-动作模型的人形运动生成框架。针对现有方法使用单一码本对运动进行离散化，导致高频物理动态信息丢失的问题，论文通过频域分析揭示了运动信号中低频姿态语义与高频物理动态之间的统计差异，并据此设计了双流频域分词器 DSFT。MotionVLA 基于 Qwen3.5 模型，将分离后的基流与物理流令牌组织为统一的自回归序列，在 HumanML3D 和 MBench 上取得了显著性能提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有的人形运动生成方法通常将运动离散化为令牌序列，并使用单一共享码本进行量化。然而，频域分析表明，人体运动中的关节位置（低频）与关节速度（高频）具有截然不同的频谱特性：前五个 DCT 系数可捕获 93% 的位置能量，但仅捕获 37% 的速度能量。这种统计差异导致单一码本自然偏向低频姿态结构，而高频物理动态信号被严重欠表示，进而引发自回归生成中的时间漂移、脚部滑动等伪影。因此，亟需一种能够显式解耦运动信号中不同频率成分的表示与生成方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 DSFT，一种双流频域分词器，将运动分离为基流（姿态语义）和物理流（速度动态），并在频域中独立压缩，解决了统一分词与异质运动统计之间的不匹配问题。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 MotionVLA，一个基于 Qwen3.5 的视觉-语言-动作框架，将运动生成建模为解耦的语义与物理令牌流上的统一自回归过程。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 HumanML3D 上，将多样性差距降低 50% 以上；在 MBench 上，将运动-条件一致性从 0.53 提升至 0.55，并减少脚部滑动。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MotionVLA 包含两个核心组件：DSFT 分词器和 Qwen3.5 自回归骨干网络。DSFT 首先根据物理语义将运动维度划分为基流（位置/旋转相关）和物理流（速度相关），分别进行 DCT 截断（基流保留 5 个系数，物理流保留 25 个系数）和独立 BPE 分词，得到互补的令牌序列。MotionVLA 将这些令牌组织为 [MBOS, 基令牌, MSEP, 物理令牌, MEOS] 的统一序列，强制先生成语义令牌再生成物理令牌，使物理动态预测能够通过因果注意力利用完整的姿态上下文。训练时采用掩码下一令牌预测目标，推理时引入阶段感知掩码以保持生成顺序。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 ViMoGen-228K（训练）和 MBench（评估）上进行场景条件运动生成，并在 HumanML3D 上进行文本到运动泛化评估。与 MDM、T2M-GPT、MoMask、ViMoGen 等基线相比，MotionVLA 在 MBench 的 8 个细粒度质量维度中，在运动-条件一致性和脚部滑动上取得最优，在运动泛化性和抖动程度上排名第二。在 HumanML3D 上，尽管使用轻量 2B 骨干，MotionVLA 将多样性差距降低超过 50%，并在多数指标上达到或超越现有方法。消融实验验证了双流设计、频域截断和阶段感知生成的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 MotionVLA 在推理时需要外部提供目标运动长度 T，这限制了其在完全开放场景中的适用性。此外，模型对场景图像和文本的联合理解仍依赖于 Qwen3.5 的视觉-语言能力，在复杂场景或模糊指令下可能产生不合理的运动。未来工作可探索自适应长度预测、更细粒度的物理约束（如接触力）建模，以及将 DSFT 扩展到其他具身智能任务（如机器人操作）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "9. SAPS: Shared Autonomy for Policy Steering by Blending Teleoperation with a Pretrained VLA",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出SAPS（Shared Autonomy for Policy Steering）框架，通过动作层面的实时混合人类遥操作指令与预训练VLA策略动作，实现对通用机器人策略的在线引导。该方法无需重新训练策略、辅助动力学模型或修改模型架构，仅通过简单的仲裁机制即可显著提升策略在分布外扰动下的鲁棒性。在LIBERO、LIBERO-PRO、CALVIN仿真环境及真实Franka机械臂上的实验表明，SAPS在任务成功率、完成时间和人类干预率上均优于纯自主执行和纯遥操作基线。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管VLA模型在机器人操作中展现出强大的通用能力，但在物体位置、外观或任务说明等分布外扰动下仍表现脆弱。人类遥操作虽能可靠恢复，但要求持续精确控制，认知负荷高。现有策略引导方法通常需要辅助模型或修改采样器，缺乏轻量级、模型无关的解决方案。因此，本文旨在探索一种动作层面的共享自主框架，结合人类稀疏修正与预训练策略的熟练操作，以低成本提升策略的鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出SAPS，一种轻量级共享自主框架，通过混合人类遥操作命令与预训练VLA动作来引导策略，无需重新训练、辅助模型或采样器修改。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出并评估三种仲裁策略：固定混合、完全接管和基于余弦相似度的动态仲裁，后者根据人类与策略动作的几何一致性动态调整自主程度。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO、LIBERO-PRO、CALVIN仿真及真实Franka机械臂上，SAPS将任务成功率相比自主执行提升高达82%，同时显著降低人类干预率和任务完成时间。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SAPS在每一控制步中，预训练VLA策略根据当前观测和语言指令输出动作，操作员可同时提供遥操作动作。最终执行的动作通过仲裁系数α混合：a_blended = α * a_VLA + (1-α) * a_human。当无人类输入时，α=1，策略完全自主。夹爪动作独立处理，取两者中最大值以优先闭合。本文比较了三种仲裁策略：完全接管（检测到人类输入时α=0）、固定混合（α=0.5）和余弦相似度动态仲裁（α由人类与策略动作的余弦相似度经逻辑函数映射得到）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验设置与结果",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO（受控空间扰动）、LIBERO-PRO（任务与交换扰动）、CALVIN（长时域链式任务）及真实Franka机械臂（三种桌面操作任务）上进行。主要结果：在LIBERO-PRO的10个任务中，自主π0.5成功率仅15.0%，而SAPS方法（混合、接管、余弦）分别达到92.6%、93.2%和97.4%，接近纯遥操作的98.8%。同时，SAPS方法平均完成时间（11.1-13.2秒）显著低于自主执行（30.7秒）和纯遥操作（46.0秒）。人类干预率仅10.8%-30.0%，远低于纯遥操作的100%。在CALVIN上，余弦仲裁在π0.5上达到94.85%的子任务成功率，优于自主基线（91.27%）和纯遥操作（47.37%），且仅需13.7%的步骤有人类输入。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前SAPS依赖人类实时输入，在需要持续密集修正的极端分布外场景中可能仍存在局限。此外，余弦相似度仲裁假设人类与策略动作方向一致时策略更可靠，但该假设在策略完全错误时可能失效。未来工作可探索更丰富的置信度度量（如策略不确定性）替代余弦相似度，并研究如何将SAPS扩展到多模态输入或更复杂的任务链中。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "10. ScoutVLA: UAV-Centric Active Perception via a Dual-Expert VLA Model for Open-World Embodied Question Answering",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出ScoutVLA，一种面向无人机主动感知的双专家视觉-语言-动作模型，用于开放世界具身问答。该模型受蜜蜂摇摆舞启发，通过解耦的视觉语言专家和动作专家，实现了细粒度的视角调整以获取证据。在提出的FG-EQA基准上，ScoutVLA在严格成功率和问答正确率上分别比现有最优方法提升10.48倍和7.72倍。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260616_072900/papers/2606.14772v1/images/2606.14772v1_p4_1.png",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "ScoutVLA模型架构概览：左侧为双专家架构，用于问题条件化的视角控制与短答案生成；右侧为两阶段训练流程。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有室外具身问答系统通常在目标进入视野后即停止，忽略了为回答证据型问题所需的细粒度视角调整。例如，当无人机需要读取卡车车牌时，现有方法可能因视角不佳而失败。为此，本文正式定义了问题条件化的细粒度主动感知任务，并指出其面临三大挑战：开放世界视觉证据对视角高度敏感、语义到物理映射困难、以及高自由度连续控制难以实现。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "形式化定义了问题条件化的细粒度主动感知问题，并构建了FG-EQA基准，包含超过4万条模拟轨迹和1千条真实轨迹。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出ScoutVLA，一种受蜜蜂摇摆舞启发的双专家VLA模型，将语义意图转化为连续的5自由度视角调整动作。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了解耦的两阶段训练范式，通过知识隔离机制协调空间控制与离散推理之间的矛盾。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在模拟和真实实验中，ScoutVLA在严格成功率和问答正确率上分别比现有最优方法提升10.48倍和7.72倍。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ScoutVLA采用双专家架构：视觉语言专家基于PaliGemma 2，负责推断语义意图并识别缺失证据；动作专家使用高自由度流匹配生成连续的视角调整轨迹。为平衡连续控制与语义推理的竞争需求，设计了两阶段训练策略：第一阶段仅学习动作控制，第二阶段通过知识隔离机制联合训练动作与语言，防止动作梯度覆盖多模态推理能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在FG-EQA基准上，ScoutVLA与随机、被动QA、通用VLM、导航、空中VLA、室内EQA和室外EQA等七类基线进行对比。实验结果表明，ScoutVLA-Pi05在严格成功率（71.90%）、目标检测率（80.99%）和问答正确率（72.70%）上均显著优于所有基线。消融实验验证了两阶段训练和知识隔离机制的有效性，终端视角可回答性分析也表明ScoutVLA能获取更充分的证据。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管ScoutVLA在细粒度主动感知上表现优异，但其依赖模拟环境训练，真实场景的泛化性仍需进一步验证。未来工作可探索更复杂的动态环境、多目标协同感知，以及将模型扩展到更广泛的具身任务中。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "11. Steering Autoregressive Vision-Language-Action Policies via Action Token Intervention",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出Token Steering (TS)方法，通过直接干预自回归视觉-语言-动作(VLA)模型的动作令牌空间，实现动态轨迹引导。TS在推理时注入低维用户输入，无需额外训练或微调，即可在保持策略灵巧性和任务先验的同时，引导机器人行为。实验表明，TS在两项家庭操作任务中显著提升了成功率，展示了其作为轻量级人机交互接口的潜力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有VLA策略在开放世界操作任务中展现出强大的泛化能力，但实际部署中常因微小轨迹错误而失败，而人类能立即识别并纠正这些错误。现有的语言提示和完全遥操作接口分别存在细粒度实时修正能力不足和丧失自主能力的问题。因此，如何在不破坏策略学习到的灵巧性和任务先验的前提下，允许用户在策略执行过程中影响机器人行为，成为可引导系统面临的根本挑战。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出Token Steering (TS)，一种推理时方法，通过直接修改动作令牌来引导自回归VLA策略，无需额外训练或微调。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "发现部分令牌注入可实现可控引导，同时保留自主VLA轨迹生成能力；编辑低频FAST令牌对全局轨迹语义影响更大，高频令牌主要影响局部细化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实验证明TS能纠正语言接地失败并完成长时域状态依赖任务，在两项家庭操作任务中将成功率从10.0%和16.7%分别提升至72.5%和93.8%。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "TS基于π0-FAST模型，该模型使用FAST令牌化将连续机器人轨迹表示为频率域中的离散令牌序列。TS首先将低维用户输入（如键盘方向）转换为笛卡尔速度，再通过逆运动学转换为关节速度，并填充到动作视界后经FAST令牌化得到引导令牌。然后，TS将引导令牌的一个子集（由起始索引和注入窗口大小定义）注入到自回归动作令牌流中，替换原始生成令牌。策略随后基于修改后的令牌前缀，结合视觉观察、语言指令和机器人状态，自回归地完成剩余轨迹。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "注入窗口大小实验：在简单拾取放置任务中，注入2个令牌时引导意图成功率(SIR)达到100%，但路径效率(MPE)随窗口增大而下降，表明存在策略影响与引导输入影响之间的权衡。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "频率影响实验：固定注入窗口大小为2，改变起始索引，发现注入低频令牌比高频令牌能更有效地引导策略，引导意图成功率显著更高。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "动作熵实验：注入引导令牌后，策略的令牌分布熵在短暂下降后迅速恢复，表明TS不会导致策略动作多样性崩溃。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "语言接地纠正实验：在π0-FAST语言跟随失败的任务中（成功率为0%），TS通过注入引导令牌将成功率提升至100%，且引导令牌使用比例低于25%。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "用户研究：在两项家庭操作任务（香蕉放入抽屉并关闭、状态感知物体交换）中，7名用户使用TS将成功率从10.0%和16.7%分别提升至72.5%和93.8%。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前TS仅支持离散方向输入，未来可扩展至连续或更丰富的用户意图表示。此外，注入窗口大小和速度等参数需根据任务环境手动选择，未来可探索自适应参数调整方法。TS在更复杂、更动态的环境中的表现，以及与其他引导方法（如语言提示）的融合，也是值得研究的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "12. X-Tokenizer: A Multimodal Action Tokenizer for Vision-Language-Action Pretraining",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nX-Tokenizer 是一种面向视觉-语言-动作（VLA）预训练的多模态动作分词器，旨在解决预训练视觉-语言骨干网络与连续机器人控制之间的表示不匹配问题。与现有仅关注重构的动作分词器不同，X-Tokenizer 将动作分词视为语义接口学习，通过轻量级编码器-语义残差量化（SRQ）-解码器架构，为多种机械臂本体提供共享的动作接口。实验表明，X-Tokenizer 在真实世界和 RoboTwin 2.0 仿真任务中均取得领先性能，尤其在多模态接地和长时域任务上显著优于基线方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现代 VLA 模型需要桥接预训练的视觉-语言推理与精确的连续机器人控制。现有动作分词器主要将动作离散化为重构目标，产生的编码虽保留了运动几何结构，但仅能为骨干网络提供微弱的语义监督。因此，本文提出将动作分词视为语义接口学习，而非单纯的压缩任务，旨在使动作编码能够连接多模态推理与可执行控制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 X-Tokenizer，一种轻量级编码器-语义残差量化（SRQ）-解码器架构，为多种机械臂本体提供共享动作接口。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计 SRQ 机制，对残差向量量化施加非对称结构：第一级通过掩码动作建模（MAM）学习粗粒度运动意图，深层级别保持重构导向的残差以保留细粒度细节。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过对比对齐与下一帧视觉-语言特征预测，将动作编码与预训练基础模型的表示空间对齐，增强语义一致性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 2.4M 轨迹（2.0B 动作帧）上预训练后，单个冻结的 X-Tokenizer 可作为表示塑造监督信号，插入混合离散-连续 VLA 模型。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "X-Tokenizer 包含三个核心模块：动作编码器将连续动作块映射为少量连续潜变量；语义残差量化（SRQ）将每个潜变量离散化为多级编码，其中第一级通过 MAM 学习语义意图，深层级保留重构残差；动作解码器从量化后的潜变量重构完整动作块。预训练阶段额外使用对比对齐和下一帧特征预测头，以注入多模态语义，这些头在部署时被移除。下游 VLA 联合训练时，冻结的 X-Tokenizer 提供多级动作编码作为自回归监督，同时连续流匹配专家基于隐藏状态回归可执行动作轨迹。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "X-Tokenizer 在约 2.4M 轨迹（2.0B 动作帧，涵盖 17 种机械臂家族）上预训练，并与 FAST、RDT2 VQ 等基线比较。实验包括多模态对齐分析（统计、几何、功能三个维度）、编码本分析（SRQ 专业化、语义头消融、鲁棒性与延迟）、RoboTwin 2.0 仿真基准测试以及真实机器人桌面任务评估。结果表明，X-Tokenizer 在真实世界综合性能最佳，多模态接地相对提升 13.5%，长时域任务绝对提升 8.25。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 X-Tokenizer 主要针对机械臂操作任务设计，其跨本体泛化能力依赖于预训练数据的多样性。未来工作可探索将 SRQ 机制扩展到更广泛的机器人形态（如移动操作、人形机器人），并研究如何进一步降低编码延迟以适应实时控制场景。此外，结合更强大的基础模型进行语义对齐，可能进一步提升复杂任务中的语义理解与执行精度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "13. APEX: Adaptive Policy Execution for Precise Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n现代模仿学习方法，包括视觉运动策略和视觉-语言-动作（VLA）策略，通常输出高层动作参考，由底层控制器执行。然而，由于缺乏高阶参考信号以及策略在训练过程中对底层控制动态的不感知，不可避免地导致了执行差距，使得实际动作与策略指令产生系统性偏差，严重影响精度敏感的操作。现有工作要么修改策略架构，要么修改底层控制器，均需要对预训练策略或封装控制器进行侵入式修改。为此，本文提出自适应策略执行（APEX）框架，这是一个即插即用的模块，插入在策略与控制器之间，从策略输出重构动态可行的参考，并根据底层状态反馈在测试时自适应调整，具有可证明的收敛保证。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现代模仿学习策略通常输出高层动作参考（如关节位置或末端执行器位姿），由底层 PD 控制器执行。然而，策略输出缺乏速度和加速度等高阶信号，且训练时未考虑底层控制动态，导致实际执行的动作与策略指令之间存在系统性偏差，即执行差距。这种偏差在精度敏感的操作（如插入、抓取）中尤为致命，即使微小的跟踪误差也可能导致任务失败。现有方法要么修改策略输出（如增加样条参数化），要么学习残差校正，但均需要对策略或控制器进行侵入式修改，不适用于黑盒策略或商业平台。因此，一个自然的问题是：当策略和控制器均被视为不可访问的黑盒时，能否弥合执行差距？",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 APEX，一个即插即用的测试时执行适配器，无需修改策略或控制器，即可弥合执行差距。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "APEX 通过自适应无源滤波器从策略输出重构动态可行的参考，提供控制器所需的高阶信号（速度、加速度）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入测试时自适应算法，在线学习未知的动力学参数（如惯性、PD 增益），并具有可证明的收敛保证。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个策略类（ACT、扩散策略、流匹配、VLA π0.5）和任务上，APEX 将跟踪误差降低 41.2%，成功率提升 4.8–25.8 个百分点。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "APEX 由两个阶段组成。首先，通过自适应无源滤波器从策略输出 aπ 生成平滑的辅助参考 ¯a 及其导数 ˙¯a 和 ¨¯a，该滤波器由跟踪误差 ea = aπ - a 驱动，确保参考信号动态可行。其次，基于重构的参考，APEX 构建校正命令 ar = ¯a + w(Ĵ¨¯a + α ea) + wd ˙¯a，其中 w、wd、Ĵ 是未知参数的在线估计。这些参数通过测试时自适应律 ˙ŵ = -Γw s(Ĵ¨¯a + α ea)、˙ŵd = -Γwd s ˙¯a、˙Ĵ = -ΓJ s¨¯a 更新，其中 s = ˙a - ˙¯a 为速度跟踪误差。整个框架无需修改策略或控制器，仅依赖实时状态反馈。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验设置与结果",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在三个层面进行。首先，在专家演示重放设置中，隔离控制器执行误差：APEX 将平均跟踪误差从 30.84 mrad 降至 18.15 mrad（降低 41.2%），重放成功率从 62.5% 提升至 81.3%。其次，与 ACT 策略结合，在 PegInsertion 任务上，APEX 将跟踪误差从 51.55 mrad 降至 25.95 mrad，并在 48 种控制器参数设置下均提升成功率。最后，跨策略评估（ACT、扩散策略、流匹配、π0.5）显示，APEX 在多个任务上带来 4.8–25.8 个百分点的成功率提升，尤其在接触密集的 PegInsertion 任务上，流匹配策略的成功率从 20% 提升至 35%。真实 UR5 机器人上的实验也验证了跟踪误差的降低和任务成功率的提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "APEX 目前假设底层控制器为 PD 控制器，且每个关节独立处理，未考虑关节间的耦合效应。虽然实验表明在多种控制器设置下有效，但理论分析依赖于扰动有界假设。未来工作可探索将 APEX 扩展到更复杂的控制器（如阻抗控制、MPC），或处理多关节耦合的非线性动力学。此外，APEX 的自适应律基于速度跟踪误差，对于仅提供位置反馈的平台，可能需要额外的速度估计器。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "14. ATHENA: Accelerated Multi-Task Heterogeneous Influence Functions for Robot Data Curation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出ATHENA，一个针对十亿参数级多任务视觉-语言-动作（VLA）模型的高效影响函数框架，用于机器人演示数据筛选。通过克罗内克结构梯度投影和随机截断近似，ATHENA实现了约313.4倍的计算加速，并设计了全局与局部交互影响机制以平衡多任务数据筛选。实验表明，在仿真和真实机器人任务中，ATHENA仅使用50%和66.7%的数据即可匹配或超越全数据联合微调的性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在机器人模仿学习中，影响函数为量化每个演示对任务结果的影响提供了原则性方法，但将其扩展到十亿参数级的VLA模型面临计算和多任务瓶颈。现有方法如CUPID仅适用于小规模单任务策略，无法直接处理多任务VLA微调中的大规模数据和异构任务分布。因此，需要一种高效且平衡的多任务数据筛选方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出ATHENA，一个针对十亿参数级多任务VLA数据筛选的影响函数框架。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "利用克罗内克结构梯度投影和秩r随机截断近似，实现约313.4倍的计算加速。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计全局与局部交互影响机制，在50个联合训练任务中实现平衡数据筛选。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在RoboTwin 2.0仿真和真实机器人任务中，仅用50%和66.7%的数据即匹配或超越全数据微调性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ATHENA通过两个关键技术加速影响函数计算：首先，利用线性层梯度的克罗内克结构进行低秩投影，将投影成本从O(DP)降至O(√DP)；其次，采用秩r随机截断近似（RTA）逼近密集海森逆矩阵，将主导成本从O(NP^2+P^3)降至O(NPr)。对于多任务场景，ATHENA提出多任务影响交互（MII），通过结合任务局部和跨任务影响分数，实现平衡的数据筛选。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在RoboTwin 2.0仿真基准（50个任务，9.34小时演示）和六个真实机器人ALOHA任务（6.9小时演示）上进行。与Oracle、Random、TAROT、TSS和Distillation等基线方法对比，评估指标包括质量分数、成功率及计算效率。在仿真中，ATHENA在保留50%数据时达到与全数据微调相当的平均成功率（30.33% vs. 29.43%）；在真实机器人任务中，仅用66.7%数据即实现68.0%的平均成功率，优于全数据联合微调的60.0%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前ATHENA主要针对VLA微调中的演示数据筛选，其有效性依赖于闭环评估轨迹的可用性。未来工作可探索将ATHENA扩展到更广泛的机器人学习场景，如在线数据收集或跨领域迁移。此外，进一步优化随机截断近似的秩选择策略，以平衡计算效率与影响估计精度，也是潜在研究方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "15. Explainable deep learning improves human mental models of self-driving cars",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出概念包装网络（CW-Net），一种能够忠实解释基于机器学习的自动驾驶规划器行为的方法，通过将推理过程因果地锚定在人类可解释的概念上，而不牺牲性能。研究将CW-Net部署在真实自动驾驶汽车上，证明其解释能够改善人类驾驶员对车辆的认知模型，使其更好地预测车辆行为，尤其是在意外情况下。该工作为自主智能体的可解释性建立了一条经过部署验证的路径，有助于提升其透明度和安全性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "自动驾驶汽车日益依赖深度神经网络实现类人驾驶，但黑盒规划器的不可解释性使得人类难以准确预测其何时会失败，可能导致灾难性后果。尽管可解释性研究激增，但大多局限于仿真或玩具设置，缺乏真实部署验证，其实际效用未知。现有方法如事后解释无法保证忠实性，而基于语言模型的方法也未在真实场景中证明对最终用户的有用性。因此，亟需一种在真实部署中既能理解又有用的可解释深度学习方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出概念包装网络（CW-Net），一种可应用于任意预训练深度神经网络的方法，通过将推理因果地锚定在人类可解释概念上，在不降低性能的前提下提供忠实解释。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "将CW-Net部署在真实自动驾驶汽车上，通过半自然主义研究证明其解释能改善人类驾驶员的认知模型，提升对车辆行为的预测能力，尤其是在意外情况下。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过大规模在线研究（N=100）验证了在公共道路自然场景中，CW-Net解释能提升情境意识，且不会在非意外情况下降低其效果。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "CW-Net基于逆强化学习训练的模仿人类驾驶行为的黑盒规划器。它替换规划器的最终奖励层为一个概念分类器C和一个新的奖励层R'。概念分类器将场景-轨迹嵌入zi映射到人类可解释的概念分配ci（如“接近停止车辆”），这些概念是R'计算轨迹奖励的唯一输入，从而构成因果忠实的解释。训练时，C通过场景类型标签监督，R'通过黑盒规划器选择的轨迹监督，而网络其余部分（场景编码器、轨迹生成器、场景-轨迹编码器）保持冻结。该方法不要求从头重新训练，且不降低原始规划器的性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验分为三部分：首先，在nuPlan数据集上通过闭环仿真评估CW-Net的驾驶性能，结果显示与黑盒规划器相比性能差异小于1%，概念分类平均准确率为54%。其次，在真实自动驾驶汽车上部署CW-Net，通过半自然主义研究观察安全驾驶员对意外事件的反应，包括车辆因“接近其他车辆”概念而停在停车区附近、因“接近停止车辆”概念而幻觉刹车、以及自行车概念未激活但安全备份系统起作用的情况。最后，通过在线研究（专家N=9，非专家N=30）验证了CW-Net解释能改善认知模型和预测能力，并在公共道路数据的大规模研究（N=100）中证明其提升情境意识。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前CW-Net依赖于预定义的概念集，可能无法覆盖所有驾驶场景；概念分类的准确率（54%）仍有提升空间。此外，研究主要聚焦于特定规划器架构，尽管前期工作表明CW-Net可推广到其他架构，但需进一步验证。未来工作可探索将CW-Net应用于端到端学习系统、视觉-语言-动作模型，以及其他安全关键系统如自主无人机和机器人外科医生。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "16. Geometric Action Model for Robot Policy Learning",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出几何动作模型（Geometric Action Model, GAM），一种将预训练几何基础模型（GFM）直接改造为语言条件操作策略的方法。GAM通过在GFM中间层插入因果未来预测器，使单一骨干网络同时完成感知、未来几何预测与动作解码，从而在保持丰富几何先验的同时赋予GFM语言条件的时间世界建模能力。实验表明，GAM在多个仿真与真实机器人操作基准上，相比当前基础模型规模的基线方法，在精度、鲁棒性、速度和模型轻量化方面均表现更优。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "通用操作策略需理解语言指令，并推理物体、相机与机器人动作在3D物理世界中的交互。现有视觉-语言-动作模型（VLA）和视频世界-动作模型（WAM）虽继承了大模型强大的语义或时间先验，但主要在2D图像或2D导出的隐空间上操作，缺乏接触丰富操作所需的显式3D几何信息。这导致策略在环境变化（如相机视角扰动）下泛化能力有限。因此，如何将3D几何先验有效融入策略学习，同时保持高效推理，是当前研究的关键挑战。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出几何动作模型（GAM），一种将时间世界建模、隐特征空间预测与几何基础模型骨干统一于单一共享架构的操作策略。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "证明动作与几何可在共享令牌空间中预测：单一自回归序列和单次骨干前向传播即可同时产生动作令牌与未来场景令牌，并由轻量动作回归头与深度头解码。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个仿真与真实世界操作基准上，GAM同时比当前基础模型规模的替代方案更精确、更鲁棒、更快且更轻量。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "GAM将预训练的几何基础模型（GFM）在中间层拆分为编码器与解码器。浅层作为观测编码器，提取多视角RGB图像的几何特征。在拆分层插入一个因果未来预测器，该预测器以语言指令、本体感知与历史动作为条件，预测未来隐特征令牌。预测的未来令牌随后被送入GFM深层块进行特征传播与解码，同时输出未来几何（深度图）与动作块。训练采用多任务损失，包括动作回归损失、未来特征对齐损失与未来深度监督损失。推理时通过键值缓存维护历史上下文，每步仅需处理新观测与上一动作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在LIBERO与LIBERO-Plus仿真基准上，GAM（1.4B参数）在原始LIBERO上达到97.6%的成功率，在LIBERO-Plus上为85.5%，性能下降仅12.1%，远优于多数基线。尤其在相机扰动子任务中，GAM成功率达83.1%，比次优方法（Cosmos-Policy的73.4%）高出近10个百分点。在真实世界实验中，GAM在分布内与相机扰动场景下均取得最高成功率（52.5%与30%），同时推理速度比Cosmos-Policy快55倍，模型大小仅为OpenVLA-OFT的1/5。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前GAM主要依赖仿真环境中的精确深度真值进行训练，在真实场景中需借助预训练GFM的深度头进行零样本泛化，其深度预测精度可能受限。此外，GAM的因果预测器仅预测单步未来，对于需要长时域规划的任务可能不足。未来工作可探索多步未来预测、结合更精确的深度估计方法，以及将GAM扩展到更复杂的灵巧操作场景。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "17. IVRA: Improving Visual-Token Relations for Robot Action Policy with Training-Free Hint-Based Guidance",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nIVRA 是一种轻量级、无需训练的方法，旨在改善视觉-语言-动作（VLA）模型中的空间理解能力。该方法通过利用模型内置视觉编码器中已有的亲和力提示，在推理时选择性注入这些信号到语言模型层，以重新对齐视觉-令牌交互并更好地保留几何结构。实验表明，IVRA 在多个模拟基准和真实机器人任务上均能稳定提升 VLA 模型的性能，且无需重新训练或外部编码器。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "许多视觉-语言-动作（VLA）模型将图像块展平为一维令牌序列，削弱了精确操作所需的二维空间线索。这种展平操作会弱化局部相关性，模糊物体边界，导致实例级特征被稀释，从而影响需要精确物体交互的操作行为。现有解决方案通常需要大量重新训练或专门数据，因此需要一种更轻量级的方法来恢复空间结构。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "揭示了展平视觉令牌会侵蚀 VLA 架构中的二维空间线索。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "展示了模型内置编码器可作为亲和力提示的来源，恢复局部结构。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "证明了将亲和力提示注入语言模型选定层，能在多个基准和真实机器人任务上持续改进多种 VLA 模型，且无需大规模重新训练或专门数据收集。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "IVRA 方法包括三个步骤：首先，从冻结的视觉编码器的中间层提取亲和力矩阵，该矩阵捕获块之间的局部相似性。然后，在语言模型的选定层（如第19至23层）中，对视觉令牌应用亲和力引导的加权平均池化，根据亲和力分数重新加权令牌。最后，通过线性混合将池化后的令牌与原始令牌结合，以保留语义同时注入对象感知证据。整个过程无需训练，仅修改视觉令牌，文本令牌保持不变。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在模拟和真实环境中进行。模拟环境包括二维 VIMA 基准和三维 LIBERO 基准，评估了 IVRA 在 LLaRA、OpenVLA 和 FLOWER 三种 VLA 架构上的性能。真实环境涉及零样本泛化任务，包括目标物体拾取、颜色匹配、杂乱定位和相对高度判断。所有实验均使用固定模型参数，仅通过推理时修改实现改进。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "关键结果",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在二维 VIMA 基准上，IVRA 在低数据场景下将 LLaRA 的平均成功率提升 4.2%。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在三维 LIBERO 基准上，IVRA 使 OpenVLA 的平均成功率从 76.5% 提升至 77.6%，使 FLOWER 在接近饱和的准确率（96.3%）上进一步提升至 97.1%。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实机器人任务中，IVRA 在更具挑战性的任务（如颜色匹配和杂乱定位）上实现了高达 30% 的提升。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "IVRA 目前依赖于从视觉编码器中间层提取的亲和力提示，其效果可能受编码器质量影响。未来工作可以探索自适应选择注入层和混合系数 λ 的方法，以及将 IVRA 扩展到更多 VLA 架构和更复杂的操作任务中。此外，进一步研究亲和力提示在长时域任务中的有效性也是一个潜在方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "18. Latent Action Pretraining Through World Modeling",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出LAWM，一种模型无关的框架，通过世界模型从无标签视频数据中自监督学习潜在动作表示，用于预训练模仿学习模型。该框架能够利用机器人或人类演示视频，学习到的动作先验可跨任务、环境和本体迁移，在LIBERO基准和真实世界设置中优于使用真实动作标签预训练的模型及其他类似方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前机器人学习严重依赖监督学习框架，如模仿学习和VLA模型，需要大量通过遥操作收集的带标注动作数据集。这些动作标注成本高昂、难以扩展且易引入偏差，限制了系统在任务、环境和本体上的泛化能力。受大语言模型自监督学习成功的启发，本文旨在构建能从原始无结构视频数据中直接学习动作表示的系统，减少对人工标注的依赖。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出LAWM，一种模型无关的框架，能从机器人或人类视频中无动作标签地学习动作块表示。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实验表明，该框架能从人类演示和机器人操作视频中学习到优于真实动作标签预训练的动作先验。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "使用Diffusion Policy和DreamerV3等小模型，在LIBERO基准上优于villa-X等方法。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "LAWM包含两个阶段：潜在动作预训练和动作微调。预训练阶段，模仿学习模型根据当前图像和语言指令预测潜在动作序列，世界模型（DreamerV3的RSSM）利用这些潜在动作从当前帧逐步预测未来帧，通过下一帧重建损失和KL正则化联合优化。微调阶段，丢弃世界模型，仅用带标注的下游数据微调预训练的模仿学习模型，将其潜在动作映射到真实动作空间。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在LIBERO基准和真实世界设置上评估LAWM，使用BAKU和Diffusion Policy作为模仿学习基线。实验设计回答三个问题：潜在动作先验是否优于真实动作预训练、与villa-X等方法的比较、潜在动作与真实动作的相关性。预训练数据包括BridgeData v2（机器人）和Something-Something v2（人类视频），微调在LIBERO-90和五个真实世界任务上进行。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "关键结果",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO-90上，BAKU和Diffusion Policy通过世界模型预训练（无动作标签）分别达到93.7%和93.0%的成功率，优于监督预训练（92.7%和91.9%）和从头训练（91.4%和85.7%）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实世界任务中，预训练框架将平均成功率从84%提升至94%。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "与类似方法比较，LAWM在LIBERO任务套件上平均成功率达92.8%，优于villa-X（90.1%）和UniVLA（88.7%）。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "潜在动作与真实动作的典型相关分析显示，第一典型成分在各类任务中相关性均超过0.9。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前框架在预训练阶段需要大量无标签视频数据，且世界模型的计算开销可能限制实时应用。未来工作可探索更高效的世界模型架构，以及将框架扩展到更复杂的多任务和跨本体场景。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "19. LaWAM: Latent World Action Models for Efficient Dynamics-Aware Robot Policies",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nLaWAM提出了一种潜在世界动作模型，通过在紧凑的潜在视觉子目标中暴露预测动态，而非重建未来视频，实现了高效且具有动态感知能力的机器人策略。该方法在LIBERO、RoboTwin和真实世界操作任务中取得了最先进或具有竞争力的成功率，同时保持了低延迟推理。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有的视觉-语言-动作模型（VLA）虽然利用大规模视觉-语言预训练实现了语义机器人控制，但通常缺乏对机器人动作如何改变场景的明确预见。世界动作模型（WAM）通过将策略条件建立在预测的未来上解决了这一限制，但现有方法通常依赖于计算昂贵的视频生成，存在大量的像素级冗余。因此，需要一种更高效的方法来向机器人策略暴露预测动态。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出LaWAM，一种潜在世界动作模型，通过紧凑的潜在视觉子目标而非重建的未来视频，向机器人策略暴露预测动态。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "核心是潜在动作条件化的潜在世界模型（LaWM），通过训练潜在动作模型并重用其前向解码器来预测未来观察特征。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO、RoboTwin和真实世界操作任务中取得了最先进或具有竞争力的成功率，同时实现了低延迟推理（每个动作块预测187毫秒）。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "LaWAM采用两阶段预训练流程。第一阶段训练LaWM作为潜在动作条件化的世界模型，通过逆动态编码器推断潜在动作，并保留解码器作为LaWM来预测未来观察特征。第二阶段将LaWM集成到VLA策略中，通过潜在动作蒸馏训练策略先验来驱动LaWM，其预测的潜在视觉子目标被传递给Alternate-DiT动作专家，用于子目标条件化的动作生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO、RoboTwin和真实世界操作任务上进行评估。LaWAM在LIBERO上平均成功率达到98.6%，在RoboTwin上达到91.22%的平均成功率，在真实世界任务中平均成功率为90.0%。与像素空间WAM相比，LaWAM实现了高达24倍的延迟降低，同时保持了竞争性的成功率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "LaWAM的潜在世界模型依赖于预训练的视觉基础模型（如DINOv3），其性能可能受到视觉特征空间质量的限制。未来工作可以探索更高效的潜在动作表示和更强大的世界模型架构，以进一步提高动态预测的准确性和泛化能力。此外，将LaWAM扩展到更复杂的长期任务和动态环境也是一个有前景的方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "20. Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nMetis 是一种面向自动驾驶与城市导航的端到端世界-动作模型（WAM），旨在解决现有方法中推理延迟高以及视频与动作建模耦合导致的泛化能力下降问题。通过采用混合专家Transformer架构与非对称注意力掩码，Metis 在训练时联合优化视频生成与动作预测，而在推理时仅依赖当前观测直接输出动作，从而在保持高性能的同时显著提升效率。在 NAVSIM 和 CityWalker 等多个基准上，Metis 取得了领先的规划性能，并在真实机器人部署中验证了其实用性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有世界-动作模型（WAM）在自动驾驶与城市导航中展现出潜力，但存在两个关键局限：一是基于 VLA 的方法在推理时需要自回归生成未来观测，导致不可避免的计算延迟；二是基于视频生成的方法采用紧耦合设计，高维视觉表示会干扰低维动作空间，造成表征不匹配与泛化能力下降。因此，本文旨在设计一种既能利用未来预测辅助决策，又能避免推理时生成未来观测的高效 WAM 框架。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 Metis，一种端到端世界-动作模型，将动作预测模型与视频生成模型解耦，使各组件保持自身分布结构，从而提升泛化能力。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入非对称注意力掩码，强制视频与动作 token 之间的单向可见性，实现训练时联合优化，推理时无需显式视频生成，并保证训练-推理一致性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 NAVSIM（navhard 和 navtest）与 CityWalker 基准上取得最先进性能，消融实验验证了设计有效性，零样本真实世界部署进一步证明了跨环境的优越泛化能力。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Metis 采用混合专家 Transformer（MoT）架构，包含视频生成专家（VGE）和动作专家（AE）。VGE 继承大规模视频模型的物理先验以捕捉时空动态，AE 则专注于低维轨迹预测。两者通过共享潜在空间交互，但通过非对称注意力掩码控制信息流：动作 token 仅能关注当前观测 token，而未来视频 token 可同时关注当前观测与所有未来动作 token。训练时联合优化流匹配损失，推理时仅需对当前观测进行一次前向传播即可输出动作，避免了显式视频生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 NAVSIM-v2 的 navhard 与 navtest 基准以及 CityWalker 导航基准上进行评估。navhard 包含安全关键场景，Metis 在 Stage 1 和 Stage 2 均取得最佳 EPDMS 分数（32.2），显著优于传统端到端规划器、VLA 类规划器及其他 WAM 方法。在 navtest 上，Metis 以单摄像头输入达到 86.7 EPDMS，超越多数多传感器方法。CityWalker 实验中，Metis 在转弯、路口穿越、绕行、靠近行人及拥挤环境等挑战场景中均取得最低 MAOE 与平均 L2 距离。此外，在 Unitree Go2 四足机器人上的零样本真实世界部署进一步验证了其泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管 Metis 在多个基准上表现优异，但其模型规模较大（6B 参数），可能对计算资源有限的应用场景构成挑战。未来工作可探索模型压缩与蒸馏技术，以降低部署成本。此外，当前方法主要依赖前视摄像头输入，未来可考虑融合多视角或多模态传感器信息以进一步提升在极端场景下的鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "21. OmniVTLA: Vision-Tactile-Language-Action Models with Semantic-Aligned Tactile Sensing",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 OmniVTLA，一种融合视觉、触觉与语言的新型机器人操作框架。该框架通过双编码器架构处理触觉数据，并利用自建的 ObjTac 数据集训练语义对齐的触觉编码器，实现了触觉信号与视觉、语言模态的语义对齐。在接触密集任务中，OmniVTLA 显著优于现有视觉-语言-动作模型，展现了更高的操作成功率和更平滑的轨迹。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有视觉-语言-动作模型主要依赖视觉和语言信息，忽视了触觉感知在接触密集任务中的关键作用。由于触觉传感器的异构性和触觉数据获取的困难，这些模型在处理需要物理交互的任务时表现不佳。本文旨在通过引入语义对齐的触觉感知，弥补这一空白，提升机器人在接触密集操作中的性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 OmniVTLA 框架，通过双编码器架构实现视觉、触觉与语言的端到端建模。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建 ObjTac 数据集，包含 56 个物体、10 个类别的 135K 三模态样本，用于训练语义对齐的触觉编码器。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实世界的拾放和插销任务中，OmniVTLA 相比基线模型实现了超过 20% 的成功率提升，并生成了更平滑的轨迹。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "OmniVTLA 基于 π0 框架构建，包含三个核心组件：分词器、主干网络和动作头。触觉数据通过双编码器路径处理：一条路径使用预训练的 SigLIP 视觉编码器，另一条路径使用语义对齐的触觉 ViT。该触觉编码器通过跨模态对比学习在 ObjTac 数据集上训练，实现触觉信号与视觉、语言模态的语义对齐。动作表示根据末端执行器类型不同，对于二指夹爪为 10 个 token，对于四指灵巧手为 25 个 token。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 UR5 机械臂平台上进行，配备二指夹爪或四指灵巧手，以及腕部相机和基座相机。拾放任务评估了四种物体（包括未见过的物体），插销任务评估了三种形状的块体。对比基线包括 Diffusion Policy 和 π0。实验设置了多种变体以探索触觉编码器的设计，包括从头训练、预训练初始化、语义对齐初始化以及双编码器路径的不同组合。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前工作主要关注接触密集操作任务，未来可探索将 OmniVTLA 应用于更复杂的操作场景，如多步骤任务或动态环境中的操作。此外，ObjTac 数据集目前包含 56 个物体，未来可扩展至更多类别和更丰富的交互模式。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "22. QPILOTS: Efficient Test-Time Q-Steering for Flow Policies",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nQPILOTS 提出了一种高效的测试时 Q 值引导方法，用于流策略（flow policies）的推理阶段。该方法在不修改原始策略参数的前提下，通过在去噪过程中注入基于干净动作估计的 Q 值梯度，实现了对策略输出的定向优化。实验表明，QPILOTS 在 50 个离线到在线强化学习任务中达到了 90% 的平均成功率，并成功应用于冻结的视觉-语言-动作基础模型。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "流匹配和扩散策略作为强大的动作生成器，在连续控制和视觉-语言-动作模型中广泛应用。然而，使用时序差分强化学习优化这些策略面临挑战：有效策略提取需要利用评论家的动作梯度，但直接通过多步去噪过程反向传播该信号在数值上不稳定。现有方法要么丢弃梯度信息，要么将策略蒸馏为更简单的单步执行者，要么在评论家改进时反复微调去噪策略，这些方法各有局限。因此，需要一种既能利用评论家梯度信息，又能避免数值不稳定性和高计算成本的方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 QPILOTS 方法，在推理时通过向流策略的欧拉积分器添加 Q 梯度引导项来引导去噪过程，无需修改原始策略参数。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出两种变体：QPILOTS-U 使用 Tweedie 去噪点估计进行快速单点近似；QPILOTS-M 通过学习的辅助网络 Meta Flow Maps 进行可微后验采样，提供渐近无偏的梯度估计。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 OGBench 离线到在线强化学习基准上，QPILOTS 在 50 个任务中达到 90% 的平均成功率，优于现有训练时和推理时方法。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "成功将 QPILOTS 应用于冻结的预训练视觉-语言-动作基础模型 π0.5，在 LIBERO-90 套件的 6 个操作任务上超越或匹配了先前的推理时方法。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "QPILOTS 将评论家引导的策略提取视为 KL 正则化策略改进问题，其闭式解为指数倾斜策略 π⋆(a|s) ∝ πβ(a|s) exp(τQ(s, a))。在推理时，QPILOTS 通过向基础流策略的欧拉积分器添加一个与对数倾斜势梯度成比例的漂移校正项来实现该目标。具体地，在每个去噪步骤，它首先将当前噪声中间动作投影到最终干净动作的估计，然后在该估计上计算评论家梯度，从而避免在噪声动作上评估不可靠的评论家。QPILOTS-U 使用 Tweedie 公式进行单点投影，而 QPILOTS-M 使用 Meta Flow Maps 从后验分布中采样多个候选动作，并通过 log-sum-exp 操作估计梯度。算法 1 总结了两种变体共享的推理过程。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 OGBench 离线到在线强化学习基准上进行，包含 50 个任务。QPILOTS 与多种基线方法比较，包括训练时方法（如 IFQL、CGQL、FQL）和推理时方法（如 DSRL、FEdit、QAM）。QPILOTS 实现了 90% 的最佳聚合成功率。此外，QPILOTS 被应用于引导一个冻结的预训练视觉-语言-动作基础模型 π0.5，在 LIBERO-90 套件的 6 个操作任务上，其性能超越或匹配了先前的推理时方法。实验设置包括联合训练基础流策略、评论家集成以及（对于 QPILOTS-M）Meta Flow Maps，使用标准条件流匹配损失、MFM 损失和时序差分学习。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "QPILOTS-M 需要训练一个额外的 Meta Flow Maps 网络，增加了训练开销。此外，QPILOTS-U 虽然计算高效，但引入了由点估计和速度场近似引起的偏差。未来工作可以探索更高效的后验采样方法，或研究如何在不牺牲性能的情况下减少 QPILOTS-M 的计算成本。另一个方向是将 QPILOTS 扩展到更复杂的任务和更大的模型，并研究其在不同强化学习设置下的泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "23. ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 ROVE，一个基于强化学习的人形机器人 VLA 后训练框架，旨在解决人形干预中因全身运动学和灵巧手控制导致的次优干预轨迹问题。ROVE 通过乐观值估计从混合质量轨迹中提取高价值行为，并利用跨具身人类经验视频增强值函数对长尾失败与恢复模式的鲁棒性。在真实世界的接触密集与精细操作任务中，ROVE 优于经验学习基线，并在多次迭代中持续提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "人形机器人因全身运动学和灵巧手控制的复杂性，在部署时易受累积误差影响，导致 VLA 策略性能不足。现有后训练方法依赖人类干预作为专家监督，但人形遥操作存在较大间隙，干预轨迹常包含犹豫、冗余甚至错误行为，直接模仿会吸收次优行为。因此，需要一种能从次优干预数据中有效学习的方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出人形操作的人机协同数据采集流水线，支持全身和灵巧手干预，并建模遥操作间隙导致的次优性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出乐观值估计方法，结合 TD 引导和分位数回归，从混合质量轨迹中估计高值可恢复行为。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入跨具身人类经验视频，为长尾失败和恢复模式提供丰富监督，增强值函数鲁棒性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在真实世界任务上实现迭代式 VLA 策略改进，多次迭代后成功率持续提升。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ROVE 框架包含三个主要阶段：首先，通过人机协同流水线收集混合质量的真实世界经验，将干预轨迹分解为自主滚动、适应和恢复三个阶段，并设计基于阶段和任务结果的奖励函数。其次，训练状态值函数：先在大规模机器人和人类演示数据上预训练，再使用乐观值估计在任务数据上微调，结合 TD 目标和分位数损失以优先高值结果。最后，利用值函数提供的优势信号进行优势条件策略提取，引导 VLA 演员关注高价值行为而非均匀模仿所有动作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在两项真实世界人形操作任务上进行：接触密集的擦白板和精细操作的面包放入烤面包机。与 SFT、HG-DAgger、Filtered BC 和 RECAP 等基线对比，ROVE 在演示学习和经验学习设置中均取得最高平均成功率。在多次迭代中，擦白板任务成功率从 45.0% 提升至 80.0%，面包任务从 56.7% 提升至 86.7%。消融实验验证了人类经验和乐观值估计对值函数质量的贡献。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖人工设计的奖励函数和阶段分解，未来可探索自动奖励学习。此外，跨具身人类经验视频的利用仍限于值函数预训练，未来可进一步整合到策略学习中。迭代过程中数据收集成本较高，未来可研究更高效的数据利用策略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "24. T-Rex: Tactile-Reactive Dexterous Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出T-Rex，一个面向触觉反应灵巧操作的统一基础模型。该模型通过大规模人类自我中心预训练与触觉引导的机器人中间训练相结合，并采用可变速率混合变换专家（MoT）架构，实现了对高频触觉信号的实时闭环控制。在12项需要精细力控和可变形物体操作的接触密集型任务上，T-Rex的平均成功率比最强基线高出30%以上。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "人类灵巧性依赖于对精细触觉信号的快速反应，而当前的视觉-语言-动作（VLA）模型在机器人操作中要么忽略触觉模态，要么受限于静态线索编码器。这主要源于三个瓶颈：缺乏多样化的训练数据和标准化评估、现有VLA架构的限制，以及静态触觉编码器的局限性。因此，本文旨在通过解决这些限制来推动触觉反应操作的前沿。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了T-Rex数据集，一个包含100小时触觉同步遥操作数据的开源数据集，围绕运动基元和物体交互组织。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了T-Rex模型，一种可变速率混合变换专家（MoT）架构，配备时空触觉VQ-VAE编码器，通过中间训练实现高频闭环控制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "建立了一个用于触觉反应灵巧操作的真实世界评估基准，T-Rex在该基准上建立了强基线，平均成功率比最强基线高出30%以上。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "T-Rex采用三阶段训练流程：首先在大规模人类自我中心视频上预训练潜在专家和动作专家，获得广泛的视觉运动先验；然后在100小时触觉同步遥操作数据上进行中间训练，将动作专家适应机器人观测和可执行动作，同时训练触觉专家进行高频去噪；最后在少量任务特定演示上进行后训练，以适应复杂任务。模型架构基于混合变换专家（MoT）骨干，包含潜在专家（预测未来视觉潜在表示）、动作专家（低频去噪）和触觉专家（高频精修），通过异步级联流匹配实现触觉反应控制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在12项接触密集型灵巧操作任务上评估T-Rex，包括翻页、转移鸡蛋、擦盘子、挤牙膏、分杯、整理麻将、开锁、补药片、酸碱中和、抽牌、发牌和拧灯泡。与6种基线方法（ViTacFormer、RDP、Tactile-VLA、EgoScale、π0.5、π0.5 + tactile）比较，每项任务进行16次试验，物体位置和旋转随机化。T-Rex在所有任务类别中均取得最高平均成功率（65%），比最强基线EgoScale（35%）高出30%。消融实验表明，动态触觉编码（VQ-VAE）和异步架构设计对性能至关重要。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前T-Rex在拧灯泡等任务上成功率较低（35%），表明在极端精细力控场景下仍有提升空间。未来工作可探索更高效的触觉编码器、扩展数据集以覆盖更多物体和任务，以及将触觉反应能力迁移到其他机器人平台。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "25. Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse Episode Outcomes",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出分层优势加权行为克隆（HABC）方法，用于从稀疏的回合级二元结果（成功/失败）中，为视觉-语言-动作（VLA）策略的在线强化学习微调提供逐转换的监督信号。该方法通过双头评论家网络分别估计状态的可行性与效率，并利用状态自适应门控机制动态融合两者的优势，同时引入干预感知的信用分配机制，避免跨控制边界的监督泄漏。在三个接触丰富的双臂操作任务上，HABC将监督微调（SFT）的成功率从36%、44%和12%分别提升至92%、88%和38%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "预训练的VLA策略在通过在线RL微调时，每个交互回合仅产生一个二元结果（成功或失败），但策略更新需要逐转换的监督信号。现有方法通常将稀疏结果压缩为单一标量奖励或优势，这混淆了两种不同的转换级反馈：可行性与效率。一旦基本任务成功变得可实现，二元标签无法区分高效与低效的完成。此外，真实场景中的交互混合了自主执行与人工干预，简单地将回合结果分配给所有时间步会导致错误的信用分配。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出分层信号分解与双头评论家网络：将二元回合结果分解为可行性（Vv）和效率（Ve）两个信号，分别在不同数据子集上训练，并通过状态自适应门控机制动态融合。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出干预感知的信用分配：根据控制权划分回合，仅将结果标签分配给当前策略执行的片段，防止监督信号跨干预边界泄漏。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在三个接触丰富的双臂操作任务上进行真实机器人验证，HABC显著提升了成功率，并开源了代码与数据。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "HABC方法包含三个关键组件。首先，双头评论家网络共享一个骨干网络，分别输出可行性值Vv（状态导向成功的概率）和效率值Ve（完成任务的剩余步数）。Vv通过二元交叉熵在所有带标签的策略执行窗口上训练，Ve仅在成功轨迹上通过Huber损失训练。其次，状态自适应门控机制gt = 1 + tanh((1-pv)Av + pv Ae)动态融合两个头的单步优势，在可行性低时优先考虑Av，在可行性高时转向Ae。最后，干预感知的信用分配仅将回合结果标签分配给最后一个干预后的策略执行片段，避免前序策略错误或人工干预被错误归因。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在ARX X5双臂机器人上进行，包含三个接触丰富的操作任务：铅笔袋、纸袋和零食袋。使用π0.5作为基础VLA模型，在8×A800 GPU上微调。对比方法包括SFT、Imit-DAgger、Imit-Recap、HABC-V（仅使用可行性头）和完整HABC。评估指标为成功率（50次试验）和成功轨迹的平均长度。实验分为两步：第一步在相等在线微调预算下比较所有方法；第二步从HABC检查点继续训练，比较是否启用干预重加权。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法在零食袋任务上的最终成功率仅为38%，仍有较大提升空间。未来工作可探索更复杂的信号分解策略，例如引入多级结果或连续奖励。此外，干预感知的信用分配依赖于精确的控制权记录，在更复杂的交互场景中可能需要更鲁棒的边界检测方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "26. R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nR2RDreamer 提出了一种新颖的实到实演示增强框架，旨在提升基于模仿学习的2D操作策略的空间泛化能力。该方法通过轻量级的3D编辑保持动作与观测的几何一致性，并利用2D视频补全模型生成逼真的RGB观测，从而避免了传统方法对复杂3D重建的依赖。实验表明，该框架能显著改善在有限源演示下的空间泛化性能，并适用于多种2D策略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "模仿学习在机器人操作中取得了显著进展，但其空间泛化能力严重依赖于覆盖多种物体姿态、机器人配置和相机视角的多样化演示数据。然而，收集此类数据成本高昂且冗余，因为接触丰富的技能本身不变，大部分人力用于覆盖几何变化。因此，从少量源演示中进行数据增强成为一种实用的替代方案。现有方法面临可扩展性与几何保真度之间的权衡：基于仿真的方法需要复杂的场景设置并存在仿真到现实的差距；而实到实方法虽然避免了仿真构建，但依赖于强大的3D场景解析和几何补全，且其输出主要适用于3D点云策略，与广泛使用的基于RGB的2D策略和视觉-语言-动作模型（VLA）不兼容。因此，如何实现可扩展的实到实增强，同时保持3D动作-观测一致性并为2D策略生成逼真的RGB观测，仍是一个未充分探索的问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出R2RDreamer框架，将空间增强保持在3D空间，但将最终增强数据格式化为2D视频空间，从而兼容2D策略和VLA。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计轻量级3D协同编辑方法，仅使用不完整的物体点云和已知的机器人模型进行编辑，避免了对强3D重建模型的依赖。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入遮挡感知投影机制，将编辑后的3D场景投影为带掩码的2D控制视频，并利用密集控制图像到视频模型补全时间上一致的RGB观测。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个真实世界操作任务上验证了R2RDreamer的有效性，表明其能从有限源演示中显著提升空间泛化能力，性能优于同等数量的真实演示基线。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "R2RDreamer 方法包含三个主要阶段。首先，进行轻量级3D协同编辑：从源RGB-D视频中分割并跟踪任务相关物体，获得不完整的物体点云，并利用机器人模型重建机器人几何。在共享的3D世界坐标系中，对物体点云和末端执行器轨迹施加相同的空间变换，以保持接触技能的相对几何关系。其次，执行遮挡感知投影：将编辑后的3D场景（包括物体、机器人和不变的环境）投影到目标相机视角，并通过自遮挡和外遮挡推理，将视觉上不可靠的区域（如新视角下应出现但缺失的表面）标记为黑色，生成带掩码的2D控制视频。最后，进行投影控制的视频补全：基于WAN2.2 IT2V模型，添加密集控制分支，以控制视频和语言指令为条件，补全掩码区域，生成时间上一致的RGB观测。该视频补全模型通过自监督方式训练，利用原始视频和模拟的投影一致掩码或随机物体丢弃掩码构建训练对。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在四个真实世界操作任务上进行，包括刚体和非刚体/铰接物体操作，以评估空间泛化能力。测试了两种策略：Diffusion Policy (DP) 和 π0 VLA。基线包括使用不同数量（1、5、15、30）真实演示训练的模型。主要指标为在未见过的物体位置上的成功率。结果表明，使用单个源演示时，DP和π0均严重过拟合，成功率仅为3.13%。而使用R2RDreamer增强后，成功率提升至21.9%-46.9%，显著优于5个真实演示的基线，并在多数设置下与15个真实演示的基线相当或更优。定性结果展示了3D编辑、遮挡投影和视频补全的效果。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管R2RDreamer取得了显著成果，但其性能仍受限于视频补全模型的质量和3D编辑的精度。当前方法假设物体在技能执行期间是刚性的，对于高度可变形物体或复杂交互场景，其3D编辑的准确性可能下降。此外，视频补全模型在处理大范围遮挡或快速运动时可能产生伪影。未来工作可以探索更鲁棒的3D编辑策略，例如结合隐式神经表示处理非刚性变形，并研究更高效的视频补全模型以提升生成质量和速度。同时，将框架扩展到更复杂的多步骤任务和动态环境也是重要的研究方向。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "27. Scaling Short-Term Memory of Visuomotor Policies for Long-Horizon Tasks",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出PRISM，一种基于Transformer的视觉运动策略架构，通过门控注意力与层次化设计有效利用短期记忆，使机器人能够在长达两分钟的部分可观测任务中做出决策。同时，作者引入ReMemBench基准，涵盖空间、前瞻、对象关联与对象集合四类短期记忆任务，系统评估记忆增强策略的性能。实验表明，PRISM在多个基准上显著优于现有方法，为长期任务中的短期记忆研究奠定了基础。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "许多机器人任务需要短期记忆，例如取回不再可见的物体或在一段时间后关闭电器。然而，大多数通过模仿学习训练的视觉运动策略仅依赖当前感官输入，无法利用历史经验指导决策。现有Transformer架构在扩展上下文窗口时面临两个主要问题：一是容易引入无关信息导致虚假相关，二是计算与内存开销随序列长度线性增长，限制了短期记忆在长期任务中的可扩展性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出PRISM架构，结合门控注意力与层次化设计，有效过滤无关信息并降低计算与内存开销，使短期记忆可扩展至两分钟。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入ReMemBench基准，包含八项家庭操作任务，覆盖空间、前瞻、对象关联与对象集合四类短期记忆，促进通用记忆机制的发展。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在ReMemBench、RoboCasa和LIBERO基准上，PRISM以绝对成功率提升5%-15%超越多种基线，包括无记忆变体与大规模预训练模型。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "PRISM基于Transformer架构，通过两个关键组件增强短期记忆：门控注意力机制在注意力输出后使用可学习门控函数（MLP加Sigmoid激活）逐元素调制特征，抑制无关信息；层次化架构先由局部记忆编码器将每步感官信息压缩为紧凑令牌，再由全局记忆编码器跨时间步整合，将计算复杂度从O((n k_tot)^2)降至O(n m k_tot + (n k_tot/m)^2)，同时减少缓存令牌数。策略通过行为克隆训练，无需辅助损失或额外监督。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在ReMemBench（八项任务，每类两项）、RoboCasa和LIBERO基准上进行。PRISM与多种基线对比，包括循环架构（LSTM）、Transformer变体（如GPT、Perceiver-IO）及大规模预训练模型（GR00T-N1-3B、OpenVLA）。结果显示，PRISM在ReMemBench上绝对成功率提升5%-12%，在RoboCasa和LIBERO上相比无记忆变体提升11%-15%，且性能随记忆窗口长度（1至512步）增加而持续提升（16%至42%）。真实世界实验中，PRISM绝对成功率提升15%（30% vs. 15%），而无记忆策略为0%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "PRISM当前依赖固定记忆预算，未来可探索动态记忆管理以适应不同任务需求。此外，门控机制与层次化设计虽有效，但在极端长序列（如超过两分钟）上的可扩展性仍需验证。作者建议将PRISM与更丰富的预训练表示结合，进一步提升泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "28. SimWeaver: Zero-Shot RGB Sim-to-Real for Deformable Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nSimWeaver 提出了一种零样本 RGB 仿真到现实（sim-to-real）框架，用于可变形物体操作。该框架在每任务仅使用 200 条仿真演示的情况下，无需真实世界微调、遥操作或逐任务校准，即可在 5 种不同的可变形任务（包括塑料袋操作）上实现平均 91% 的真实世界成功率。SimWeaver 通过集成可靠的物理仿真器、可扩展的资产框架、拓扑感知轨迹合成器以及 ISP 感知的光度增强协议，有效弥合了仿真与现实的差距。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "可变形物体操作的 RGB 仿真到现实迁移长期未得到解决，现有方法通常需要真实世界微调或遥操作。尽管基于点云的方法在标准织物上有效，但在深度噪声大或不完整的材料（如深色、反光织物）上表现不可靠。同时，像素级端到端策略学习因仿真到现实差距而停滞，而现有工作如 SIM1 虽展示了 RGB 迁移，但仍依赖遥操作和逐任务校准。因此，亟需一种无需遥操作、可扩展且无需逐资产手动校准的零样本 RGB 仿真到现实方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出零样本 RGB 仿真到现实框架，仅用 200 条合成演示即可在 5 种可变形任务上实现平均 91% 的真实世界成功率，无需遥操作或逐任务校准。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "开发了可靠的物理仿真器 SimWeaver-Sim，具备鲁棒的碰撞处理、可测量的物理对应性和可扩展的资产框架，解决了现有仿真器在薄织物上的接触可靠性问题。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出拓扑感知轨迹合成器 SimWeaver-Syn，无需遥操作或生成模型即可从单个种子生成高质量确定性演示。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SimWeaver 框架由四个核心组件构成：SimWeaver-Sim 是一个基于 RGBench 的可靠可变形仿真器，通过主动碰撞区域方案实现稳定的刚柔接触和多层接触；SimWeaver-Syn 利用拓扑邻接选择和闭环合成，自动生成无遥操作的确定性轨迹；SimWeaver-Real 包含物理驱动的布料状态随机化、传感器分布感知的光度增强和常规域随机化，以弥合仿真到现实差距；SimWeaver-Asset 提供可扩展的资产框架，支持从单张图像生成资产并赋予可测量的物理参数。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 5 种可变形任务上进行：T 恤折叠、零食包装、丝绸展平、丝绸提起和 T 恤展平，以及塑料袋操作。每任务仅使用 200 条仿真演示训练 VLA 策略，并在真实机器人上零样本部署。结果显示，SimWeaver 在每任务上均达到 80% 以上的成功率，平均成功率为 91%。在丝绸抓取任务中，仿真训练的策略在视觉分布偏移下保持 100% 成功率，而真实数据基线降至 9-70%。此外，消融实验表明，禁用传感器分布感知的光度增强会导致所有任务的真实世界成功率为 0%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前框架主要针对单臂或双臂操作场景，且资产生成依赖预定义的拓扑图。未来工作可探索更复杂的多物体交互场景，以及自动学习拓扑邻接图以进一步减少人工标注。此外，尽管 SimWeaver 在多种材料上表现鲁棒，但在极端变形或高速动态任务中的性能仍有待验证。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
