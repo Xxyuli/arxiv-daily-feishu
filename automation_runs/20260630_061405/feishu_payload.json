@@ -1,0 +1,3270 @@
+{
+  "title": "2026-06-30",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 学术研究文献综述与 AI 分析报告",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "callout",
+      "style": "info",
+      "text": {
+        "content": "本次分析覆盖了20篇论文，研究主题聚焦于视觉-语言-动作模型（VLA）在机器人操控、导航及仿真评估中的性能提升与鲁棒性优化，输出内容由AI自动生成。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TAP-VLA: Tactile Annotation Prompting for Vision Language Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29089v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Event-VLA: Action-Conditioned Event Fusion for Robust Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29384v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SA-VLA: State-aware tokenizer for improving Vision-Language-Action Models' performance",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.30113v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Trust Your Instincts: Confidence-Driven Test-Time RL for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29892v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SurgVLA-Bench: Towards Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29247v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.30552v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Vision-Language-Action Models: Experimental Insights from a Real-World UR5 Platform",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.30456v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MM-Nav: Multi-View VLA Model for Robust Visual Navigation via Multi-Expert Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.03142v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WoVR: World Models as Reliable Simulators for Post-Training VLA Policies with RL",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.13977v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fast Enough to Act: Spatio-Temporal Visual Token Merging for Low-Latency Robotic VLMs and VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29350v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Demonstration-Free Robotic Control via LLM Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.20334v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Early Warning Signals for OpenVLA Failure under Visual Distribution Shift",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29699v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Eval-Actions: Fine-Grained Execution Quality Evaluation for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.18723v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OpenSPM: An Environment-Transferable Robotic Key Spatial Pose Memory and Closed-Loop High-Frequency Flow-Matching Action Generation Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29936v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robotic Arm-Based Spectral Sensing for Strawberry Positioning and Non-Destructive Sweetness Measurement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.28555v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Sequential Planning via Anchored Robotic Keypoints",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.30613v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Text-Guided 6D Object Pose Rearrangement via Closed-Loop VLM Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.09781v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "X-Mind: Efficient Visual Chain-of-Thought via Predictive World Model for End-to-End Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.28758v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Behavior Uncloning: Distilling Mode Redirection into Policy Weights without Inference-Time Steering",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.29201v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.30318v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ViPSim: Collaborating Visual and Parameter Spaces for Consistent Long-Horizon Embodied World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.28804v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "🔍 逐篇分析",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "2026-06-30",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "1. TAP-VLA: Tactile Annotation Prompting for Vision Language Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nTAP-VLA 提出了一种轻量级框架，通过视觉增强而非架构修改，将触觉反馈注入预训练的视觉-语言-动作（VLA）模型。该方法从视触觉传感器中提取剪切场，并将其作为空间接地向量叠加到策略已有的多视角 RGB 图像上，从而在 VLA 的原生观测空间中提供清晰、可解释的触觉线索。实验表明，在四项接触密集型任务中，TAP-VLA 的成功率达到 78%，显著优于纯视觉微调和替代触觉融合基线。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "视觉-语言-动作（VLA）模型通过大规模视觉和语言预训练，在视觉、语义和空间任务变化上表现出色，但对接触力几乎完全“失明”，而接触力在视觉反馈中很少清晰显现，却是接触密集型操作的核心。触觉传感可直接测量这些力，但将其集成到 VLA 中面临困难：触觉数据在 VLA 预训练的大规模语料库中缺失，将其作为新输入模态会引发分布偏移，侵蚀预训练的有效性。因此，核心问题是如何在不改变架构或引入显著分布偏移的情况下，赋予预训练 VLA 触觉反馈能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出触觉注释提示（TAP-VLA）框架，通过将触觉反馈渲染为视觉注释，赋予预训练 VLA 触觉感知能力。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计剪切场注释流水线，将原始视触觉图像转换为空间接地剪切向量，并投影到策略的多视角 RGB 观测中。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在四项真实世界接触密集型任务上进行评估，与原始触觉融合、学习型触觉编码器和纯视觉 VLA 基线进行对比。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "TAP-VLA 通过视觉增强将触觉反馈集成到预训练 VLA 中，而不改变其输入签名。具体而言，从 GelSight 视触觉传感器中提取剪切场（使用 Farneback 算法计算光学流），然后对剪切场进行下采样并提升到 3D 指尖坐标系，再通过相机投影矩阵将其作为彩色线条绘制到多视角 RGB 图像上。注释后的图像与机器人本体感知和语言指令一起输入 VLA，用于微调。该方法无需触觉预训练，计算开销可忽略，且保持接近预训练分布。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在 7 自由度 Franka Emika Panda 机器人上进行，配备 GelSight 传感器和三个 RealSense 相机。设计了四项任务：medicine（根据瓶子质量放置）、balance（根据质心平衡物体）、gear（齿轮插入）和 plug（插头插入）。收集每项任务 100 个演示，使用 π0.5 VLA 模型进行微调。与三个基线（纯视觉 π0.5、原始触觉图像融合 π0.5 + Tactile、触觉编码器融合 π0.5 + Encoder）对比，每项任务进行 30 次试验。TAP-VLA 在总体成功率（94/120）和每项任务上均领先，尤其在 medicine 和 balance 任务上，基线表现接近随机，而 TAP-VLA 成功率超过 80%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "TAP-VLA 存在若干局限：剪切场的下采样会丢弃部分触觉信息（如详细抓取几何形状）；注释可能遮挡杂乱场景中的任务相关视觉内容（可通过提供未注释视图缓解，但增加冗余）；多指手配备多个传感器会导致更密集的覆盖，降低可解释性。该方法被视为大规模触觉预训练长期努力的补充，在当前利用现有预训练 VLA，同时等待原生触觉推理的数据和架构成熟。未来工作可探索将其他可渲染为 2D 的信号（如力/力矩时间序列、音频频谱图）以类似方式注入 VLA。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "2. Event-VLA: Action-Conditioned Event Fusion for Robust Vision-Language-Action Model",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nEvent-VLA 提出了一种事件增强的视觉-语言-动作（VLA）框架，旨在解决真实世界机器人操作中因光照变化导致的RGB观测退化问题。该框架通过引入事件流作为光照鲁棒、运动敏感的互补观测，并设计动作条件查询路由机制，在保持预训练VLA语义先验的同时，有效利用事件信息进行鲁棒动作预测。实验表明，Event-VLA在正常光照下保持强操作性能，并在低光照和近黑暗环境中显著提升成功率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有VLA模型通常假设良好光照和稳定的室内环境，但真实世界操作常面临光照变化导致的RGB观测退化，这严重挑战了鲁棒操作。事件相机具有高动态范围和运动敏感性，可作为互补观测，但如何将异步高频事件流有效融入预训练VLA模型是一个关键接口问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "将退化可见度下的VLA操作形式化为事件到VLA的接口问题，并引入PREI（物理残差事件集成）作为动作时间运动残差的轻量级分解。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出Event-VLA，一种动作条件接口，将事件令牌保持在预训练语义骨干之外，通过门控交叉注意力和查询引导路由将其路由到动作表示。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过LIBERO、LIBERO-Cross、接口消融和真实世界Franka任务，证明所提事件到动作接口在低光照下提升鲁棒性，同时保持正常光照下的VLA性能。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Event-VLA包含三个组件：首先，异步事件流通过PREI压缩为物理残差图并编码为VLA兼容的事件令牌；其次，可学习的事件查询被输入VLM骨干，由多模态表示上下文化；最后，通过动作条件门控交叉注意力，事件令牌被选择性路由到动作槽，形成事件感知的动作表示。事件令牌不参与预训练VLA的全局语义自注意力，从而保持RGB-语言语义先验。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO基准及其低可见度扩展LIBERO-Cross上进行，包含三个退化级别（LL-Mild、LL-Dark、LL-Severe）。使用Prismatic-7B作为骨干，初始化自OpenVLA权重。比较了多种RGB基VLA策略和事件融合基线。结果显示，Event-VLA在正常光照下保持96.5%的平均成功率，在LL-Severe下仍达95.6%，而RGB基方法降至约60-70%。消融研究证实PREI表示和动作条件查询路由是关键。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前工作主要关注光照退化，未来可探索事件流在运动模糊、高速操作等场景下的鲁棒性。此外，PREI表示和事件编码器可进一步优化以降低延迟。事件头辅助损失在推理时可省略，但其对训练正则化的贡献值得进一步研究。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "3. SA-VLA: State-aware tokenizer for improving Vision-Language-Action Models' performance",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出SA-VLA，一种状态感知的动作分词器，通过将机器人当前的本体状态信息引入离散动作编码与解码过程，显著提升了视觉-语言-动作（VLA）模型在操作任务中的性能。该方法在12个仿真任务和3个真实世界零样本迁移任务上均取得了大幅优于现有分词器的成功率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260630_061405/papers/2606.30113v1/images/2606.30113v1_p5_1.png",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "图1：SA-VLA分词器架构。上半部分为方法A，通过状态与动作特征的交叉注意力融合状态信息；下半部分为方法B，通过轻量级适配器预测动作维度的缩放因子，实现状态条件化的动作调制与重建。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有离散动作分词器通常将每个离散码映射到一个固定的连续动作原型，忽略了机器人当前的本体状态（如关节角度、物体位姿等）。在机器人操作任务中，相同的动作令牌在不同状态下可能需要完全不同的连续控制量，这种信息丢失严重限制了VLA策略的性能。因此，本文旨在设计一种状态感知的动作分词器，利用状态信息指导动作解码，以弥合离散压缩带来的性能差距。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出状态感知的动作分词方法，首次将机器人本体状态信息引入动作分词器的编码与解码过程。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "探索了两种状态注入机制：交叉注意力融合（方法A）和轻量级适配器调制（方法B），其中适配器方法通过将离散码本扩展为状态依赖的连续动作族，有效突破了固定码本容量限制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在12个RoboTwin仿真任务上，平均成功率从最强基线（VQ-BET）的0.29提升至0.56；在3个真实世界零样本迁移任务上，平均成功率从0.15提升至0.33。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SA-VLA基于VQ-VAE架构，在动作分词器中引入状态信息。方法A在编码器和解码器的Transformer层中，将状态特征作为键和值，与动作特征进行交叉注意力计算。方法B则使用一个由MLP和Sigmoid激活函数组成的轻量级适配器，根据状态预测每个动作维度的缩放因子w，将原始动作除以w后再送入标准VQ-VAE进行量化与重建，最后将重建结果乘以w恢复原始动作。该方法将离散码本解码转化为回归问题，使每个离散令牌能表示一族状态依赖的连续动作。在VLA集成中，SA-VLA支持自回归和并行两种解码策略，仅需对模型输入接口和注意力掩码进行最小修改。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "仿真实验在RoboTwin平台的12个操作任务上进行，每个任务包含1600条轨迹，共19200条数据。对比方法包括OpenVLA的均匀分箱、FAST的DCT+BPE分词、以及VQ-VLA的VQ-BET分词。所有方法使用相同的Qwen2.5基座VLM，在相同超参数下训练。每个任务进行100次 rollout 评估成功率。真实世界实验采用AgileX Cobot Magic移动平台与Aloha设置，在3个任务上各进行20次零样本迁移测试。结果表明，方法B在自回归解码下平均成功率最高（仿真0.56，真实0.33），显著优于所有基线。消融实验验证了状态信息的有效性、模型泛化能力以及更细粒度的动作令牌区分能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "可扩展性：当前方法仅在小规模数据集上验证，未来需在大规模数据集（如Open X-Embodiment）上验证其缩放定律。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "模型架构：当前基于VQ-VAE，未来可探索扩散模型等生成式模型替代VQ-VAE，以进一步提升动作生成质量。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "具身选择：论文未完整讨论不同机器人形态的适配性，未来需在更多样化的机器人平台上进行验证。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "4. Trust Your Instincts: Confidence-Driven Test-Time RL for Vision-Language-Action Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 T²VLA，一种无需外部环境奖励的测试时强化学习框架，用于视觉-语言-动作模型（VLA）的自主策略优化。该框架利用 VLA 模型内在的生成置信度与任务成功率之间的强相关性，通过自举方式实现策略改进，在多个基准上取得了接近使用真实奖励的强化学习性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有 VLA 强化学习方法严重依赖外部环境反馈（如预定义的成功信号），这限制了其在预设场景之外的泛化能力。为了突破这一限制，实现真正的自主自我改进，需要让 VLA 模型能够直接从自身未标注的轨迹中学习。然而，与数学或编程任务不同，机器人操作涉及连续轨迹，缺乏单一的正确答案用于自我验证，这构成了核心挑战。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 T²VLA，一种无需外部监督信号的自举式测试时强化学习框架，利用 VLA 生成置信度与物理执行成功之间的内在关联实现策略优化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入置信度驱动的双专家机制，结合局部伪专家（用于积极探索）和全局专家池（用于长期稳定性），并配合基于 DTW 的自适应奖励，防止无监督策略更新中的错误累积。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在多个基准上验证了 T²VLA 的架构无关性，仅依赖内部信号即在连续动作和双臂任务上取得超过 20% 的绝对提升，并将离散动作模型的平均成功率提升至 97.2%。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "T²VLA 框架包含三个核心模块。首先，通过置信度驱动的双专家自举机制，从探索性 rollout 中自主挖掘行为锚点：从当前批次中选举任务条件化的局部伪专家，并维护一个包含历史最优轨迹的全局专家池。其次，设计基于动态时间规整（DTW）的混合相似度奖励，通过自适应加权融合局部和全局专家的相似度分数，为每条轨迹提供内在奖励。最后，使用组相对策略优化（GRPO）基于这些内在奖励更新 VLA 策略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 LIBERO 和 RoboTwin 2.0 基准上进行了广泛实验，涵盖离散动作模型（如 OpenVLA-OFT）和连续动作模型（如 π0）。实验结果表明，T²VLA 在多种任务上持续优于监督基线，并接近使用真实奖励的 oracle RL 性能。此外，消融实验验证了双专家机制和 DTW 奖励的有效性，并分析了置信度与成功率之间的强相关性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法主要针对离散动作 VLA 模型进行了验证，其置信度估计方法对连续动作模型的适用性仍需进一步探索。此外，全局专家池的容量 K 和 DTW 计算开销在长轨迹场景下可能成为瓶颈。未来工作可探索更高效的轨迹对齐方法，并将框架扩展到更复杂的多任务和长期任务场景。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "5. SurgVLA-Bench: Towards Evaluating Vision-Language-Action Models for Laparoscopic Surgical Robotics",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nSurgVLA-Bench 是首个专门用于评估腹腔镜手术机器人中视觉-语言-动作（VLA）模型的综合基准。该基准基于 SurRoL 仿真平台，构建了从原子动作到完整手术流程的分层任务体系，并配套了多维评估框架，旨在系统性地衡量 VLA 模型在手术场景中的动作精度与语义一致性。通过对自回归模型（如 OpenVLA）和流匹配模型（如 π0、π0.5、SmolVLA）的评估，揭示了不同范式在手术任务中的优势与局限。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管通用机器人领域已有多个 VLA 基准，但针对手术机器人这一特殊场景的标准化评估平台仍然缺失。现有手术机器人研究多聚焦于特定子任务（如模仿学习、强化学习或视觉语言预训练），缺乏一个能同时评估视觉感知、语言指令理解与动作生成的统一框架。因此，本文旨在填补这一空白，提出 SurgVLA-Bench，以系统评估 VLA 模型在腹腔镜手术中的能力，并识别其关键瓶颈。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了首个面向手术场景的 VLA 模型评估基准 SurgVLA-Bench，包含从原子动作到完整手术流程的分层任务体系。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了标准化数据集，支持 RLDS、LeRobot 等多种主流格式，便于社区直接使用与扩展。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "系统评估了四种代表性 VLA 模型（OpenVLA、π0、π0.5、SmolVLA），分析了它们在手术场景中的局限性，并指出了未来研究的关键挑战。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SurgVLA-Bench 基于 SurRoL 仿真平台，设计了三个难度级别的八项任务：Level 1 原子任务（如拾取纱布、拾取针、电凝）评估动作精度；Level 2 条件任务（如存在干扰物时的拾取、血管夹闭）评估目标辨别与指令跟随能力；Level 3 复合任务（如拾取并放置、止血）评估多步规划与空间定位能力。数据集通过预设轨迹在随机位置采集，包含 RGB 图像、深度图像、机器人本体状态及动作序列，总计超过 800 条轨迹、约 40,000 个动作帧。所有模型均使用 LoRA 进行微调，并在相同环境下以成功率（SR）作为主要评估指标。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验选取了四种代表性 VLA 模型：自回归模型 OpenVLA 和流匹配模型 π0、π0.5、SmolVLA。每个任务进行 50 次独立试验，最大步数限制为 Level 1/2 的 100 步和 Level 3 的 150 步。结果显示，OpenVLA 在语义理解上表现优异，尤其在涉及器官的任务（如电凝、血管夹闭）中成功率较高；流匹配模型在单对象拾取任务上精度更高，但多任务泛化能力受限。所有模型在针拾取任务上均表现不佳，主要由于针的细长弯曲几何形状导致夹爪旋转学习困难。此外，实验还分析了提示鲁棒性、提示信息利用率及跨任务泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前基准中，即使最佳模型在多任务训练与测试下仍远未达到满意水平。主要局限包括：多任务训练下的任务干扰、机器人运动学差异、手术数据有限，以及最关键的内窥镜视野受限、视角狭窄和频繁遮挡导致的深度感知障碍。未来工作将扩展任务多样性，并引入真实手术数据进行验证。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "6. Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 ZR-0，一个 26 亿参数的端到端视觉-语言-动作（VLA）模型，通过密集的具身思维链（ECoT）监督来对齐跨本体表示。ZR-0 采用双流架构：预训练的视觉-语言模型（系统 2）在训练时生成结构化的 ECoT 推理，而基于扩散 Transformer 的动作专家（系统 1）通过流匹配生成连续动作块。该模型在包含约 6000 万帧、超过 40 万条轨迹的大规模数据集 ProcCorpus-60M 上预训练，并在单臂、双臂和人形机器人等三种仿真基准以及真实世界的 xArm 平台上进行了评估。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "跨本体迁移是视觉-语言-动作（VLA）模型面临的核心挑战，因为不同机器人平台的低层状态和动作空间存在根本性差异。现有方法主要采用格式层面的技术（如零填充和逐本体归一化）或定义统一动作空间，但这些方法未能解决语义对齐的深层问题，即模型学习的是共享、可迁移的表征，而非仅仅适应统一架构下的本体特定模式。本文观察到，操作背后的高层认知过程（如场景感知、物体识别、任务规划和子任务分解）在不同本体间是高度共享的，这为利用具身思维链（ECoT）推理作为密集监督信号来对齐跨本体表征提供了理论基础。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了 ZR-0，一个 26 亿参数的端到端 VLA 模型，利用密集的具身思维链（ECoT）监督来学习跨本体对齐的表征。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了双流架构，将预训练的 VLM（系统 2）与基于扩散 Transformer 的动作专家（系统 1）通过交叉注意力耦合，并采用注意力掩码使得推理时可完全跳过 ECoT 生成，不损失性能。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了 ProcCorpus-60M，一个包含约 6000 万帧、超过 40 万条轨迹的大规模数据集，并提供了覆盖 96.8% 帧的密集 ECoT 标注。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在单臂（LIBERO）、双臂（RoboTwin 2.0）和人形（RoboCasa GR-1 Tabletop）三种仿真基准以及真实世界的 xArm 平台上进行了广泛评估，验证了方法的有效性。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ZR-0 采用双流架构。系统 2 是一个预训练的视觉-语言模型（VLM），初始化为 Qwen3-VL-2B-Instruct，负责处理任务指令和图像观测，并生成结构化的 ECoT 推理序列。系统 1 是一个基于扩散 Transformer（DiT）的动作专家，通过流匹配生成连续动作块。两个系统通过交叉注意力耦合，其中动作专家仅能关注 VLM 输入提示（任务指令和图像）的特征，而忽略 ECoT 词元。训练时，模型联合优化两个目标：ECoT 的下一个词元预测损失和连续动作的去噪向量场预测损失。推理时，ECoT 生成被完全跳过，仅需一次 VLM 前向传播即可为动作专家提供所需特征。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ZR-0 在三个仿真基准和真实世界平台上进行了评估。LIBERO 基准测试包含 40 个任务，用于评估策略在任务组成、物体配置和空间布局上的泛化能力。RoboTwin 2.0 基准测试包含 50 个任务，在 ALOHA 本体上评估，并包含领域随机化场景。RoboCasa GR-1 Tabletop 基准测试包含 24 个操作任务，使用 GR-1 人形机器人。真实世界实验在 xArm 平台上进行，涵盖清理桌面、推方块、拾取放置和挂杯子等任务。实验结果表明，ZR-0 在所有设置下均取得了强劲的性能，在 LIBERO 上平均成功率达到 97.8%，验证了密集 ECoT 监督对于跨本体 VLA 训练的有效性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管 ZR-0 在跨本体迁移方面取得了显著成果，但当前工作仍存在一些局限。首先，ECoT 标注依赖于自动化的 VLM 标注流程，其质量可能受限于基础 VLM 的能力，未来可探索更精确的标注方法或引入人工验证。其次，模型在真实世界中的泛化能力仍需在更多样化的环境和任务上进行验证。未来的工作可以探索将 ZR-0 扩展到更复杂的操作技能（如精细操作和动态环境交互），并研究如何更有效地融合不同本体的低层状态信息以进一步提升迁移性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "7. Vision-Language-Action Models: Experimental Insights from a Real-World UR5 Platform",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文通过在实际UR5e机械臂平台上部署和评估OpenVLA与OpenVLA-OFT模型，系统性地研究了视觉-语言-动作（VLA）模型从受控研究基准向真实世界机器人平台迁移的可行性。研究不仅构建了完整的数据采集、数据集工程与模型微调部署管线，还通过大量实验揭示了离线性能指标与物理系统上不稳定的闭环行为之间存在持续差距。最终，本文将VLA机器人技术从以模型为中心的挑战重新定义为系统级问题，强调了数据、表示和控制接口精确对齐的重要性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260630_061405/papers/2606.30456v1/images/2606.30456v1_p8_1.png",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "Figure 4: Global overview of the applied deployment workflow.",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本研究源于对VLA模型在真实机器人操作任务中实用性的评估需求。尽管VLA模型提供了将视觉观察和自然语言指令直接映射为机器人动作的诱人范式，但现有工作多局限于仿真或特定学术平台，缺乏向协作工业机器人迁移的实践指导。项目聚焦于OpenVLA及其优化变体OpenVLA-OFT，旨在回答一个核心问题：使用开源、可微调的VLA模型在真实世界中可靠执行操作任务，需要哪些数据、专业知识和系统设计条件？",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了一套完整的真实机器人数据采集管线，支持UR5e平台上的演示数据获取。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "开发了与RLDS标准兼容的数据集转换工作流，确保数据格式的通用性与可复现性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "建立了VLA模型的初始微调与推理基础设施，支持OpenVLA和OpenVLA-OFT的部署与评估。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过系统化的真实机器人实验，揭示了离线性能与闭环行为之间的差距，并识别出影响部署的关键因素，包括动作语义、坐标系约定、模态间时间对齐、图像预处理一致性以及数据集覆盖范围与质量。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "研究采用实验性方法，在UR5e机械臂上部署OpenVLA和OpenVLA-OFT模型。首先，通过自建的数据采集管线收集真实机器人演示数据，并将其转换为RLDS格式。随后，利用这些数据对预训练的VLA模型进行微调。在推理阶段，模型作为闭环策略运行，根据当前视觉观测和语言指令迭代预测并执行动作。研究特别关注了动作表示（离散化 vs. 连续）、解码策略（自回归 vs. 并行）以及输入模态（仅第三视角相机 vs. 增加腕部相机和本体感觉）对实际性能的影响。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在UR5e平台上进行，旨在评估VLA模型在真实世界中的零样本迁移能力和微调后的适应性。实验设计包括：对比OpenVLA与OpenVLA-OFT在不同动作表示和解码策略下的性能；分析数据集质量（如空闲步骤、预处理一致性）对模型行为的影响；以及通过一个更简单的模仿学习基线来验证失败模式是否源于数据与系统设计而非模型本身。实验结果表明，离线指标（如损失值）无法可靠预测闭环性能，而动作语义、坐标系和预处理等系统级因素对最终任务成功率有决定性影响。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "本研究揭示了VLA模型在真实世界部署中的关键挑战，但存在若干局限。首先，实验仅基于UR5e平台和有限的模型家族（OpenVLA/OpenVLA-OFT），结论的泛化性有待验证。其次，当前工作未深入探索更复杂的任务序列或动态环境。未来工作应致力于：开发更鲁棒的数据采集协议以减少空闲步骤等偏差；建立更精细的评估指标以捕捉部分任务完成度；以及探索更紧密的算法、控制策略与数据采集协议之间的集成，从而推动VLA系统从概念验证走向可靠的实际应用。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "8. MM-Nav: Multi-View VLA Model for Robust Visual Navigation via Multi-Expert Learning",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 MM-Nav，一种基于多视角视觉-语言-动作（VLA）模型的视觉导航策略。该模型通过多专家学习范式，从三个分别擅长到达、挤过和避障的强化学习专家中蒸馏导航能力，并利用大规模真实世界视觉问答数据协同训练以缓解仿真到现实的差距。实验表明，MM-Nav 在合成和真实环境中均展现出强大的泛化性能，在 InternVLA-N1 基准上达到 88.1% 的成功率，显著超越先前方法。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "视觉导航策略因模仿人类利用自我中心视觉观察进行导航而被广泛看好。然而，视觉观测的光学信息难以像激光雷达点云或深度图那样被显式建模，这需要智能模型和大规模数据。现有方法多依赖合成数据或遥操作演示，但真实数据采集昂贵且场景配置受限，合成数据则面临显著的仿真到现实差距，且两者均很少包含高挑战性或危险场景。因此，本文旨在利用 VLA 模型的智能从合成专家数据中学习多样化的导航能力，并通过大规模真实世界 VQA 数据协同训练来缓解 sim-to-real 差距。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "构建了针对到达、挤过和动态避障三种能力的定制化仿真环境，并训练了具有特权深度信息的 RL 专家，提供多样化的监督信号。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种能力平衡的迭代精炼训练策略，通过动态调整三种能力的数据比例，缓解策略分布偏移和能力不平衡问题。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了一个高效的 7B 多视角 VLA 策略，利用 360° RGB 观测直接以 7 Hz 频率预测连续全向速度指令。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MM-Nav 采用教师-学生训练范式。首先，在仿真中分别训练三个具有特权深度信息的 RL 专家，分别擅长到达（静态障碍物中导航至目标）、挤过（穿越密集柱体和狭窄缝隙）和避障（主动避开随机移动的动态障碍物）。然后，收集这些专家生成的 150 万条成功轨迹，结合 30 万条真实世界 VQA 数据，对基于 Qwen2 和 SigLIP 的 7B VLA 模型进行初始化微调。最后，采用类似 DAgger 的迭代在线精炼过程，将学生模型部署到仿真环境中，由 RL 教师提供在线监督，并通过能力平衡模块动态调整三种能力的数据比例，直至性能收敛。模型以 8 帧滑动窗口的多视角 RGB 图像和文本化的目标位置为输入，输出连续的三维速度指令。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在合成环境和真实世界环境中进行了广泛实验。在 InternVLA-N1 System-1 点目标导航基准上，MM-Nav 取得了 88.1% 的平均成功率，比之前最佳方法（72.2%）高出 15.9 个百分点。消融实验验证了多专家数据、能力平衡迭代精炼和 VQA 协同训练的有效性。真实世界部署中，机器人能够零样本迁移，成功应对细杆障碍、透明结构、拥挤动态人群等挑战性场景，并展现出超越单个 RL 教师的协同效应。模型推理速度约为 7 Hz，与现有视觉导航方法相当。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖于仿真环境中的 RL 专家生成训练数据，虽然通过 VQA 数据缓解了 sim-to-real 差距，但仿真场景的多样性和逼真度仍可能限制模型在极端真实环境中的泛化能力。此外，模型参数规模为 7B，对计算资源有一定要求。未来工作可探索更高效的模型架构，以及引入更多样化的真实世界导航数据或在线适应机制，进一步提升鲁棒性和部署灵活性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "9. WoVR: World Models as Reliable Simulators for Post-Training VLA Policies with RL",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出 WoVR，一个基于世界模型的强化学习框架，用于对视觉-语言-动作（VLA）模型进行后训练。该框架通过显式控制幻觉，将不完美的世界模型转化为可靠的模拟器，实现了稳定的长程想象 rollout 和有效的策略优化，在 LIBERO 基准和多个真实机器人平台上取得了显著性能提升。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "强化学习（RL）有望赋予 VLA 模型超越模仿学习的能力，但其对大规模真实世界交互的需求阻碍了在物理机器人上的直接部署。现有工作尝试使用学习到的世界模型作为模拟器进行策略优化，但闭环想象 rollout 不可避免地遭受幻觉和长程误差累积，这不仅降低了视觉保真度，还通过提供不可靠的学习信号误导策略优化。因此，如何在不完美的想象动力学下保持 RL 的可靠性成为核心问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "识别出闭环想象交互中的幻觉是 VLA 世界模型 RL 的根本可靠性挑战，并展示了自回归误差累积和策略引起的分布偏移会系统性地破坏优化信号。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 WoVR，一个幻觉感知的 RL 框架，联合调控可控模拟器设计、可靠的想象交互和策略对齐的协同进化策略，实现了完全在想象中进行稳定的在策略优化。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WoVR 在模拟和真实部署中均持续提升策略性能，在 LIBERO 基准上取得最优世界模型质量，并在多个机器人平台上提高了成功率。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "WoVR 从三个层面控制幻觉：首先，通过双通道动作注入和首帧锚定构建一个动作可控、rollout 稳定的视频世界模型，抑制长程漂移；其次，引入关键帧初始化 Rollout（KIR），从任务关键状态开始想象 rollout，缩短有效预测深度，减少幻觉累积；最后，提出 PACE 策略，通过低频率的策略驱动精炼，使世界模型与演化中的策略对齐，缓解分布偏移。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 LIBERO 环境上评估了世界模型质量和策略性能。世界模型评估采用 LPIPS、FID、FVD 和 FloLPIPS 等指标，WoVR 在所有指标上优于 EVAC、Cosmos-Predict2 和 OpenSora 基线，尤其在长程 rollout 中优势明显。策略优化实验在 LIBERO Spatial、Object、Goal 和 Long 四个套件上进行，WoVR 在单轨迹 SFT 和全轨迹 SFT 两种设置下均显著优于 OpenVLA-OFT、GRPO（在线）和 WMPO 基线，平均成功率分别提升 29.0% 和 7.9%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前 WoVR 主要依赖离线收集的轨迹训练初始世界模型，未来可探索更高效的在线或混合数据收集策略。此外，虽然 PACE 通过低频率精炼缓解了分布偏移，但在策略快速变化时可能仍存在对齐滞后，未来可研究更自适应的对齐机制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "10. Fast Enough to Act: Spatio-Temporal Visual Token Merging for Low-Latency Robotic VLMs and VLAs",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出ST-Merge，一种即插即用、无需训练的时空视觉令牌合并框架，旨在解决机器人视觉语言模型（VLM）和视觉语言动作模型（VLA）因高分辨率视频输入导致的高推理延迟问题。通过在视觉编码阶段直接融合冗余令牌，ST-Merge实现了显著的推理加速，同时保持了高精度空间感知能力，为机器人实时闭环控制提供了可行方案。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "机器人VLM和VLA在处理高分辨率视频输入时，会产生大量视觉令牌，导致推理延迟极高，严重阻碍实时控制。现有方法多在视觉编码器之后或语言解码器中进行令牌优化，未能解决视觉编码阶段的瓶颈，且缺乏对时空一致性的考虑。因此，亟需一种能在视觉编码阶段高效减少冗余令牌、同时保持空间精度的框架。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出ST-Merge，一种即插即用、无需训练的框架，在视觉编码阶段直接融合冗余令牌，从根本上缓解高分辨率多帧输入带来的实时推理负担。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入显式3D时空坐标与多队列并行匹配，实现O(n)时间复杂度的几何一致令牌融合；并提出后合并位置校正机制，通过动态重估令牌加权质心的旋转位置编码，保持空间推理所需的几何一致性。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在Qwen2.5-VL上实现2倍推理加速且精度仅下降1%；在π0.5 VLA策略上，1024×1024分辨率下实现8.3倍加速且性能无损失。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ST-Merge插入视觉编码器的浅层全局注意力层，包含四个阶段：位置感知距离计算（基于3D时空坐标与高斯核生成邻域权重）、加权时空匹配（结合语义相似度与空间权重进行多队列并行匹配）、令牌合并与特征聚合（通过大小加权平均融合令牌）、后合并位置校正（动态重估合并令牌的RoPE编码以消除空间偏差）。在VLA场景中，由于π0.5使用SigLIP编码器且无RoPE，后合并位置校正被禁用，仅使用空间邻域约束。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在Qwen2.5-VL上验证视频问答任务，使用MVP数据集mini集，ST-Merge减少70%令牌后实现2倍加速，精度仅下降1%。在π0.5 VLA上，基于LIBERO仿真环境，1024×1024分辨率下实现8.3倍加速且成功率与基线持平；512×512分辨率下性能略有下降。真实世界实验中，在SO-ARM101机器人上执行三项操作任务，512×512输入下验证了抓取精度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ST-Merge在低分辨率设置下引入少量精度下降，且当前方法主要针对视觉编码器优化，未涉及语言解码器中的令牌冗余。未来工作可探索跨模态令牌合并策略，以及将ST-Merge扩展到更复杂的多传感器融合场景。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "11. Demonstration-Free Robotic Control via LLM Agents",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文探讨了通用大语言模型（LLM）智能体框架在具身操作任务中的应用，提出了一种无需演示的机器人控制方法FAEA。该方法直接使用为软件工程设计的LLM智能体框架（如Claude Agent SDK），通过迭代推理和程序合成来发现操作策略，在多个仿真基准测试中取得了接近甚至超越传统视觉-语言-动作（VLA）模型的成功率，展示了通用智能体在任务级规划中的潜力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前基于学习的机器人操作策略通常需要任务特定的演示数据、微调以及专门的执行管线，这带来了高昂的数据收集和工程成本。本文旨在探索是否可以利用通用大语言模型智能体框架，在不依赖演示数据或机器人特定训练的情况下，通过其固有的推理和工具使用能力完成操作任务，从而降低机器人应用的部署门槛。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出FAEA方法，首次将未经修改的通用LLM智能体框架（Claude Agent SDK）直接应用于具身操作任务，实现了无需演示的机器人控制。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在LIBERO、ManiSkill3和MetaWorld三个仿真基准上进行了系统评估，FAEA在特权状态访问下分别达到84.9%、85.7%和96%的成功率，接近甚至超过使用少量演示训练的VLA模型。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "验证了FAEA作为自动轨迹生成器的潜力，可为具身学习中的训练数据增强提供成功轨迹。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "FAEA的核心思想是将通用智能体框架的迭代程序合成能力迁移到操作任务中。具体而言，FAEA使用Claude Agent SDK的ReAct循环（推理-行动-观察），让智能体根据任务指令和工具集（感知与控制API）反复生成并执行Python脚本，通过执行反馈（错误信息、视觉观察等）不断调整策略，直至任务成功或智能体自行终止。整个过程不涉及梯度更新，而是通过上下文中的程序合成来发现有效策略。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在三个仿真基准上进行：LIBERO（120个长时域操作任务）、ManiSkill3（14个带域随机化的操作任务）和MetaWorld（50个桌面操作任务，使用不同的机器人臂）。FAEA使用Claude Opus 4.5模型，通过Gymnasium接口访问仿真环境，并利用特权状态观测（如物体位置、夹爪状态）而非原始RGB图像。实验对比了多种提示策略（基线、带人类指导的优化），并与现有VLA模型进行了上下文比较。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FAEA目前仅在仿真环境中验证，未在物理硬件上测试，其在实际机器人上的表现尚不明确。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "方法依赖于特权状态访问和笛卡尔控制抽象，对于需要亚厘米级精度的任务（如PegInsertion）表现不佳。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "人类指导的优化效果具有任务特异性，不相关的指导可能反而降低性能。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "未来工作可探索将FAEA生成的轨迹用于VLA模型的训练数据增强，以及将方法扩展到其他智能体框架和物理硬件。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "12. Early Warning Signals for OpenVLA Failure under Visual Distribution Shift",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文研究视觉分布偏移下OpenVLA模型内部激活是否包含可解码的近期任务失败信息。通过在LIBERO操作任务中引入遮挡、颜色偏移和相机抖动等视觉扰动，作者发现第16层的逻辑回归探针在遮挡条件下预测失败（15步内）的AUROC达到0.972，AUPRC为0.352，显著优于均值差异方向和动作不一致基线。该工作定位了失败相关信息在模型中的位置，但明确声明其结论限于受控偏移下的可解码性，不涉及因果机制、任务泛化或可部署的恢复系统。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "视觉-语言-动作模型将感知、语言理解和控制集成于单一策略，但视觉条件变化时其失败难以诊断。现有工作多关注系统级鲁棒性，而本文聚焦于一个受限的诊断问题：在视觉分布偏移下，OpenVLA的内部激活是否包含可解码的失败预警信息。遮挡作为主要压力测试，因其仅改变可观测性而不改变语言指令、模拟器动力学和成功条件，便于隔离分析。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "验证了在遮挡条件下，OpenVLA第16层前馈激活可通过线性探针解码近期（15步内）任务失败信息，AUROC达0.972。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "发现失败信号在层间分布不均匀：第16层最强，第8层仍有信息，第10层较弱，排除了“深层总是更好”的简单解释。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过相机抖动迁移实验（AUROC 0.689-0.731）表明遮挡训练的监测器并非单纯的遮挡检测器，但性能下降显著，说明失败几何结构仅部分共享。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "方法包括三个部分：首先，在LIBERO环境中执行OpenVLA策略，记录每步的MLP下投影层激活（平均序列维度）。其次，训练两种轻量级监测器：均值差异方向（计算成功/失败激活均值差作为投影方向）和逻辑回归探针（以15步内失败为正样本，成功及远距离步为负样本）。最后，在干净滚动上校准95百分位阈值，实现基于连续超阈值步数的警告策略（无操作、中止、保持最后动作）。所有监测器在滚动收集后离线拟合，策略参数固定。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在LIBERO 10任务的前5个任务上进行，每条件100个回合。主要对比条件为遮挡强度0.35，评估指标包括AUROC、AUPRC、提前时间、触发率和警告活跃率。关键控制包括：颜色偏移（100%成功率，作为良性对照）和相机抖动（诱导失败，测试迁移性）。作者特别指出时间步相关性是主要泄漏风险，当前结果为同分布监测，未证明任务留出泛化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "当前证据为表征性而非因果性：线性探针显示信息可访问，但未证明策略使用该信息或改变激活可修复滚动。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "层扫描稀疏（仅8、10、16层），未证明第16层全局最优；更密集扫描可能发现相邻更强层。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "警告分数非恢复策略：无操作、中止、保持最后动作仅为诊断干预，可部署系统需重试、改变视角、求助等动作。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "未来工作应投入更多滚动：回合分组和任务留出评估、更多种子、密集层扫描、混合OOD训练、因果激活编辑及更丰富的恢复策略。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "13. Eval-Actions: Fine-Grained Execution Quality Evaluation for Robotic Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出Eval-Actions，一种用于机器人操作策略细粒度执行质量评估的诊断性评估方法与真实机器人基准。该方法通过专家评分、排序引导标签和思维链注释三种互补的监督视角，系统性地评估执行过程质量，超越了传统的二元成功率评估。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前机器人操作策略的评估主要依赖二元成功率，这掩盖了完成同一任务的不同执行过程在质量上的差异。例如，一个策略可能通过多次重试、突然运动和碰撞完成放置任务，而另一个策略则平滑高效地完成，但两者都被标记为成功。这种评估方式无法反映执行过程中的平滑性、碰撞、重试和效率等关键差异，限制了策略的部署可靠性和诊断价值。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "将学习到的VA/VLA操作策略的评估形式化为细粒度机器人动作质量评估问题，并引入EG/RG/CoT三元评估方法论，以评估超越二元任务成功的执行过程质量。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实例化该方法论为Eval-Actions诊断性真实机器人基准，提供RGB-D视频、机器人状态轨迹、任务描述、成功/失败标签、轨迹来源元数据以及EG/RG/CoT注释。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提供AutoEval作为参考多模态评估器，用于操作化所提出的协议，并通过分布内评估、结构化泛化、物理指标比较、模态消融和离线策略级排名验证其诊断效用。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Eval-Actions将执行质量分解为三个互补的监督视图：专家评分基于统一评分标准捕捉专家判断；排序引导标签通过将可测量的运动指标与专家排名对齐，获得基于度量的质量标签；思维链注释记录可观察的诊断证据，解释所分配的质量评估。AutoEval作为参考多模态评估器，从RGB时间证据和紧凑的运动学摘要中预测质量分数、任务结果和诊断解释，包括AutoEval-S（用于EG和RG的结构化预测）和AutoEval-P（用于CoT诊断解释生成）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在Eval-Actions测试集上，AutoEval-S在EG和RG协议下分别达到0.81和0.84的斯皮尔曼等级相关系数，成功检测准确率分别为90.6%和91.0%；AutoEval-P在CoT协议下达到0.70的斯皮尔曼等级相关系数。实验还包括专家注释一致性分析、物理指标基线、时间聚合与模态消融、结构化泛化以及离线策略级排名，验证了Eval-Actions提供标准化、可解释的诊断信号，补充了成功率评估。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Eval-Actions目前主要关注单臂和双臂操作任务，未来可扩展至更复杂的多机器人协作场景。此外，当前评估依赖于RGB-D视频和机器人状态轨迹，未来可探索融合触觉、力觉等多模态信息以提升评估的鲁棒性和准确性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "14. OpenSPM: An Environment-Transferable Robotic Key Spatial Pose Memory and Closed-Loop High-Frequency Flow-Matching Action Generation Model",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nOpenSPM 提出了一种面向开放环境桌面机器人操作的空间持久记忆框架，通过将高层语义理解与低层几何约束解耦，实现了可迁移的关键空间位姿记忆与高频闭环动作生成。该方法在 LIBERO-GOAL 基准上取得了 85.6% 的成功率和 1033.3 Hz 的等效控制频率，显著提升了细粒度操作任务的可靠性与效率。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有端到端视觉-语言-动作（VLA）模型在语义泛化方面表现优异，但缺乏显式几何约束，难以应对需要精确位姿对齐的细粒度操作任务，且训练成本高昂。为了弥合高层语义与低层物理执行之间的鸿沟，本文提出 OpenSPM，通过引入可迁移的空间持久记忆和轻量级流匹配动作生成，实现高效、可靠的高频机器人操作。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出语义条件化 3D 感知管线，融合多视图语义分割、3D 重建与卡尔曼状态估计，提供连续、尺度一致的 6D 位姿表示。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计基于检索的关键空间位姿记忆库，将长演示压缩为以物体为中心的 SE(3) 相对位姿，实现语言指令到可执行几何先验的映射。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入轻量级（240K 参数）条件流匹配模型，在关键位姿间生成高频动作块，并结合实时状态反馈与终端残差校正抑制跨段误差累积。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 LIBERO-GOAL 上实现 85.6% 的成功率与 1033.3 Hz 的等效动作频率，推理算力需求极低。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "OpenSPM 包含离线记忆构建与在线检索执行两个阶段。离线阶段，系统从人类演示中提取阶段级关键空间位姿，并以物体坐标系下的相对位姿形式存储。在线阶段，根据自然语言指令检索相关记忆条目，利用 SE(3) 变换将位姿迁移至新场景，然后通过条件流匹配模型生成相邻关键位姿间的短时动作块。同时，系统引入实时本体感知反馈与终端残差校正，确保执行鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 LIBERO-GOAL 的 10 个语言条件桌面操作任务上进行了评估，每个任务使用 50 个初始状态，共 500 个评估回合。主要指标包括任务成功率、单动作块生成延迟、等效动作输出频率和平均执行步数。OpenSPM 取得了 85.6% 的成功率，等效控制频率达 1033.3 Hz，且推理算力需求极低。消融实验验证了空间持久记忆与闭环残差校正对高频可靠操作的关键作用。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖离线演示中提取的关键位姿，对于未见过的操作模式或物体类别，记忆库可能缺乏对应条目。未来工作可探索在线记忆更新机制，以及将记忆库扩展至更复杂的多步骤任务和动态环境。此外，进一步降低感知初始化阶段的计算开销也是优化方向之一。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "15. Robotic Arm-Based Spectral Sensing for Strawberry Positioning and Non-Destructive Sweetness Measurement",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出了一种基于机械臂的草莓光谱传感系统，集成了感知、标定与机器人控制，实现了草莓的自动检测、定位、接近和无损甜度估计。系统采用YOLOv11s进行实时检测，结合RGB-ToF标定与掩码-深度对齐实现几何一致的定位，并通过自定义眼在手手眼标定流程将目标转换至机器人基坐标系。实验结果表明，该系统在42次试验中实现了88.10%的端到端成功率，展示了将RGB-ToF感知、机器人操作与无损传感集成用于实际草莓质量评估的可行性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "草莓作为高价值园艺作物，其甜度（以Brix度衡量）是决定消费者偏好和市场价值的关键因素。传统甜度评估依赖人工采样和破坏性测试，劳动密集、耗时且覆盖范围有限。同时，在复杂植物环境中准确识别单个草莓位置面临视觉遮挡和密集叶片的挑战。因此，亟需一种非破坏性、可靠且能快速估计甜度的技术，同时保持果实完整。本项目旨在通过将光谱传感器安装于机械臂，实现主动扫描、自动检测、精确定位和最优距离测量，从而构建全自动的草莓质量评估流水线。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了一种集成RGB-ToF感知、手眼标定与闭环控制的机械臂光谱传感系统，实现草莓的检测、定位、接近与无损甜度估计。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "开发了自定义眼在手手眼标定流程，估计gripper_link与cam_front之间的刚体变换，实现目标到机器人基坐标系的可靠转换。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "基于YOLOv11s检测器与HSV分割，结合掩码-深度对齐，实现了几何一致的3D目标定位。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "通过42次端到端试验验证了系统有效性，成功率达88.10%，并对比了Andreff与Park手眼标定方法，指出Park方法在跨样本一致性上更优。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "系统架构分为感知层、定位层与规划执行层。感知层采用RGB相机与ToF深度传感器，通过圆网格标定板实现RGB-ToF联合标定。检测与分割阶段，YOLOv11s实时检测草莓，HSV分割生成精确掩码，并通过掩码-深度对齐获取3D位置。手眼标定采用眼在手配置，通过采集多组机器人位姿与标定板图像，求解AX=XB问题，估计相机与末端执行器间的变换。规划层基于MoveIt框架，采用RRT*算法进行运动规划，并通过航点搜索与增量闭环接近策略，将传感器定位至最优工作距离。甜度估计阶段，利用ToF振幅与深度数据，通过3D-CNN分类模型预测甜度等级。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "实验在42次端到端试验中评估系统性能，包括草莓检测、定位、接近与甜度测量。检测阶段采用YOLOv11s，在测试集上达到95.24%的检测率。手眼标定对比了Andreff与Park方法，结果显示Park方法在跨样本一致性上更优，提供更稳定的下游机器人行为。接近阶段在检测到目标后成功率为100%。甜度测量采用3D-CNN模型，基于ToF数据对草莓进行甜度分类，但部分样本在困难深度/反射率条件下有效区域提取失败，导致整体端到端成功率为88.10%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "当前航点扫描策略效率较低，未来可引入基于学习的主动搜索方法，如深度强化学习。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "3D定位精度受限于ToF深度噪声与标定误差，可探索更鲁棒的深度滤波与多视角融合。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "甜度测量在困难深度/反射率条件下有效区域提取失败，需改进预处理或采用更鲁棒的分类模型。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "系统目前仅处理单颗草莓，未来需扩展至多目标场景，并集成Vision-Language-Action模型以提升泛化能力。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "16. Sequential Planning via Anchored Robotic Keypoints",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nSPARK（Sequential Planning via Anchored Robotic Keypoints）是一种无需训练的神经符号操作系统，通过将测试时计算资源集中于感知而非规划，在LIBERO-PRO基准上达到43.7%的成功率，远超现有视觉-语言-动作模型和代码生成智能体。其核心创新在于使用单一Gemini调用生成类型化行为树，并通过自适应感知自一致性机制提升目标检测鲁棒性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "现有视觉-语言-动作模型（如OpenVLA、π0）在标准LIBERO基准上表现优异，但在LIBERO-PRO的位置和任务扰动下性能骤降（接近零），表明其严重过拟合训练布局。代码生成智能体（如CAP-AGENT0）通过多轮LLM调用恢复部分鲁棒性，但将计算资源浪费在重构规划上，而实际失败根源在于感知层无法适应物体位置和描述变化。SPARK基于这一观察，将测试时计算从规划转移到感知，以更高效的方式解决操作鲁棒性问题。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出无需训练的神经符号设计，将神经感知置于符号规划之下：五个基元组合成多步技能，无需任务特定代码，失败时重新感知并重试，无需新LLM调用，在LIBERO-PRO上达到43.7%，比CAP-AGENT0高25.5个百分点。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计测试时计算分配机制，将预算集中于感知而非规划：通过替代文本提示和自一致性选择最佳检测，隔离感知来源和提示自一致性对性能的影响。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "实现无需训练的跨本体迁移，同时生成训练数据：同一基元语法在三种机器人平台上平均成功率达68%，每次执行记录语义标注轨迹，无需遥操作。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SPARK包含四个组件：SAM3从平台摄像头进行场景感知，Gemini基于类型化基元语法生成行为树，逆运动学控制器执行动作，以及分层恢复机制在失败时重新感知。行为树在单次Gemini调用中生成，每个步骤通过标签引用物体，运行时解析为实时3D位置。自适应感知自一致性机制通过生成三个替代文本提示并选择最准确检测来提升感知鲁棒性。恢复层分为三级：原地扰动、感知重新锚定、重新生成计划（实际未使用）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在LIBERO-PRO的六个位置与任务单元上评估，每个单元10个任务各50次试验，遵循CAP-AGENT0的S2协议（仅视觉，无真值查找）。SPARK在模拟中使用两次Gemini调用（一次生成替代提示，一次生成行为树），在硬件上使用一次。对比基线包括OpenVLA、π0、π0.5、MolmoAct2、CAP-AGENT0和RATS。消融实验固定规划器和控制器，比较公平配置（仅任务语言）、+BDDL名称（添加规范名称）和自适应配置（完整SPARK系统）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "SPARK在目标任务扰动（任务本身改变）上表现较弱，因为感知预算分配在此场景下收益较低。当前系统依赖SAM3的开放词汇检测能力，在极端光照或遮挡条件下可能失效。未来工作可探索将成功行为树缓存作为上下文示例，以及将SPARK生成的标注轨迹用于训练更高效的策略模型，减少对LLM调用的依赖。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "17. Text-Guided 6D Object Pose Rearrangement via Closed-Loop VLM Agents",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n本文提出一种基于闭环VLM智能体的文本引导6D物体姿态重排方法。该方法利用预训练视觉语言模型（VLM）的视觉推理能力，通过迭代观察、评估、提出姿态更新并渲染场景的闭环流程，逐步将目标物体调整至符合文本指令的6D姿态。无需额外微调或新模块，该方法在多个基准测试中显著优于现有方法，并成功应用于机器人操作任务。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管VLM在视觉推理方面表现出色，但在3D空间理解上仍存在显著不足，尤其是难以从单张图像中准确推断出符合文本指令的目标物体6D姿态。现有前馈式方法缺乏视觉反馈，无法解决深度模糊、遮挡和复杂几何约束等问题。因此，本文旨在通过引入闭环迭代推理和推理时技术，提升VLM在3D姿态重排任务中的性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出一种完全无需训练的闭环智能体框架，利用预训练VLM交替扮演评估者和提议者角色，实现文本引导的6D姿态重排。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入三种推理时3D基础技术：多视角推理与支持视角选择、物体中心坐标系可视化、单轴旋转预测，显著提升VLM的3D空间推理能力。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在Open6DOR V2和SIMPLER基准上取得显著性能提升，尤其在方向敏感任务中表现突出，并在零样本机器人操作中实现更高成功率。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "给定一个3D场景（RGB-D图像或网格组合）和文本指令，方法首先进行目标与相关物体选择。随后进入闭环推理阶段：评估者判断当前场景是否符合指令，若不符合，则提议者基于支持视角（附有物体中心坐标系可视化）预测增量6D姿态更新（包括平移、旋转轴和角度）。更新后的场景被重新渲染，循环继续直至评估者确认符合指令或达到最大迭代次数。整个过程无需微调，仅依赖预训练VLM的推理能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在Open6DOR V2基准的4,370个任务上评估，方法在位置、旋转和6D姿态三个轨道上均取得优异表现，尤其在旋转预测上大幅超越基线（如SoFar）。结合简单机器人运动规划后，在SIMPLER基准上的操作成功率也优于近期VLA模型。消融实验验证了三种推理时技术及上下文记忆的必要性。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前方法依赖多视角渲染和迭代推理，计算开销较大，且对初始场景的物体分割质量敏感。未来工作可探索更高效的渲染策略、减少迭代次数的方法，以及将闭环框架扩展到动态场景或更复杂的多物体交互任务。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "18. X-Mind: Efficient Visual Chain-of-Thought via Predictive World Model for End-to-End Driving",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nX-Mind 提出了一种新颖的端到端驾驶框架，通过将预测世界模型（PWM）内化为视觉思维链（Visual CoT），使视觉-语言-动作（VLA）模型具备前瞻性推理能力。该方法利用紧凑的抽象草图表示和循环块扩散机制，在资源受限的车载平台上实现了高效、低延迟的未来状态预测与轨迹规划。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前视觉-语言-动作（VLA）模型在端到端自动驾驶中主要依赖从感知到动作的直接映射，缺乏预测未来状态的能力，导致其容易陷入捷径学习。虽然集成预测世界模型（PWM）可以弥补这一缺陷，但现有方法要么级联PWM带来高昂的车载延迟，要么将其作为浅层终端任务，无法将前瞻性推理深度嵌入大模型骨干网络。因此，需要一种既能深度集成又能高效运行的内部化世界模型。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出将预测世界模型内化为视觉思维链（Visual CoT），在动作生成前强制进行未来世界展开，为VLA模型提供密集、物理约束的推理基础。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "设计了一种高效的视觉思维表示——抽象草图，融合鸟瞰图布局与驾驶先验（如导航意图、交通规则），并通过深度压缩自编码器将12帧未来展开压缩至仅96个token，解决长上下文计算瓶颈。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出循环块扩散（RBD）机制，将去噪步骤展开到大模型各层，在单次前向传播中完成未来生成，实现实时逆动力学规划。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "X-Mind 框架的核心是将预测世界模型内嵌于大型驾驶模型中。首先，通过编码异构输入（多视图图像、文本、状态）生成紧凑的抽象草图表示，该草图在鸟瞰图空间中聚合物理场景元素（动态障碍物、道路拓扑）与抽象驾驶先验（交通灯状态、导航路径、速度合规曲线）。然后，利用循环块扩散机制，在大型语言模型的不同层级间展开渐进式去噪过程，以单次前向传播预测未来的抽象草图。最后，基于预测的未来状态，通过逆动力学规划器推导出自车的最优轨迹。整个框架通过端到端联合优化，同时最小化世界模型展开损失和运动学规划损失。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在大规模真实世界数据上训练和验证，X-Mind 在端到端驾驶性能上达到了竞争性水平。实验表明，该框架在资源受限的车载平台上成功部署了大规模认知推理，实现了低延迟的实时运行。具体性能指标和对比结果需参考论文正文中的实验部分。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管X-Mind在效率和推理能力上取得了显著进展，但其抽象草图表示可能在某些极端场景下丢失细节信息，例如罕见障碍物或复杂交互。未来工作可以探索更丰富的先验融合方式，以及将视觉思维链扩展到更通用的自主代理任务中。此外，循环块扩散的层间调度策略仍有优化空间，以进一步提升生成质量。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "19. Behavior Uncloning: Distilling Mode Redirection into Policy Weights without Inference-Time Steering",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\n行为克隆策略常从演示数据中学习到多种行为模式，其中可能包含部署时不安全或不受欢迎的模式。现有解决方案如数据筛选或推理时引导，要么需要访问原始演示数据进行完整重训练，要么引入大量推理开销。为此，本文提出MoRE（模式重定向），通过一个简短的“反克隆”步骤，将策略的滚动行为重定向到期望的行为模式，并将重定向信号蒸馏到策略权重中，实现零推理开销的模式抑制。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "行为克隆策略在多样化演示数据集上训练时，会学习到多种行为模式，其中一些模式在部署时可能不安全或不符合用户偏好。例如，在刀具交接任务中，策略可能学会刀锋朝前传递。传统方法如数据筛选需要完整重训练，而推理时引导则增加额外计算负担。因此，需要一种无需重训练且不增加推理开销的方法来抑制不期望的行为模式。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出了行为反克隆（Behavior Uncloning）这一高效的策略编辑框架，用于抑制已训练机器人策略中部署时不期望的模式，并采用部署成功率（SR）作为评估指标。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入了MoRE方法，通过蒸馏分类器引导的模式重定向信号到混合模式策略权重中，并加入保留损失以维持任务能力，支持单目标和多目标编辑。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在Diffusion Policy和π0.5 VLA骨干网络上、模拟和真实机器人任务中验证了MoRE的有效性，平均SR提升44个百分点，接近过滤数据重训练的性能，且无推理开销。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MoRE首先在原始混合策略的特征上训练一个轻量级行为模式分类器。然后，在编辑阶段，通过冻结的分类器反向传播重定向损失，仅对处于共享状态-动作区域的不期望模式样本施加梯度更新，同时使用保留损失维持期望模式的行为能力。编辑完成后，分类器被丢弃，编辑后的策略以原始推理路径部署，无需任何额外模块。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在四个模拟任务（Push-T、Push-Wall、Push-Pillars、Quadruped）和四个真实机器人任务上评估MoRE。实验结果表明，MoRE在Diffusion Policy骨干上平均SR从原始混合策略的39.6%提升至83.9%，优于对比的CPL和DynaGuide基线，并接近过滤数据重训练的性能。MoRE还展示了跨骨干网络、模式数量、机器人形态和真实部署的泛化能力。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "MoRE依赖于模式标签来训练分类器，这在实际应用中可能需要额外标注。此外，当前方法主要针对离散行为模式，未来工作可探索连续模式空间或更复杂的模式关系。另一个方向是将MoRE扩展到更通用的视觉-语言-动作模型，以处理更广泛的任务和模式。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "20. Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nChronos 提出了一种物理信息驱动的全历史框架，用于解决非马尔可夫长期操控问题。该框架将观测历史从辅助上下文提升为策略动态的隐状态，通过选择性状态空间模型传播因果历史状态，并利用二阶薛定谔桥生成更平滑、物理上更合理的机器人运动。实验表明，Chronos 在记忆依赖的操控任务上显著优于现有马尔可夫和记忆增强的 VLA 基线，同时参数量减少一个数量级。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "当前主流的视觉-语言-动作（VLA）和生成式模仿学习策略通常基于当前观测或短时间窗口进行决策，这种马尔可夫假设在记忆依赖的操控任务中失效：相同的观测在不同历史下可能需要不同的动作。例如，机器人移除杯子、检查并放回原位的任务中，移除前和放回后的瞬时图像几乎相同，但正确的下一步动作却不同。这种观测混淆问题导致策略无法区分任务阶段，因此需要一种将历史作为策略隐状态的框架。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "将长期模仿学习形式化为全历史状态令牌建模，通过记忆感知的感知-状态空间流水线实现每个物理步骤一个令牌的完整轨迹级信用分配。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出物理信息驱动的二阶薛定谔桥理论用于机器人动作生成，将动作块视为广义坐标，通过加速度场进行细化，提供更平滑、物理上更合理的生成范式。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "在 16 个模拟任务和 4 个真实世界实验中验证了 Chronos，在 RMBench 上以 0.3B 参数达到 73.6% 的平均成功率，超越马尔可夫 VLA 基线 π0.5 达 62.4 个百分点，同时参数量减少 10 倍。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Chronos 将策略分解为三个模块：感知模块在每个物理时间步将观测和本体感觉融合为一个状态令牌；时间模块通过选择性状态空间模型（SSM）在全轨迹上传播因果循环状态；动作模块首先通过隐式最大似然估计（IMLE）采样一个粗粒度的多模态动作先验，然后通过二阶薛定谔桥进行细化，该桥预测加速度场以生成平滑的动作块。训练时，所有时间步的损失通过完整的 SSM 计算图反向传播，实现长期信用分配。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Chronos 在 16 个模拟任务和 4 个真实世界实验上进行了评估，涵盖精密插入、通用操控和记忆依赖的长期控制。在 RMBench 上，Chronos 达到 73.6% 的平均成功率，超越 π0.5 达 62.4 个百分点（6.6 倍相对增益），同时参数量减少 10 倍；超越记忆 VLA Mem-0 达 22.8 个百分点，参数量减少 30 倍以上。在真实世界双臂实验中，使用单个 RGB 摄像头，Chronos 在四个任务上达到 78% 的平均成功率，其中三个记忆依赖任务达到 72%，而 π0.5 整体仅 7%，记忆依赖任务为 0%。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "Chronos 当前依赖于完整的演示轨迹进行训练，在部分可观测或动态变化的环境中可能面临挑战。未来工作可以探索更高效的在线适应机制，以及将框架扩展到多机器人协作场景。此外，虽然二阶薛定谔桥提供了物理合理性，但其计算开销在实时部署中仍需进一步优化。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_3",
+      "text": {
+        "content": "21. ViPSim: Collaborating Visual and Parameter Spaces for Consistent Long-Horizon Embodied World Models",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "【总体介绍】\nViPSim 是一种面向具身世界模型（EWM）的框架，旨在解决低维动作与高维视频合成之间的表征鸿沟，从而实现长程一致性生成。通过协同视觉空间（Visual Space）与参数空间（Parameter Space），ViPSim 将显式空间先验与精确数值驱动相结合，有效抑制轨迹漂移并保持机器人-物体交互的几何一致性。实验表明，该框架与多种生成骨干网络兼容，并在可变形物体操作、分布外场景及跨本体任务中展现出鲁棒性能。",
+        "link": null
+      }
+    },
+    {
+      "tag": "image",
+      "source_path": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260630_061405/papers/2606.28804v1/images/2606.28804v1_p3_1.png",
+      "width": 600,
+      "height": 350,
+      "align": "center",
+      "caption": {
+        "content": "ViPSim 在多种任务上的定性结果。第一行展示了非刚性物体操作中的长程一致性，ViPSim 抑制了累积误差并维持了结构完整性；第二行突出了跨本体泛化能力：仅在 Agibot 上训练，模型能准确模拟 Droid 在分布外环境中的动作，为具身评估提供了可靠基础。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "研究动机",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "具身世界模型（EWM）为视觉-语言-动作（VLA）系统提供了可扩展且无风险的评估范式，但其可靠性受限于低维动作与高维视频合成之间的表征鸿沟。现有方法在长程展开中常因缺乏几何对应关系而导致累积轨迹漂移和机器人-物体交互不一致，尤其在非刚性物体操作和高接触区域表现明显。因此，亟需一种能同时融合空间几何约束与数值运动引导的框架，以提升 EWM 的长期一致性与保真度。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "核心贡献",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提出 ViPSim，一种通过协同视觉空间与参数空间实现无漂移长程生成的具身世界模型，能处理可变形物体等复杂交互。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "引入双空间协作机制，将几何、形态与数值先验锚定在互补域中，确保生成序列同时遵循显式空间约束与精确数值引导。",
+                "link": null
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "提供全面实验证据，证明 ViPSim 在多种生成骨干网络上持续提升轨迹一致性，并在分布外场景与跨本体任务中展现鲁棒泛化能力。",
+                "link": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "方法概述",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "ViPSim 采用基于视频扩散模型的块状自回归生成框架。视觉空间通过像素对齐的动作映射、Plücker 嵌入的相机位姿、深度序列及机器人形态掩码，提供密集的结构化空间先验；参数空间则将原始动作序列（含四元数表示的姿态）与相机矩阵编码为结构化数值嵌入。双空间通过融合机制协作：视觉空间生成融合潜变量作为去噪骨干的输入，参数空间嵌入则通过交叉注意力注入，确保生成运动同时受几何边界与数值命令约束。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "实验说明",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "在 AgiBotWorld-Beta 数据集上选取 10 个代表性任务（含刚性与可变形物体交互），训练集含 1000 条轨迹，测试集为 94 个未见片段。ViPSim 集成到 UNet（DynamiCrafter）与 DiT（Wan2.2-TI2V-5B）两种骨干中，分别训练 40K 与 20K 迭代，生成 16 帧块（320×512 分辨率）。实验重点评估轨迹一致性、分布外泛化及跨本体迁移能力，并报告了端到端推理速度（每块 1.918 秒）。",
+        "link": null
+      }
+    },
+    {
+      "tag": "heading",
+      "style": "heading_4",
+      "text": {
+        "content": "局限与未来工作",
+        "link": null
+      }
+    },
+    {
+      "tag": "text",
+      "text": {
+        "content": "尽管 ViPSim 在长程一致性上表现优异，但其依赖预提取的深度与掩码先验，在在线推理中可能引入额外预处理开销。此外，当前框架主要针对单/双臂操作场景，对更复杂多机器人协作或动态环境交互的泛化能力尚待验证。未来工作可探索端到端学习空间先验、扩展至多智能体场景，并进一步优化推理效率以支持实时应用。",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    }
+  ]
+}
