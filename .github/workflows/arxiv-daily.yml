@@ -7,6 +7,10 @@ on:
         description: Optional max papers override
         required: false
         default: ""
+      last_n_days:
+        description: Optional lookback window in days
+        required: false
+        default: ""
       skip_zotero:
         description: Skip Zotero import
         required: false
@@ -118,6 +122,9 @@ jobs:
           args=()
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.max_papers }}" ]; then
             args+=(--max-papers "${{ inputs.max_papers }}")
+          fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.last_n_days }}" ]; then
+            args+=(--last-n-days "${{ inputs.last_n_days }}")
           fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.skip_zotero }}" = "true" ]; then
             args+=(--skip-zotero)
