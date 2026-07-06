@@ -22,6 +22,9 @@ def group_papers_by_date(papers: list[PaperRecord]) -> OrderedDict[str, list[Pap
 
 
 def render_markdown(manifest: RunManifest) -> str:
+    if manifest.request.list_only:
+        return _render_list_only_markdown(manifest)
+
     lines = [
         f"# {build_report_title(manifest)}",
         "",
@@ -50,6 +53,9 @@ def render_markdown(manifest: RunManifest) -> str:
 
 
 def render_feishu_payload(manifest: RunManifest) -> dict:
+    if manifest.request.list_only:
+        return _render_list_only_feishu_payload(manifest)
+
     content: list[dict] = [
         {
             "tag": "header",
@@ -89,6 +95,36 @@ def render_feishu_payload(manifest: RunManifest) -> dict:
             content.extend(_render_paper_blocks(counter, paper))
             counter += 1
 
+    return {"title": build_report_title(manifest), "content": content}
+
+
+def _render_list_only_markdown(manifest: RunManifest) -> str:
+    lines = [
+        f"# {build_report_title(manifest)}",
+        "",
+        "## 论文清单",
+        "",
+    ]
+    for paper in manifest.papers:
+        lines.append(f"- [{paper.title}](https://arxiv.org/abs/{paper.arxiv_id})")
+    return "\n".join(lines).strip() + "\n"
+
+
+def _render_list_only_feishu_payload(manifest: RunManifest) -> dict:
+    content: list[dict] = [
+        {
+            "tag": "header",
+            "style": "title_1",
+            "text": {"content": "📚 arXiv 论文清单", "link": None},
+        },
+        {"tag": "divider"},
+        {
+            "tag": "heading",
+            "style": "heading_2",
+            "text": {"content": "📋 论文清单", "link": None},
+        },
+        {"tag": "bullet_list", "items": [_paper_list_item(paper) for paper in manifest.papers]},
+    ]
     return {"title": build_report_title(manifest), "content": content}
 
 

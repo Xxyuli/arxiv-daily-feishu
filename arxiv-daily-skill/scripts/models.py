@@ -17,6 +17,7 @@ class RunRequest:
     auto_open_auth_browser: bool = True
     include_processed: bool = False
     skip_zotero: bool = False
+    list_only: bool = False
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

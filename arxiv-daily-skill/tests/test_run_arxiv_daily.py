@@ -254,6 +254,70 @@ class RunArxivDailyTests(unittest.TestCase):
             mocked_duplicate.assert_not_called()
             mocked_import.assert_not_called()
 
+    def test_execute_run_list_only_skips_assets_zotero_and_deepseek(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            request = RunRequest(
+                feishu_doc_url="https://example.feishu.cn/wiki/L578w46ZbiDckMkc8lIccpLHnVc",
+                topic_raw=None,
+                date=None,
+                last_n_days=None,
+                max_papers=None,
+                categories=["cs.CV"],
+                default_keywords=["vla"],
+                output_root=temp_dir,
+                auto_open_auth_browser=True,
+                include_processed=True,
+                skip_zotero=False,
+                list_only=True,
+            )
+            papers = [
+                PaperRecord(
+                    arxiv_id="2501.00001v1",
+                    title="Paper 1",
+                    authors=[],
+                    abstract="VLA abstract",
+                    categories=["cs.CV"],
+                    published_date="2026-03-18",
+                    score=1.0,
+                ),
+            ]
+            topic = TopicSpec(raw=None, keywords=["vla"], slug="vla")
+            date_range = DateRange(mode="today_visible", start="2026-03-18", end="2026-03-18")
+
+            with patch.object(run_arxiv_daily, "query_papers", return_value=(topic, date_range, papers)), patch.object(
+                run_arxiv_daily, "can_auto_publish", return_value=False
+            ), patch.object(
+                run_arxiv_daily, "enrich_paper_assets"
+            ) as mocked_assets, patch.object(
+                run_arxiv_daily, "import_all_papers"
+            ) as mocked_import, patch.object(
+                run_arxiv_daily, "load_deepseek_config"
+            ) as mocked_deepseek, patch.object(
+                run_arxiv_daily, "analyze_paper"
+            ) as mocked_analyze, patch.object(
+                run_arxiv_daily, "build_run_overview"
+            ) as mocked_overview, patch.object(
+                run_arxiv_daily, "save_rendered_outputs", return_value={"feishu_payload": str(Path(temp_dir) / "payload.json")}
+            ), patch.object(
+                run_arxiv_daily, "build_publish_plan", return_value={}
+            ), patch.object(
+                run_arxiv_daily, "save_publish_plan", return_value=None
+            ), patch.object(
+                run_arxiv_daily, "publish_via_local_bridge", return_value={"status": "skipped"}
+            ):
+                run_dir = run_arxiv_daily.execute_run(request)
+
+            self.assertIsNotNone(run_dir)
+            self.assertEqual(papers[0].status["pdf"], "skipped")
+            self.assertEqual(papers[0].status["assets"], "skipped")
+            self.assertEqual(papers[0].status["zotero"], "skipped")
+            self.assertEqual(papers[0].status["analysis"], "skipped")
+            mocked_assets.assert_not_called()
+            mocked_import.assert_not_called()
+            mocked_deepseek.assert_not_called()
+            mocked_analyze.assert_not_called()
+            mocked_overview.assert_not_called()
+
 
 if __name__ == "__main__":
     unittest.main()

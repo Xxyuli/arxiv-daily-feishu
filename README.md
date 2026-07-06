@@ -5,10 +5,8 @@
 It keeps the original local Codex skill untouched and adds a cloud execution path for:
 
 - querying the latest visible arXiv papers by topic
-- downloading PDFs and extracting images
-- analyzing papers with DeepSeek
-- optionally importing PDFs into Zotero via Jianguoyun
-- publishing the daily report to Feishu
+- publishing the daily paper list to Feishu
+- optionally running the older full report path with PDF assets, DeepSeek analysis, and Zotero import
 
 ## What This Repo Changes
 
@@ -27,7 +25,8 @@ Default behavior:
 
 - query arXiv RSS using the configured categories and keywords
 - skip already processed daily papers using the persisted `automation-state` branch
-- download PDFs, extract assets, analyze papers, and publish the report
+- run in `list_only` mode, publishing only paper titles and arXiv links
+- skip PDF downloads, image extraction, Zotero import, and DeepSeek analysis
 - write lightweight run state back to `automation-state`
 
 Feishu publishing behavior depends on the anchor URL:
@@ -56,15 +55,11 @@ The appended daily section uses a level-2 date heading, so you can create level-
 1. Create a private GitHub repository and push this repo.
 2. Add the required GitHub Actions secrets:
    - `ARXIV_DAILY_FEISHU_DOC_URL`
-   - `DEEPSEEK_API_KEY`
-   - `ZOTERO_API_KEY`
-   - `ZOTERO_USER_ID`
-   - `JIANGUOYUN_WEBDAV_URL`
-   - `JIANGUOYUN_WEBDAV_USER`
-   - `JIANGUOYUN_WEBDAV_PASSWORD`
    - `FEISHU_APP_ID`
    - `FEISHU_APP_SECRET`
    - optional: `ARXIV_DAILY_CONTACT_EMAIL`
+   - optional full-report mode: `DEEPSEEK_API_KEY`
+   - optional Zotero import: `ZOTERO_API_KEY`, `ZOTERO_USER_ID`, `JIANGUOYUN_WEBDAV_URL`, `JIANGUOYUN_WEBDAV_USER`, `JIANGUOYUN_WEBDAV_PASSWORD`
 3. Confirm the Feishu app has permission to write to the target resource.
 4. Run the workflow manually once for smoke testing.
 5. After the smoke test passes, keep using the built-in daily schedule or trigger manually when needed.
@@ -74,13 +69,11 @@ The appended daily section uses a level-2 date heading, so you can create level-
 Use the workflow dispatch inputs:
 
 - `max_papers = 1`
-- `skip_zotero = true`
 - `include_processed = false`
 
 This is the fastest way to validate:
 
 - dependency installation
-- DeepSeek connectivity
 - Feishu publishing
 - `automation-state` persistence
 
@@ -101,6 +94,11 @@ If you want to change the schedule later, edit:
 Prompt template:
 
 - [default_prompt.md](arxiv-daily-skill/references/default_prompt.md)
+
+`list_only` mode:
+
+- Enabled in [.github/workflows/arxiv-daily.yml](.github/workflows/arxiv-daily.yml) with `ARXIV_DAILY_LIST_ONLY: "1"`.
+- To restore the older full report path, set `ARXIV_DAILY_LIST_ONLY` to `"0"` and configure DeepSeek and Zotero secrets as needed.
 
 Feishu report rendering and document block structure:
 

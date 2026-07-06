@@ -34,6 +34,7 @@ jobs:
       ARXIV_DAILY_FEISHU_DOC_URL: ${{ secrets.ARXIV_DAILY_FEISHU_DOC_URL }}
       ARXIV_DAILY_DEFAULT_KEYWORDS: vision language action model,vision-language-action,vla
       ARXIV_DAILY_CATEGORIES: cs.CV,cs.AI,cs.LG,cs.CL,cs.RO
+      ARXIV_DAILY_LIST_ONLY: "1"
       ARXIV_DAILY_ZOTERO_ROOT_COLLECTION: arxiv-daily
       ARXIV_DAILY_CONTACT_EMAIL: ${{ secrets.ARXIV_DAILY_CONTACT_EMAIL }}
       ARXIV_DAILY_OUTPUT_ROOT: ${{ github.workspace }}/automation-state/automation_runs

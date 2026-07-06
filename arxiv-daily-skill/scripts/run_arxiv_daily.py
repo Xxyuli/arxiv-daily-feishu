@@ -37,6 +37,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--output-root")
     parser.add_argument("--include-processed", action="store_true")
     parser.add_argument("--skip-zotero", action="store_true")
+    parser.add_argument("--list-only", action="store_true")
     parser.add_argument("--open-auth-browser", dest="open_auth_browser", action="store_true")
     parser.add_argument("--no-open-auth-browser", dest="open_auth_browser", action="store_false")
     parser.set_defaults(open_auth_browser=None)
@@ -81,6 +82,9 @@ def build_request(args: argparse.Namespace) -> RunRequest:
         auto_open_auth_browser = _parse_bool(os.getenv("ARXIV_DAILY_AUTO_OPEN_FEISHU_AUTH"))
     if auto_open_auth_browser is None:
         auto_open_auth_browser = True
+    list_only = bool(getattr(args, "list_only", False))
+    if not list_only:
+        list_only = bool(_parse_bool(os.getenv("ARXIV_DAILY_LIST_ONLY")))
     return RunRequest(
         feishu_doc_url=feishu_doc_url,
         topic_raw=topic_raw,
@@ -93,6 +97,7 @@ def build_request(args: argparse.Namespace) -> RunRequest:
         auto_open_auth_browser=auto_open_auth_browser,
         include_processed=bool(getattr(args, "include_processed", False)),
         skip_zotero=bool(getattr(args, "skip_zotero", False)),
+        list_only=list_only,
     )
 
 
@@ -152,64 +157,78 @@ def execute_run(request: RunRequest) -> Path | None:
             save_manifest(manifest, run_dir / "manifest.json")
             return run_dir
 
-    print("Downloading PDFs and extracting assets...", flush=True)
-    for index, paper in enumerate(manifest.papers, start=1):
-        try:
-            print(f"[assets {index}/{len(manifest.papers)}] {paper.arxiv_id}", flush=True)
-            enrich_paper_assets(paper, work_dir)
-        except Exception as exc:
-            paper.status["pdf"] = "failed"
-            paper.status["assets"] = "failed"
-            paper.errors.append(str(exc))
-    manifest.stats["images_found"] = sum(
-        1 for paper in manifest.papers if paper.image_path or paper.result_image_path
-    )
-    manifest.status = "assets_ready"
-    save_manifest(manifest, run_dir / "manifest.json")
-
-    if manifest.papers and not request.skip_zotero:
-        try:
-            print("Importing papers into Zotero...", flush=True)
-            zotero_result = import_all_papers(manifest.papers, date_range, topic)
-            manifest.zotero.update(zotero_result)
-        except Exception as exc:
-            manifest.errors.append(f"zotero import failed: {exc}")
-            for paper in manifest.papers:
-                if paper.status["zotero"] == "pending":
-                    paper.status["zotero"] = "failed"
-                    paper.errors.append(str(exc))
-    elif request.skip_zotero:
-        manifest.zotero["skipped"] = True
+    if request.list_only:
+        print("List-only mode: skipping PDF downloads, Zotero import, and DeepSeek analysis.", flush=True)
         for paper in manifest.papers:
-            if paper.status["zotero"] == "pending":
-                paper.status["zotero"] = "skipped"
-    manifest.status = "zotero_processed"
-    save_manifest(manifest, run_dir / "manifest.json")
-
-    try:
-        api_key, base_url, model = load_deepseek_config()
-        prompt_text = load_prompt(prompt_path)
-        manifest.status = "analysis_processing"
+            paper.status["pdf"] = "skipped"
+            paper.status["assets"] = "skipped"
+            paper.status["zotero"] = "skipped"
+            paper.status["analysis"] = "skipped"
+        manifest.zotero["skipped"] = True
+        manifest.stats["images_found"] = 0
+        manifest.stats["analysis_failed"] = 0
+        manifest.stats["run_overview"] = f"本次共收录 {len(manifest.papers)} 篇论文。"
+        manifest.status = "list_only_ready"
         save_manifest(manifest, run_dir / "manifest.json")
-        print("Running DeepSeek analysis...", flush=True)
+    else:
+        print("Downloading PDFs and extracting assets...", flush=True)
         for index, paper in enumerate(manifest.papers, start=1):
             try:
-                print(f"[analysis {index}/{len(manifest.papers)}] {paper.arxiv_id}", flush=True)
-                paper.analysis = analyze_paper(paper, api_key, base_url, model, prompt_text)
-                paper.status["analysis"] = "ok"
+                print(f"[assets {index}/{len(manifest.papers)}] {paper.arxiv_id}", flush=True)
+                enrich_paper_assets(paper, work_dir)
             except Exception as exc:
-                paper.status["analysis"] = "failed"
+                paper.status["pdf"] = "failed"
+                paper.status["assets"] = "failed"
                 paper.errors.append(str(exc))
-                paper.analysis = None
+        manifest.stats["images_found"] = sum(
+            1 for paper in manifest.papers if paper.image_path or paper.result_image_path
+        )
+        manifest.status = "assets_ready"
+        save_manifest(manifest, run_dir / "manifest.json")
+
+        if manifest.papers and not request.skip_zotero:
+            try:
+                print("Importing papers into Zotero...", flush=True)
+                zotero_result = import_all_papers(manifest.papers, date_range, topic)
+                manifest.zotero.update(zotero_result)
+            except Exception as exc:
+                manifest.errors.append(f"zotero import failed: {exc}")
+                for paper in manifest.papers:
+                    if paper.status["zotero"] == "pending":
+                        paper.status["zotero"] = "failed"
+                        paper.errors.append(str(exc))
+        elif request.skip_zotero:
+            manifest.zotero["skipped"] = True
+            for paper in manifest.papers:
+                if paper.status["zotero"] == "pending":
+                    paper.status["zotero"] = "skipped"
+        manifest.status = "zotero_processed"
+        save_manifest(manifest, run_dir / "manifest.json")
+
+        try:
+            api_key, base_url, model = load_deepseek_config()
+            prompt_text = load_prompt(prompt_path)
+            manifest.status = "analysis_processing"
             save_manifest(manifest, run_dir / "manifest.json")
-        manifest.stats["analysis_failed"] = sum(1 for paper in manifest.papers if paper.status["analysis"] != "ok")
-        print("Building run overview...", flush=True)
-        manifest.stats["run_overview"] = build_run_overview(manifest.papers, api_key, base_url, model)
-    except Exception as exc:
-        manifest.errors.append(f"deepseek setup failed: {exc}")
-        manifest.stats["run_overview"] = "🤖 运行概览：本次运行生成了论文清单和本地素材，但 DeepSeek 分析阶段未完成。"
-    manifest.status = "analysis_processed"
-    save_manifest(manifest, run_dir / "manifest.json")
+            print("Running DeepSeek analysis...", flush=True)
+            for index, paper in enumerate(manifest.papers, start=1):
+                try:
+                    print(f"[analysis {index}/{len(manifest.papers)}] {paper.arxiv_id}", flush=True)
+                    paper.analysis = analyze_paper(paper, api_key, base_url, model, prompt_text)
+                    paper.status["analysis"] = "ok"
+                except Exception as exc:
+                    paper.status["analysis"] = "failed"
+                    paper.errors.append(str(exc))
+                    paper.analysis = None
+                save_manifest(manifest, run_dir / "manifest.json")
+            manifest.stats["analysis_failed"] = sum(1 for paper in manifest.papers if paper.status["analysis"] != "ok")
+            print("Building run overview...", flush=True)
+            manifest.stats["run_overview"] = build_run_overview(manifest.papers, api_key, base_url, model)
+        except Exception as exc:
+            manifest.errors.append(f"deepseek setup failed: {exc}")
+            manifest.stats["run_overview"] = "🤖 运行概览：本次运行生成了论文清单和本地素材，但 DeepSeek 分析阶段未完成。"
+        manifest.status = "analysis_processed"
+        save_manifest(manifest, run_dir / "manifest.json")
 
     print("Rendering local report artifacts...", flush=True)
     outputs = save_rendered_outputs(manifest, run_dir)
