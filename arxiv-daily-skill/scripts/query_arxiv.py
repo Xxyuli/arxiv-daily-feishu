@@ -68,6 +68,17 @@ def fetch_today_visible_candidates(categories: list[str]) -> list[dict]:
     return candidates
 
 
+def fetch_rss_candidates_for_range(categories: list[str], date_range: DateRange) -> list[dict]:
+    start_boundary = datetime.strptime(date_range.start, "%Y-%m-%d").date()
+    end_boundary = datetime.strptime(date_range.end, "%Y-%m-%d").date()
+    candidates: list[dict] = []
+    for candidate in fetch_today_visible_candidates(categories):
+        published = _extract_published_date(candidate["entry"])
+        if start_boundary <= published <= end_boundary:
+            candidates.append(candidate)
+    return candidates
+
+
 def fetch_candidates(categories: list[str], date_range: DateRange) -> list[dict]:
     start_boundary = datetime.strptime(date_range.start, "%Y-%m-%d").date()
     end_boundary = datetime.strptime(date_range.end, "%Y-%m-%d").date()
@@ -219,7 +230,12 @@ def query_papers(request: RunRequest) -> tuple[TopicSpec, DateRange, list[PaperR
     if date_range.mode == "today_visible":
         candidates = fetch_today_visible_candidates(request.categories)
     else:
-        candidates = fetch_candidates(request.categories, date_range)
+        try:
+            candidates = fetch_candidates(request.categories, date_range)
+        except requests.HTTPError as exc:
+            if getattr(exc.response, "status_code", None) != 429:
+                raise
+            candidates = fetch_rss_candidates_for_range(request.categories, date_range)
 
     dedup: dict[str, PaperRecord] = {}
     for candidate in candidates:

@@ -1,6 +1,7 @@
 import sys
 import unittest
 import os
+import requests
 from datetime import datetime
 from pathlib import Path
 from types import SimpleNamespace
@@ -260,6 +261,36 @@ class ArxivRequestTests(unittest.TestCase):
         self.assertEqual(date_range.mode, "today_visible")
         self.assertEqual(len(papers), 1)
         self.assertEqual(papers[0].arxiv_id, "2603.12345v2")
+
+    def test_query_papers_falls_back_to_rss_when_api_is_rate_limited(self):
+        request = SimpleNamespace(
+            topic_raw=None,
+            default_keywords=["vision language action model", "vision-language-action", "vla"],
+            date=None,
+            last_n_days=5,
+            categories=["cs.CV"],
+            max_papers=None,
+        )
+        entry = SimpleNamespace(
+            id="http://arxiv.org/abs/2603.12345v1",
+            title="A Vision-Language-Action Model Paper",
+            summary="A VLA system for manipulation.",
+            published=datetime.now().date().isoformat(),
+            authors=[],
+            tags=[],
+        )
+        error = requests.HTTPError("429 Client Error")
+        error.response = SimpleNamespace(status_code=429)
+
+        with mock.patch("query_arxiv.fetch_candidates", side_effect=error), mock.patch(
+            "query_arxiv.fetch_rss_candidates_for_range", return_value=[{"entry": entry, "category": "cs.CV"}]
+        ) as mocked_fallback:
+            _, date_range, papers = query_papers(request)
+
+        self.assertEqual(date_range.mode, "last_n_days")
+        mocked_fallback.assert_called_once()
+        self.assertEqual(len(papers), 1)
+        self.assertEqual(papers[0].arxiv_id, "2603.12345v1")
 
     def test_extract_published_date_supports_rss_format(self):
         entry = SimpleNamespace(published="Wed, 18 Mar 2026 12:34:56 GMT")
