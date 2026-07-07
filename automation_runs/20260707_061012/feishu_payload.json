@@ -1,0 +1,435 @@
+{
+  "title": "2026-07-07",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PixelPilot: Scalable Vision-Language-Action Models for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04637v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Verifier-free Test-Time Sampling for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.05681v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CoRE-VLA: Towards Scalable and Robust Vision-Language-Action Modeling via Conditional Routing of Experts",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03693v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Do Vision-Language-Action Models Mean What They Say? On the Role of Faithfulness in Embodied Reasoning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04681v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Fixed to Free Cameras: Calibration-Free View-Robust Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.05396v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AnchorVLA: Bridging Discrete Decisions and Continuous Trajectories for Vision-Language-Action Planning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03182v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DREAMSTEER: Latent World Models Can Steer VLA Policies During Deployment Without Any Finetuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.02865v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DynaWM: A Base-VLA-Guided World Foundation Model for Moving-Object Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.02604v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Exp2VLA: Enabling Vision-Language-Action for Drone Navigation from Expert Demonstrations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03146v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Green for Go, Red for No: Visual Grounding via Semantic Segmentation for VLA Navigation Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.05122v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03449v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Look Before You Leap: Distilling Tree Search into Action Evaluation for Frozen VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03751v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SEAM: Smooth Execution of Action-Chunked Motion for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04609v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Simple-to-Complex Structured Demonstrations for Vision-Language-Action Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04591v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TACO: TActile World Model as a Self-COrrector forScalable VLA Post-Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.02840v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think Proprioceptively: State-Grounded Visual Token Selection for VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.06575v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA Grounder: Language-Conditioning Space Optimization for Black-Box VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04517v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "XS-VLA: Coupling Coarse-grained Spatial Distillation with Latent Flow Matching for Lightweight Robotic Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04171v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Present but Not Remembered: Auditing How Frozen VLAs Encode, Deploy, and Steer Visual History",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03372v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WorldBagel: Uncovering the Power of Unified Multimodal Models for Vision-Language-Action-World Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03461v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "!Imperio, smolVLA: The Implications of Data Poisoning on Open Source Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04146v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CLEAR: Closed-Loop Reinforcement Learning at Scale for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.02841v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.05377v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DSWAM: A Dual-System World Action Foundation Model for Fine-Grained Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04927v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Feeling the Unexpected: ResTacVLA for Contact-Rich Manipulation via Residual Tactile Representation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03387v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PRISM: Personalized Robotic Dataset Generation via Image-based Scene and Motion Synthesis",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.04880v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Embodied Operators and Benchmarking: Toward Reusable and Deployable Embodied Intelligence Systems",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.03283v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MetricAnything: Scaling Metric Depth Pretraining with Noisy Heterogeneous Sources",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.22054v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Utonia: Toward One Encoder for All Point Clouds",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.03283v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
