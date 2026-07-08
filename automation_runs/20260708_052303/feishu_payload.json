@@ -1,0 +1,113 @@
+{
+  "title": "2026-07-08",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06370v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06256v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06564v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06442v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Foundation to Application: Improving VLA Models in Practice",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06403v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Optimal Transport Q-Learning for Flow Policy Steering and Acceleration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06262v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
