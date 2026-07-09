@@ -1,0 +1,169 @@
+{
+  "title": "2026-07-09",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.07608v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2512.05693v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Vision Language Action (VLA) Models for Unmanned Aerial Robotics and Bimanual Manipulation: A Review",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06706v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VOTE: Vision-Language-Action Optimization with Trajectory Ensemble Voting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2507.05116v5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Pelican-VLA 0.5: Attending Before Acting Benefits Generalization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06655v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Multi-Agent Robotic Control with Onboard Vision-Language Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.07403v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NativeMEM: Native Memory Compression for Long-Horizon Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.06678v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Smooth Operator: A Real-Time Sampling-Based Algorithm for Kinematic Hand Retargeting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.07491v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Initiation Safety: A Missing Dimension in Generalist-Robot Safety",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.07420v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.07287v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
