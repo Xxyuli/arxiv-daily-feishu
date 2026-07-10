@@ -1,0 +1,113 @@
+{
+  "title": "2026-07-10",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WCog-VLA: A Dual-Level World-Cognitive Vision-Language-Action Model for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08375v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FabriVLA: A Lightweight Vision-Language-Action Model for Precise Multi-Task Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08575v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08448v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LEEVLA: Seeing What Matters in Latent Environment Evolution for Vision-Language-Action",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08182v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Post-Training in End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08072v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TFP: Temporally Conditioned Memory-Fusion Policies for Visuomotor Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08283v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
