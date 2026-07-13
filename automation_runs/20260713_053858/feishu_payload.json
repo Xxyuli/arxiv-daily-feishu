@@ -1,0 +1,99 @@
+{
+  "title": "2026-07-13",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CLAP: Direct VLM-to-VLA Adaptation via Language-Action Grounding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08974v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Act, Sense, Act: Learning Active Perception from Large-Scale Egocentric Human Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.04600v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning More from Less: Reinforcement Learning from Hindsight",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.09042v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PAC-ACT: Post-training Actor-Critic for Action Chunking Transformers",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.09590v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Prompt-Driven Exploration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.08837v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
