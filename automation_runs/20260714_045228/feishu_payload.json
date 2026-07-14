@@ -1,0 +1,197 @@
+{
+  "title": "2026-07-14",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TS-Mask VLA: 2D Temporal-Spatial Masking for Vision-Language-Action Model with Effective Bridging",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.09818v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.10172v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "See like a Robot: Robot-Centric Pointmaps for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.11498v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActiveFly-Bench: Aligning Embodied Question Answering with Vision-Language-Action for Aerial Embodied Perception",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.10180v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Maximizing Human Efficiency in Large-Scale Robot Post-Training via VLAC-Cut Guided Pipeline",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.09776v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards Predictive, Aligned, and Scalable Robot Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.11270v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VIA: Visual Interface Agent for Robot Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.11119v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.10350v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Artificial Foveated Perception for Mitigating Shortcut Learning in Robotic Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.10655v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EgoSteer: A Full-Stack System Towards Steerable Dexterous Manipulation from Egocentric Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.09701v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From World Action Models to Embodied Brains: A Roadmap for Open-World Physical Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.11689v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.10504v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
