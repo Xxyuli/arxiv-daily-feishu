@@ -1,0 +1,155 @@
+{
+  "title": "2026-07-15",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.08862v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ExToken: Structured Exploration for Efficient Vision-Language-Action Reinforcement Fine-tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12931v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reducing Temporal Redundancy for Efficient Vision-Language-Action Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12287v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TrustVLA: Mechanism-Guided Inference-Time Defense Against Vision-Language-Action Backdoors",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12571v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VistaVLA: Geometry- and Semantic-Aware 3D Gaussian-Grounded VLA for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12356v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ChunkFlow: Towards Continuity-Consistent Chunked Policy Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12992v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Jetson-PI: Towards Onboard Real-Time Robot Control via Foresight-Aligned Asynchronous Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12659v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FlowWAM: Optical Flow as a Unified Action Representation for World Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13017v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UR-VC: Unsupervised Robotic Value Correction for Time-Derived Progress Proxies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.12892v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
