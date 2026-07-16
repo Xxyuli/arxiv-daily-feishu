@@ -1,0 +1,155 @@
+{
+  "title": "2026-07-16",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "S-squared-VLA: Decoupling Semantic and Spatial Streams in Vision-Language-Action Models for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13926v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Tactile Modality Fusion for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.14604v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13429v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "An Empirical Study on Stage-Information Interfaces for VLA Fine-Tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13605v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Vision Overrides Language: Evaluating and Mitigating Counterfactual Failures in VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.17659v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HRIBench: Benchmarking Interaction-Centric Human-Robot Collaboration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13056v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning Robust Execution in Robotic Manipulation with Agentic Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13818v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Semantic Anchoring for Robotic Action Representations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13597v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UESF-Bench: Benchmarking and Probing for Unified Embodied Seeking and Following",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.13621v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
