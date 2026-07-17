@@ -1,0 +1,225 @@
+{
+  "title": "2026-07-17",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CosFly-VLA: A Spatially Aware Vision-Language-Action Model for UAV Tracking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15004v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Safe-Night VLA: Seeing the Unseen via Thermal-Perceptive Vision-Language-Action Models for Safety-Critical Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.05754v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Action QFormer: Structured Representation Shaping under Action Supervision in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14635v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DiMaS: Distribution Matching for Steering Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14280v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14739v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Lights, Camera, Malfunction: When Illumination Robustness Leaves VLA Models Blind to Color",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14698v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Never Too Late for Force: Accelerating VLA Post-Training with Reactive Force Injection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14236v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reflex: Real-Time VLA Control through Streaming Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14695v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Representation-Aligned Tactile Grounding for Contact-Rich Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14609v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards Human-like Physical Intelligence: LifelongVision-Language-Action Learning for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14852v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14997v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.14183v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboTTT: Context Scaling for Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15275v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Video = World + Event Stream",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15038v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
