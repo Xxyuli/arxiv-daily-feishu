@@ -1,0 +1,141 @@
+{
+  "title": "2026-07-20",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MindDrive: A Vision-Language-Action Model for Autonomous Driving via Online Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2512.13636v4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15330v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AC-VLA: Robust Out-of-Distribution Action Execution via Compositional Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15714v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "JoyNexus: Service-Oriented Multi-Tenant Post-Training for VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.16074v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dichotomous Diffusion Policy Optimization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.00898v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "IMBench: A Benchmark for Intuitive Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15641v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think at 5 Hz, Act at 20 Hz: Asynchronous Fast-Slow Vision-Language-Action Inference for Closed-Loop Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15621v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision-Language guided Egocentric 3D Hand Pose Forecasting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.15890v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
