@@ -1,0 +1,85 @@
+{
+  "title": "2026-07-24",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HyWorldVLA: A Vision-Language-Action Model with Hybrid World Modeling for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.20988v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.21588v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.04910v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Emergent Compositional Skills in Mixture-of-Experts VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.20771v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
