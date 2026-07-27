@@ -1,0 +1,43 @@
+{
+  "title": "2026-07-27",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Addressing the Orchestration Gap in Generalist Robots via Physical Agency",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.21725v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
