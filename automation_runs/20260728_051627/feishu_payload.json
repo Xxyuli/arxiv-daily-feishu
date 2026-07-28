@@ -1,0 +1,211 @@
+{
+  "title": "2026-07-28",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.05147v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "{\\tau}: Learning Touch-Augmented Vision-Language-Action Models from Future Visual Supervision",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.24485v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Motion-Aware Vector Quantization Framework with Centroid Reuse for Efficient VLA Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.24148v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Real2Sim2Real for Vision-Language-Action Manipulation: An AMD ROCm-Based Pipeline",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.22997v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Few Words Go a Long Way: Language Guided Robot Policy Synthesis",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.23784v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2512.01031v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Data Pyramid for Embodied Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.24744v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DeVA: Decoupled Video-Action Model with physical guidance for robot policy learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.24159v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FutureRTC: Real-Time Robot Execution with Anticipatory-Conditioned Action Chunking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.24008v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MulRobBench: A Decision-Level Benchmark for Safe and Security-Policy-Compliant Multimodal UAV Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.23870v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2512.24125v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LabRobFail: A Benchmark for Robotic Failure Analysis in Chemical Self-driving Laboratories",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.23704v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WCM: World-Cognition Model for Generalizable Human-Robot Interaction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.22999v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
