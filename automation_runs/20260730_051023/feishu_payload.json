@@ -1,0 +1,141 @@
+{
+  "title": "2026-07-30",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.26991v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Explicit Kinematic Guidance from Analytic Concepts for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.26513v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.27205v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Route by Kinematics, Act by Observation: Kinematics-Supervised Expert Routing in MoE-Augmented VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.26807v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.26789v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DLAM: Distributional Latent Actions with Temporal Constraints",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.27138v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CG-World: A Large-Scale World-State Dataset and Protocol for World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.26452v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TiPToP: A Modular Open-Vocabulary Robot Manipulation System That Plans",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.09971v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
