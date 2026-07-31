@@ -1,0 +1,85 @@
+{
+  "title": "2026-07-31",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RedFlow: Redirect Failure into Action-Level Corrections for Flow-matching VLA Policy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.27782v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Cross-Embodiment Transfer via Behavior-Aligned Representations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.27549v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboBRIDGE: A Modular Framework for Bridging Policies to Robust Real-World Robotic Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.27881v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.28625v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
