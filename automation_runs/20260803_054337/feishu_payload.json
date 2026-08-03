@@ -1,0 +1,113 @@
+{
+  "title": "2026-08-03",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FibVLA: An Efficient Temporal Vision-Language-Action Model with Fibonacci Sampling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.29596v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActFovea: Runtime Safeguarding for VLA Policies via Spatiotemporal Visual-Action Consistency",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.29169v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Safe Vision Language Action Models via Barrier Enhanced Flow Matching",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.29569v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.29613v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CLIFT: Turning Gemini Robotics On-Device into Humanoid Specialists via Non-Invasive Closed-Loop Iterative Fine-Tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.29172v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Unlearning Fails: Reliable Data Deletion under Post-Training in Agent Networks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.28829v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
