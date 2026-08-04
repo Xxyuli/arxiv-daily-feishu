@@ -1,0 +1,365 @@
+{
+  "title": "2026-08-04",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Grounded Semantic Re-Binding for Robust Instruction Generalization in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.02497v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.15257v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hermite Curves as Trajectory Priors for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01265v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.00569v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Uncovering and Mitigating Positional Blind Spots in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01573v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.02197v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ChainVLA: Chaining Vision-Language-Action Queries through a Unified Execution State for Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.02326v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning Panorama-Aware VLA for Mobile Manipulation with Whole-Body Teleoperation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.02257v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01826v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "The Gate, Not the Cache: Gate Provenance Bounds the Closed-Loop Reliability of Training-Free VLA Token Skipping",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.00391v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLAGuard: A Framework for Evaluating and Mitigating Physical Attention Hijacking in Vision-Language-Action Robots within Wireless Sensor Networks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01028v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WAM-Diff2: Hierarchical AR-to-Diffusion Distillation for Highly Efficient Autonomous Driving VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01035v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01066v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ReTouch: Empowering Contact-Rich Dexterous Manipulation with Online-Refined Tactile Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01824v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Action Chunk Scheduling for Batched Robot Policy Serving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.00337v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Demystifying When and Why VLAs Fail in Contact-Rich Tasks and How to Fix Them",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01402v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01381v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.02580v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Representational Complementarity to Dual Systems: Synergizing VLM and Vision-Only Backbones for End-to-End Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.10719v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RL Bootstrapping of OpenVLA-OFT for a Novel Robot Embodiment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01013v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards General Language-Conditioned Latent Safety Filters",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.00315v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01851v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01690v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Spline Policy: A Structured Representation for Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.07386v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
