@@ -1,0 +1,155 @@
+{
+  "title": "2026-08-05",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "How Should Vision-Language-Action Models Use Proprioceptive State?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03052v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03231v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Track4Action: Distilling World-Centric 3D Tracker into Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03727v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ValueFormer: A Causal Transformer Value Function with Stage-Aware Labels for Semi-Autonomous Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.02958v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03483v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.01755v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DRIFT: Derailing Denoising Trajectories of Flow-Matching VLAs with Adversarial Patch Attack",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03207v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhyAI: Real-Time Physical AI at the Edge, Scalable Rollouts in the Cloud",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03682v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Unified Visuomotor Targets: Supervising VLAs Beyond Physical Actions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.03563v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
