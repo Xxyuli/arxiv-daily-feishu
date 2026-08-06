@@ -1,0 +1,169 @@
+{
+  "title": "2026-08-06",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Mind-VLA: Instruction-Aware Spatial Representation Alignment for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04633v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CofactVLA: Deconfounding Vision-Language-Action Models via Counterfactual Intervention",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04396v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Explicit Language Memory for Long-Horizon Planning in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04765v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.05042v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Deltoris: Enabling Real-time VLA Inference in Embodied AI via Bit-level Sparsity and Speculative Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04428v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Suppression Sticks, Locality Is Fragile: A Closed-Loop Target-and-Control Audit of Task-Vector Negation in VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04692v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SAFECAST: Robust Failure Detection for VLA Policies with Contrast-Set Training and Calibration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04246v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GUARD: Grounding Uncertainty and Ablation-Based Risk Detection for Diffusion-Based VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04510v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Retrieve in Time, Correct in Frequency",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04527v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.04196v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
