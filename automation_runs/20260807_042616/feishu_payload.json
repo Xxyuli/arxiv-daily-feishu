@@ -1,0 +1,141 @@
+{
+  "title": "2026-08-07",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.05738v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.06374v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.05999v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reinforcing Action Policies by Prophesying",
+                "link": {
+                  "url": "https://arxiv.org/abs/2511.20633v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SkillMemo: Expert-guided Skill Memory Framework for Compositional Embodied Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.05970v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "The Geometry of Flow-Matching Uncertainty: A Cost-free Uncertainty Proxy and Its Application in Flow-based VLA Failure Detection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.27933v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.05369v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "$\\omega$-0: A Latent Predictive World Action Model for Concurrent Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.06375v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
