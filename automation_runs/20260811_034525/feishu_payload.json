@@ -1,0 +1,141 @@
+{
+  "title": "2026-08-11",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AtlasVLA: Persistent World-Ego State Modeling for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.06729v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Depth-Wise Probing and Pruning of the Planning Token in a Driving Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.07361v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2511.18112v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.07314v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Cross-View Action Consistency for Camera-Robust Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.06965v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CrossTracer: Cross-Embodiment Navigation via VLA Model Reasoning and Trace Residuals Adapting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.06688v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fast and Accurate: An Adaptive VLA Inference Framework through Environment-aware Model Selection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.06434v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.07267v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
