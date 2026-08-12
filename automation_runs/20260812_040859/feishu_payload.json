@@ -1,0 +1,127 @@
+{
+  "title": "2026-08-12",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hidden in Plain Sight: Diffusion-Based Unrestricted Robotic Attacks on Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10393v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10484v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Neural Introspection Gating for Adaptive KV-Cache Reuse in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10824v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "XCoT-VLA: Executable Chain-of-Thought for Vision-Language-Action Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10976v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DriveVLA-M0: Failure-Aware Memory Augmentation for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10413v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Embodied Multimodal Grounding for Open-Vocabulary Mobile Manipulation via Semantic 3D Gaussian Splatting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10756v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TCAM for Autonomous Deformable Manipulation: The RMC2 Champion System for WBCD 2026 Track 4",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.10718v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
