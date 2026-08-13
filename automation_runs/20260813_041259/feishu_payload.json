@@ -1,0 +1,141 @@
+{
+  "title": "2026-08-13",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.06710v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "StellaVLA: In-Context Structured Demonstration for Generalizable Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.11671v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VANE: Reliable Test-Time Training for Vision-Language-Action Models via Future Visual Representation Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.09448v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "G0.5: One Autoregressive Stream for Robot Reasoning and Action",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.11739v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Policy-Induced Hand Priors in Humanoid Dual-Arm Manipulation: Diagnosing and Mitigating Initial-Pose Dependence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.11769v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "World Tokens: Enhancing Embodied Policies with Training-Time World Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.09730v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Adaptation of Generalist Robot Policies with Minimal Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.11363v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DreamFly: Causal Memory and Receding-Horizon Diffusion Planning for Aerial Vision-Language Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.12308v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
