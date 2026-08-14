@@ -1,0 +1,141 @@
+{
+  "title": "2026-08-14",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FIRE-VLA: Failure-Informed Self-Evolution for Vision-Language-Action Models in Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.13395v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UniTexture: Cross-Task Universal Adversarial Textures for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.13453v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Decoding Task Progress from VLA Representations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.13474v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FlashDrive: Flash Vision-Language-Action Inference for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.12932v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Temporal GRPO: Beyond Trajectory-Level Credit in Vision-Language-Action Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.13026v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.12854v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.12416v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Scaling Automatic Research Agents via World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.12564v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
