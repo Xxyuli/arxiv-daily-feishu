@@ -1,0 +1,169 @@
+{
+  "title": "2026-08-20",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LIBERO-VIFO: Benchmarking the Capability and Safety of Visual Cue Following in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17600v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EATR-Stereo: Embodiment-Aware Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17453v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Inference-Time Attention Steering for Vision-Language-Action Driving Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17095v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17423v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Plug-and-Play Traffic Element Awareness for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.18035v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CompCPZ: Preserving Multi-Modal Intent in Language-Guided Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17717v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Q-Learning With World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17163v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reuse Before You Retrieve: Diagnosing Headroom and Complementarity for Test-Time Augmentation of Embodied Multimodal Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17484v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Teach and Grow: An Agent-Centered Architecture for General Robot Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17209v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Calibrated Predictive Safety for Heterogeneous Robots: An Action-Conditioned JEPA Framework with Model-Based Safety Shields",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.17496v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
