@@ -1,0 +1,85 @@
+{
+  "title": "2026-08-21",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GS-VLA: Plug-and-Play Viewpoint Canonicalization for Frozen VLA Policies via Gaussian Splatting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.19066v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Role-Conditioned Sub-Token Routing for Efficient Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.18410v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "The Embodiment Gap in Robot Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.18433v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.19161v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
