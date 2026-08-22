@@ -1,0 +1,99 @@
+{
+  "title": "2026-08-22",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HBVLA: Pushing 1-Bit Post-Training Quantization for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.13710v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EXIMO: VLM Guided Exploration of VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.19891v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OrthoSkillVLA: Continual Skill Learning via Gradient-Informed Skill Subspace Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.19589v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fine-Tuning VLAs with Self-Demonstrated Generative Control for Multi-Task Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.19490v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Planning-Oriented End-to-End Autonomous Driving: Architectures, Evaluation, and Emerging Paradigms",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20111v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
