@@ -1,0 +1,141 @@
+{
+  "title": "2026-08-25",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Logic-VLA: A Temporal Logic Conditioned Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20556v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CertVLA: Certified Defense against Physical Visual Attacks for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20791v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Just Noticeable Difference Modeling for Token Compression in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.21247v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Collaborative Multi-Modality Interaction for VLA-based End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20890v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20735v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Is Multimodal Speculative Decoding Ready for Diffusion-Based Parallel Drafting? A Survey and Empirical Diagnosis",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20743v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EndoLIFT: Language-Disambiguated Latent-Conditioned Rectified Flow for Bidirectional Endoscopic Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.20478v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.21031v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
