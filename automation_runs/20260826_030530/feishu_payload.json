@@ -1,0 +1,197 @@
+{
+  "title": "2026-08-26",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.23478v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CounterAlign: Counterfactual Supervision for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.21740v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Geo-VLA: Geometry-Aware Vision-Language-Action Planning via Internalization of Map Semantics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.21440v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Pointing-VLA: Typed Spatial Grounding Interfaces for Vision-Language-Action Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.23138v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robust Bimanual Vision-Language-Action Models via Embarrassingly Simple Modality Masking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.22419v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ROS2SmolVLA: Enabling Small Vision-Language-Action Models for Integration into Industrial-Grade Lightweight Robots",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.23320v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UniMem: Unifying Multimodal Memory and Control for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.22869v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PEAfowl: Perception-Enhanced Multi-View Vision-Language-Action for Bimanual Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.17885v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Mamba-based Selective State Space Modeling Improves the Accuracy-Complexity Tradeoff of SmolVLA Vision-Language-Action Experts",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.21407v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think Only When Needed: Prompt-Authority Control for Selective Slow-Path Intervention in Vision-Language-Action Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.23224v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "InstructMove: A Text-Indispensable Benchmark for Instruction-Following Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.22990v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Triplet2Track: A Hierarchical System with Object-Centric Representations for Reliable Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.22800v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
