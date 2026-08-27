@@ -1,0 +1,211 @@
+{
+  "title": "2026-08-27",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional Generalization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25864v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GaussVLA: Geometry-Aware Spatial Reasoning for Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.24959v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.24042v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning to Accelerate Vision-Language-Action Models through Adaptive Visual Token Caching",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.00686v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26067v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "V-Link: Recovering Lost Visual Representations in Action DiT for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25308v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RA-VLA: Retrieval-Augmented VLA for Test-Time Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25585v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Taxonomy of Construction Task Activities for Robot Workers",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25395v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GaussianDream++: Efficient 3D Gaussian World Modeling for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25659v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LM-X: Explainable Action Modeling with Progress, Event, and Uncertainty Prediction for Generalist Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25757v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "One Policy, Many Embodiments: Unified Camera-Centric Action Geometry Pre-training for Heterogeneous Embodied Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26058v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.24115v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.25798v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
