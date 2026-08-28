@@ -1,0 +1,127 @@
+{
+  "title": "2026-08-28",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TrapVLA: Trapping Vision-Language-Action Models in Configured Failure Modes",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26578v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.27384v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26821v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26645v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.27079v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PredVLA: A Sub-Million-Parameter Predictive-Coding Policy for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26673v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Decoupling Planning and Control for Instructable Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.26788v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
