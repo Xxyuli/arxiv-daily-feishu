@@ -1,0 +1,85 @@
+{
+  "title": "2026-08-31",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PHR-VLA: Planning Horizon Reasoning for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.27609v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.27550v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DeicticVLA: Unifying Instruction Modes Based on Language and Deictic Gestures in a Single VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.28108v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RecoverFly: A Failure-Aware Reinforcement Learning Post-Training Framework for Aerial Vision-Language Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.09467v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
