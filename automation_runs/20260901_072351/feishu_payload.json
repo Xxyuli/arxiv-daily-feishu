@@ -1,0 +1,267 @@
+{
+  "title": "2026-09-01",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AdaVLA: Adaptive Step Flow Matching for Training-free Acceleration of Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29208v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey",
+                "link": {
+                  "url": "https://arxiv.org/abs/2508.13073v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Perturbation-Based Epistemic Uncertainty for Failure Detection in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.20754v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Temporal Forcing: 4D Representation Alignment for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.30643v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AGM: Achievement-Grounded Memory for Closed-Loop Agents with Frozen VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29537v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.30122v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DriftingVLA: Native One-Step Vision-Language-Action Generation via Per-Dimension Temporal Drifting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29749v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RedLight-VLA: Models for traffic-rule grounding and behavioral emphasis in driving policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.28656v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rethinking Language's Role in Efficient VLA for Autonomous Vehicles: Toward Smarter, Trustworthy Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.30144v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SMILE: Smooth Motion for Improved Long-Horizon VLA Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29432v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Training-Free Action Correction for VLA Model Failures via Language Feedback",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29967v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Behavior-Skill: A Fine-Grained Benchmark for Evaluating Vision-Language-Action Policies in Long-Horizon Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.30536v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CometVLA: Co-Training on an Embodied Data Pyramid towards Physical Understanding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.30289v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DREAM: Deployment-Time Demonstration Generation via Real-to-Sim for Scalable Policy Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29078v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TrAct: Bridging Robot Control and Visual Prediction with Visual Tracks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.24101v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Degradation-Tolerance Benchmark for Camera-Only End-to-End Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.29005v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PAVE: Predictive Alignment and Value-Guided Evolution for World-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.30378v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
