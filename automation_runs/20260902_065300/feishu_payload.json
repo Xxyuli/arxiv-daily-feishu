@@ -1,0 +1,85 @@
+{
+  "title": "2026-09-02",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EmbodiedSkills: A Unified Framework for Orchestrating, Training, and Deploying VLA Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.01281v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "REFACTOR-VLA: Unsupervised Library Learning of Typed Motor Programs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.01215v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Evaluating Multimodal LLMs as Generalist Vision-Language-Action Agents for Drone Control: Commanding, Approaching, Tracking and Searching",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.01404v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Knowing When to Stop: Adaptive Action Chunking via Internal Cross-Attention Dynamics in VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.00908v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
