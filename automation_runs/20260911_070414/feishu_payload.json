@@ -1,0 +1,141 @@
+{
+  "title": "2026-09-11",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.10915v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HuRo: Robotizing Human Videos for Scalable VLA Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.10706v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActSafeGuard: Differentiable and Training-Aligned Constraint Enforcement for Flow-Matching Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.11697v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Modality-Decoupled Federated Learning for Privacy-Preserving Embodied Intelligence in 6G",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.09591v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UniMPA: A Unified Memory-Prediction-Action Model via Action-Grounded Transition Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.11875v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.11308v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FARM: Reading Failure Signals from the Internal Predictive States of a Frozen Robotic World Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.11445v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.11310v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
