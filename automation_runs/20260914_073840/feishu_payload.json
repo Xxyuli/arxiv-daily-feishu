@@ -1,0 +1,127 @@
+{
+  "title": "2026-09-14",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.09542v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DATAFARM: Distribution-Aligned Task and Motion Planning for Fine-Tuning Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.12316v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DropVLA: An Action-Level Backdoor Attack on Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.10932v5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dynin-Robotics: Omnimodal Unified Diffusion Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13053v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Efficient Vision-Language-Action Management and Serving for Robot Factories",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.12075v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "READ: Learning Risk-Informed Fields for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.12371v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Breaking the Vision-Action Shortcut: Latent Interface Training for Generalizable Robotics Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.12641v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
