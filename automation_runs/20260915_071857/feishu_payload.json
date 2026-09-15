@@ -1,0 +1,239 @@
+{
+  "title": "2026-09-15",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "IMPACT-VLA: Interaction-aware Multimodal Propagation Attribution via Counterfactual Trajectories for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.15005v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ShieldVLA: Feasibility-Aware Safety Alignment for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13231v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GROOVE: Geometry-Guided Reduction of Operational-Space Jerk in VLA Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13695v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13851v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Makes an Efficient VLA? Navigating Action-Head Design, Scaling, and Latency",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13984v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Faster VLA Deployment Changes Closed-Loop Behavior: Task Success-Latency Analysis of SmolVLA Across PyTorch and ONNX Variants",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.14146v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Single-Axis Testing: Paired Evaluation of Compound Robustness in Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.15940v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Freeze, Share, Shrink: Rethinking the Action Backbone in Diffusion Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2511.12101v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GeomVLA: Unifying Scene, Motion, and Action in 3D",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13812v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GRAVA: Grounded Reasoning-to-Action Representation and Learning for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.15169v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "How to Better Train VLAs: Lessons Learned From the REAL-I Challenge at ICRA 2026",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13679v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.13236v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Task-Specified Active Metrological Inspection with Measurement-Steered VLA Manipulation and Deterministic Evidence Gating",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.14219v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Visible Touch: Rendering Contact for Visuomotor Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.14156v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Atomic Motion Coordinate for Language-Steerable and Force-Responsive Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.15012v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
