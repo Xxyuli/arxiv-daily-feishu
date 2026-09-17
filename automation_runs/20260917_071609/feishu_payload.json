@@ -1,0 +1,281 @@
+{
+  "title": "2026-09-17",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "${M}^2$Tok: Multi-head Multi-codebook Discrete Action Tokenization for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18259v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActionPiece: Rethinking Action Tokenization for Autoregressive Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18487v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Not All Layers Need Tuning: Diagnosing and Directing Adaptation in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18084v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "rMuscle: Robotic Muscle Memory for Efficient Vision-Language-Action Model Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.19104v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18623v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DistAL: Distance-based Advantage Learning for VLA Fine-Tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18392v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ForceDelta-VLA: Distilling Force-Conditioned ActionCorrections for Contact-Rich Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18242v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RAF-VLA: Representation Alignment with the Future for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.17728v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reinforcement Learning for Real-Time Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18207v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18663v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Acting in Meters: Learning Metric Interactions for Precise Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18243v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Comprehensive Review of Generative Physical Artificial Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18111v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18514v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Decoupling Vision, Language, and Action for Efficient Multi-Task Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18374v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18497v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Technical Report: One-Step Drifting Action Heads for GR00T N1.7",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18108v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18232v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.18435v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
