@@ -1,0 +1,501 @@
+{
+  "run_id": "20260918_070841",
+  "title": "2026-09-18",
+  "request": {
+    "feishu_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "topic_raw": null,
+    "date": null,
+    "last_n_days": null,
+    "max_papers": null,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "default_keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "output_root": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs",
+    "auto_open_auth_browser": false,
+    "include_processed": false,
+    "skip_zotero": false,
+    "list_only": true
+  },
+  "topic": {
+    "raw": null,
+    "keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "slug": "vision-language-action-model-vision-language-action-vla"
+  },
+  "date_range": {
+    "start": "2026-09-18",
+    "end": "2026-09-18",
+    "mode": "today_visible"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2609.19923v1",
+      "title": "Co-VLA: Consensus-based Federated Training for Vision-Language-Action Models",
+      "authors": [
+        "Haolong Li, Guner Dilsad Er, Michael Muehlebach, Joerg Stueckler"
+      ],
+      "abstract": "arXiv:2609.19923v1 Announce Type: new Abstract: Vision-language-action models (VLAs) have emerged as a promising paradigm for general-purpose robot learning, with performance improving as models and datasets scale. Scaling robot data collection, however, remains challenging because data are naturally distributed across robots, tasks, and locations, making centralization costly or impractical. Federated learning offers a way to train on decentralized robot data, but applying it to VLAs requires accounting for heterogeneous robot client data distributions. We present Co-VLA, which applies consensus optimization using the Alternating Direction Method of Multipliers~(ADMM) to federated VLA training. We show that the same algorithm supports both full-model training and parameter-efficient fine-tuning with both fixed-rank and rank-adaptive adapters. The name Co-VLA reflects both consensus and collaboration: clients with different local robot datasets collaboratively train a shared model without sharing their data. Our experiments demonstrate that Co-VLA achieves performance comparable to centralized training in both full-model training and parameter-efficient fine-tuning settings.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 13.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.20659v1",
+      "title": "HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface",
+      "authors": [
+        "Zimu Han, Yiming Zeng, Jiyao Zhang, Zihao Zhao, Yuanfei Wang, Yixiang Jin, Shiqi Li, Shuangben Chen, Wei Huang, Ruodai Li, Hui Shen, Hao Dong"
+      ],
+      "abstract": "arXiv:2609.20659v1 Announce Type: cross Abstract: Large-scale vision-language-action (VLA) models provide powerful priors for robot manipulation, yet adapting them to a specific deployment remains challenging. Supervised fine-tuning (SFT) on task-specific demonstrations provides a step toward deployment, but faces two persistent limitations: static data provide limited coverage of out-of-distribution states, and standard imitation objectives do not distinguish progressing behavior from less useful data. Interactive post-training can address these limitations, but typically requires repeated policy execution and human intervention on a physical robot. We introduce HIL-UMI, a policy-guided Universal Manipulation Interface (UMI) framework for robot-free human-in-the-loop VLA post-training. During handheld UMI demonstrations, HIL-UMI queries the current policy on the same observation stream without executing its predictions. The Energy Score compares the human action trajectory with policy inference and triggers collection when their discrepancy indicates an out-of-distribution region. In a separate feedback loop, low online advantage predictions identify essential segments for refining a progress-based advantage estimator. The updated estimator then guides advantage-conditioned behavioral cloning using a balanced mixture of base demonstrations and new policy data. This design preserves the iterative and policy-aware nature of human-in-the-loop learning while decoupling data collection from robot deployment. Experiments on four real-world tasks spanning long-horizon and precise manipulation show that HIL-UMI achieves consistent improvement over SFT and benefits from both targeted collection and advantage refinement. Moreover, HIL-UMI outperforms HG-DAgger on Clean Up Table with lower per-frame collection time, suggesting a scalable path for VLA post-training across operators and locations.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-09-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19579v1",
+      "title": "Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation",
+      "authors": [
+        "Chiyoung Kim, Sanghyuk Roy Choi, Minhyeok Lee"
+      ],
+      "abstract": "arXiv:2609.19579v1 Announce Type: new Abstract: Vision-language-action (VLA) models let robots follow language instructions, but their language backbones of several billion parameters are the main obstacle to running them on robot hardware. Structured pruning reduces that backbone, and removing 63% of it from OpenVLA-OFT drops LIBERO-Long success from 93.2% to 0.8%. A recent approach restores such a model with supervised fine-tuning followed by reinforcement learning, which needs online rollouts and hundreds of GPU-hours. We recover most of the lost success entirely offline. Width pruning narrows the blocks but keeps the residual stream at its original size, so teacher and student hidden states have the same shape and are matched directly, without a projector. Training against a cache built in one teacher pass lifts the 63%-reduced student to within 3.5 points of the teacher in about 8 GPU-hours. A sweep over nine ratios locates where the recovery objective starts to matter. Up to 45% reduction the two do not differ significantly on OpenVLA-OFT. Hidden-state distillation then adds +2.1 to +4.5 points there between 63% and 87%, and +9.4 to +22.1 points on CogACT from 63% onward. At 81% on CogACT, a tripled recovery budget narrows the distilled student's gap to the teacher to 3.9 points on average, while supervised recovery stays more than 20 points below. At matched compression, width pruning yields higher success and depth pruning lower latency. On a 6-DoF manipulator, the distilled student at 72% reduction reaches 77.5% success against 59.5% for supervised recovery, runs 2.23x faster on-board than the teacher, and uses 62% less memory.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19669v1",
+      "title": "Beyond Patch Removal: Persistent Adversarial Effects in Vision-Language-Action Policies",
+      "authors": [
+        "Enhao Wu, Fusen Guo, Yuxin Cao, Ziyang Lyu, Lin Li, Wei Song"
+      ],
+      "abstract": "arXiv:2609.19669v1 Announce Type: new Abstract: Adversarial patches to Vision-Language-Action (VLA) policies can cause both immediate action corruption and persistent state effects that remain after the patch is removed. Existing evaluations largely focus on continuous attacks and do not separate these two effects. We introduce a state-restoration protocol that removes the patch at matched action-chunk boundaries and measures subsequent recoverability under the same remaining step budget. Clean, random-patch, deviation-matched, and fixed-direction controls distinguish adversarial effects from occlusion, action-error magnitude, and directional persistence. We also evaluate a recovery adapter trained on attack-induced states under controlled intervention latency. On OpenVLA-OFT with EDPA attacks, only 36.2% of LIBERO-Long episodes remain recoverable after five chunks, compared with 89.9% and 87.0% for the deviation-matched and fixed-direction controls. Similar persistent effects are observed on autoregressive OpenVLA. The recovery adapter improves recovery from 7.7% to 47.4% at one-chunk latency, but its benefit decreases substantially with delayed intervention. These results show that adversarial effects can persist after patch removal and that timely intervention is critical for recovery.",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19475v1",
+      "title": "FASA: Feedback-Aware Sampling Adaptation for Efficient Diffusion-Based VLA Models",
+      "authors": [
+        "Yuchen Han, Jianhan Wu, Xiaoyang Qu, Lingwei Kong, Shiyi Li, Jianzong Wang"
+      ],
+      "abstract": "arXiv:2609.19475v1 Announce Type: new Abstract: Diffusion-based Vision-Language-Action (VLA) models achieve strong performance in embodied tasks, but their iterative sampling imposes heavy computational and memory-access cost, blocking real-time deployment on edge platforms. Existing acceleration methods either require expensive training (e.g., distillation, flow matching) or degrade perception via statically scheduled pruning and caching, ignoring the dynamic workload variance of robotic interactions. This paper presents FASA (Feedback-Aware Sampling Adaptation), a training-free runtime framework that treats real-time multimodal feedback as a control signal for the denoising pipeline: an interaction-driven range adaptor modulates the global sampling-step budget based on visual and gripper-force feedback, and a proprioception-aware step adaptor pinpoints the optimized step within the adapted range. This co-designed framework allows the underlying hardware architecture to adaptively match the workload demands of different execution phases. Comparative evaluations across several benchmarks show that the inference speed can be increased by up to 1.45$\\times$ while maintaining competitive success rates, providing a novel dynamic runtime architecture paradigm for deploying heavy generative embodied AI workloads onto resource-constrained computing platforms.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.20776v1",
+      "title": "GeoAAC: Geometry-Based Adaptive Action Chunking from Denoising Trajectories in VLA Policies",
+      "authors": [
+        "Xin Chen, Sen Chen, Yujuan Ding, Jian Liu, Guoqing Wang, Wei Ye, Heng Tao Shen, Yi Bin"
+      ],
+      "abstract": "arXiv:2609.20776v1 Announce Type: cross Abstract: Action chunking is widely used for action generation and execution in Vision-Language-Action (VLA) policies, yet existing approaches commonly use a fixed action horizon. During a rollout, different task stages may require different levels of action continuity, control precision, and closed-loop feedback, making a fixed horizon unable to accommodate changing control requirements. We propose \\textbf{GeoAAC}, a geometry-based adaptive action chunking method for flow-based VLA policies that adjusts the action horizon according to the reliability of the current action prediction. We show that the geometry of Flow Matching denoising trajectories provides process-level information for characterizing prediction reliability, with geometric variation across action prefixes remaining positively correlated with predictive uncertainty. GeoAAC uses this prefix-wise geometry to construct a horizon-wise geometric profile and adaptively determine the action horizon from a single generation without additional training. Experiments with GR00T N1.5 and {\\pi}0.5 on LIBERO, LIBERO-Pro, RoboCasa365, and real-world manipulation tasks show consistent improvements over fixed-action-horizon baselines and existing adaptive methods, including up to 8.7 percentage points in simulation and an increase in average real-world success rate from 53.3\\% to 74.4\\%.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published_date": "2026-09-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.20648v1",
+      "title": "SkipVLA: Skipping VLA Steps with Classical Planning for Fast Robot Manipulation",
+      "authors": [
+        "Kaivalya Agrawal, Md Ashiqur Rahman, Raymond A. Yeh, Zachary Kingston"
+      ],
+      "abstract": "arXiv:2609.20648v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models are a class of generalist robot policies that map camera images and language instructions directly to robot actions. While promising, these models remain slow at test time, particularly for long-horizon tasks that require many queries to the policy. Recent efforts reduce VLA latency by distilling smaller models, overlapping asynchronous action chunks, or pairing the VLA with a fast low-level policy, but still run a learned policy for the entire task. In contrast to VLA, classical motion planners quickly find collision-free motions, but require an explicit goal and have no semantic understanding of the task. In this work, we present SkipVLA, a hybrid policy that combines a pretrained VLA with a classical motion planner, using the planner for free-space motion and querying the VLA only for contact-rich skills such as grasping and placing. SkipVLA reuses the frozen vision-language backbone of the VLA to predict a target pose for each planned motion, and learns this predictor without additional demonstrations introduced into the system by using what was already learnt by the large VLA. We evaluate SkipVLA with three VLAs on 13 LIBERO tasks in simulation and three pick-and-place tasks on a physical 6-DoF YAM arm, demonstrating up to 2.5x faster task completion and significantly lower energy consumption while achieving the same task success rate.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19666v1",
+      "title": "Towards High-DoF Dexterous Manipulation through VLA Post-Training",
+      "authors": [
+        "Junlei Zhu, Shenzhe Yao, Chaogui Huang, Wenkai Zhu, Jingwei Peng, Guanqi He, Soren Schwertfeger, Jiahao Chen, Yide Liu"
+      ],
+      "abstract": "arXiv:2609.19666v1 Announce Type: new Abstract: Imitation-learned vision--language--action (VLA) foundation models acquire broad manipulation capabilities by scaling robot data across tasks and embodiments, but reliable deployment on a specific downstream task and hardware platform still requires post-training. Dexterous hands make this adaptation particularly difficult: their broad behavioural repertoire and high degree of freedom create a large and structured action space. Three obstacles are central: open-source VLAs do not natively provide an action interface for high-DoF hands; gesture mismatch during human-gated DAgger takeover creates command discontinuities and contaminates corrective trajectories; and reinforcement learning in the raw joint space is sample-inefficient. We present a unified four-step post-training pipeline comprising a learned temporal hand-action codec, supervised fine-tuning, DAgger, and real-world residual reinforcement learning. The codec adapts a pretrained VLA to absolute dexterous-hand commands. Buffered rollback, pose alignment, and smooth command blending enable continuous, task-relevant DAgger corrections, while latent residual RL confines exploration to coordinated hand motions captured by the codec. We evaluate the pipeline on five diverse real-world tasks spanning bimanual transfer, in-hand reorientation, and tool use. Within the reported post-training budgets, the resulting policies achieve 100\\% success on every evaluated task over 20 trials per task. These results provide a practical path for adapting VLA foundation models to reliable real-world dexterous manipulation.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19976v1",
+      "title": "Compliance for Free: Learning Identifiable Impedance via Bilateral Teleoperation",
+      "authors": [
+        "Harsha Guda, Adri\\`{a} Colom\\'{e}, Carme Torras"
+      ],
+      "abstract": "arXiv:2609.19976v1 Announce Type: new Abstract: Vision-language-action models tell a robot where to move, but not how hard to push. Contact-rich tasks depend on that second quantity, compliance, yet no widely used demonstration interface records it. The obstacle is identifiability as realized pose and measured force cannot separate the operator's intended equilibrium from their stiffness, so VR controllers, SpaceMouse and handheld grippers cannot supply compliance supervision even in principle. Prior compliance-output policies work around this with hand-specified task structure, privileged simulation contact state, or dedicated force and tactile hardware. Four-channel bilateral teleoperation removes the ambiguity directly by using the leader arm as a separate measurement of the intended equilibrium, making per-axis stiffness identifiable by regression using only the joint-torque sensing already on the manipulator. This yields per-timestep, direction-dependent compliance labels at zero annotation cost, which we use to fine-tune a VLA to emit stiffness alongside pose. On a Franka Research 3 wiping task, ours is the only policy of five whose contact force changes when the instruction asks for a firm wipe rather than a normal one (6.4N (normal) to 9.1N (firm) RMS, Cohen's d = 0.89, p = 0.023",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 4.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.20646v1",
+      "title": "TraceFlow: Guiding Frozen Flow-Matching Robot Policies with Success and Failure Traces",
+      "authors": [
+        "Jiaxuan Zhang, Ruizhe Liu, Yu Zhang, Yanchao Yang"
+      ],
+      "abstract": "arXiv:2609.20646v1 Announce Type: new Abstract: A vision-language-action (VLA) policy with a flow-matching action expert generates each action chunk (a short command sequence) by integrating a learned velocity field; once its weights are fixed, the success or failure of an earlier rollout cannot change the chunk generated now. Concurrent test-time methods give a frozen policy such an input from retrieved successes, a learned critic, a verifier, or a dynamics model, but none uses the robot's own failed rollouts as negative evidence with nothing but a terminal outcome bit. We introduce TraceFlow, a progress-aligned guidance field that turns the action densities of retrieved successful and failed rollouts into a bounded correction to a frozen flow-matching action expert, using one terminal outcome bit per rollout and no other label. Its TraceBank stores traces, time-ordered state-action records with a terminal label, starts from the target-task training traces, and later admits the deployed robot's own rollouts. On an ordered real-robot packing task the base completes 21 of 50 trials in order, TraceFlow 39, and one stacking round without any weight update 47, with wrong-sequence episodes falling from 20 to 0. In simulation the gain is selective: with per-suite selected settings, TraceFlow raises RoboMemArena Sequence from 78.92\\% to 91.50\\% task success and Transferring from 54.41\\% to 62.00\\% at stacking round 2, leaves the 26-task aggregate unchanged, lowers Counting and Occlusion by 1.12 and 1.42 points, and changes LIBERO-Plus (Long) by +1.27 points (p = 0.0733). Stacking gains are finite, every branch peaking before round ten, and the bank's success-to-failure ratio predicts no retrieval allocation.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19200v1",
+      "title": "ULOHA: An Underwater Bimanual Robot System for Robot Learning",
+      "authors": [
+        "Masato Kobayashi, Takeru Tsunoori"
+      ],
+      "abstract": "arXiv:2609.19200v1 Announce Type: new Abstract: Underwater visuomotor policy learning has focused primarily on single manipulators, while bimanual imitation learning has been studied largely in air. We present ULOHA, an underwater bimanual robot learning platform that combines custom-designed leader--follower hardware with software extensions to LeRobot, integrating teleoperation, multi-view sensing, demonstration collection, policy training, and autonomous deployment. Real-robot experiments demonstrate a range of coordinated underwater bimanual behaviors, including inter-arm transfer, shared-object manipulation, and buoyancy-driven interception. We evaluate ACT, Diffusion Policy, and the vision--language--action model SmolVLA on the platform. We investigate how learning methods and execution strategies developed for manipulation in air perform underwater, examining bubble disturbances, buoyancy-driven object motion, action-execution horizons, and real-time chunking. A separate single-arm study examines policy transfer between air and water and shows that demonstrations spanning both media support execution in both under the tested conditions. ULOHA provides a unified experimental platform for studying underwater bimanual robot learning under the coupled perceptual and physical effects of underwater environments. Additional material: https://mertcookimg.github.io/uloha/",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19878v1",
+      "title": "Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning",
+      "authors": [
+        "Haoqiang Kang, Yizhe Zhang, Nikki Lijing Kuang, Yian Ma, Lianhui Qin"
+      ],
+      "abstract": "arXiv:2609.19878v1 Announce Type: new Abstract: Multimodal reasoning requires models to draw on information from multiple modalities throughout the reasoning process. Yet existing methods often concatenate modality-specific thought tokens in a single sequence, leaving the model to bridge representational differences as it reasons across modalities. We introduce Uni-LaDiR (Unified Latent Diffusion Reasoner), a framework that brings these thoughts into a shared latent space for reasoning. A unified encoder maps teacher reasoning steps from different modalities into shared thought tokens, trained to preserve the information needed for later reasoning steps and the final answer or action. Because the same context can support multiple valid next steps, we use diffusion to predict the next block of thought tokens from the input and preceding blocks. Jointly training the encoder and diffusion reasoner with shared model weights encourages thought tokens to be both useful for the task and predictable from the available context. At inference, the model generates these tokens without teacher observations. Across eleven vision-language model (VLM) benchmarks and two vision-language-action (VLA) suites, Uni-LaDiR achieves relative gains over the strongest evaluated baselines of 7.3% on visual reasoning tasks and 6.1% on robot manipulation tasks.",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "published_date": "2026-09-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.19600v1",
+      "title": "WorldContact: A Contact-Centric World Model for Scalable Robot Learning",
+      "authors": [
+        "Caoliwen Wang, Mengdi Wang, Heng Zhang, Shixun Huang, Siyuan Chen, Chao Liu, Anpei Chen, Zhendong Wang, Peter Yichen Chen, Huamin Wang"
+      ],
+      "abstract": "arXiv:2609.19600v1 Announce Type: new Abstract: Adapting robots to new objects and tasks requires interaction experience that can be costly to obtain. We present WorldContact, a contact-centric world model for deformable-object manipulation, constructed from a limited set of high-quality trajectories to generate additional training data efficiently. It predicts object dynamics using larger time steps than the source numerical simulator, which requires small integration steps to resolve rapid motion and prevent interpenetration. We evaluate WorldContact across 16 shopping-bag manipulation tasks. State-rollout measurements on a single H100 GPU show a $10\\times$ speedup over the source simulator, excluding rendering and disk I/O. We use the generated data to fine-tune an existing vision-language-action policy and deploy it directly on a real robot. In bag lifting, the same policy achieves 65% single-attempt success when fine-tuned on source simulation data alone, compared with 95% when fine-tuned on the dataset expanded with WorldContact. These results support efficient data generation with WorldContact for robot policy adaptation.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-09-18",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    }
+  ],
+  "stats": {
+    "total_papers": 13,
+    "grouped_dates": 1,
+    "images_found": 0,
+    "analysis_failed": 0,
+    "run_overview": "本次共收录 13 篇论文。"
+  },
+  "feishu": {
+    "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "target_doc_id": null,
+    "target_title": "2026-09-18",
+    "publish_ready": true,
+    "ok": true,
+    "title": "Arxiv-paper-list",
+    "document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "block_count": 634,
+    "appended_from_index": 617,
+    "source_node_token": "GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "source_space_id": "7532825061615927324",
+    "source_document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "publish_mode": "append_to_wiki_document",
+    "bridge_stdout": "{\"ok\":true,\"source_doc_url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"title\":\"Arxiv-paper-list\",\"document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"block_count\":634,\"appended_from_index\":617,\"source_node_token\":\"GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"source_space_id\":\"7532825061615927324\",\"source_document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"publish_mode\":\"append_to_wiki_document\"}"
+  },
+  "zotero": {
+    "root_collection": "arxiv-daily",
+    "run_collection": null,
+    "skipped": true
+  },
+  "outputs": {
+    "report_markdown": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260918_070841/report.md",
+    "feishu_payload": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260918_070841/feishu_payload.json",
+    "publish_plan": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20260918_070841/publish_plan.json"
+  },
+  "errors": [],
+  "status": "completed"
+}
