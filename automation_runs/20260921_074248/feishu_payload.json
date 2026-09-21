@@ -1,0 +1,267 @@
+{
+  "title": "2026-09-21",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FOCAL-VLA: Subtask-Guided Geometry Distillation and Implicit World Modeling for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21228v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ForeTac-VLA: A Forecasting-Based Tactile-Vision-Language-Action Model for Contact-Rich Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.20980v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-Scope: Shift-Aware Failure Prediction for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21246v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FAN: Foresight Action Normalization for Continual Adaptation of Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21358v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21948v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Sim-to-Real Integration Pipeline for Training and Deployment of Chunk-Based VLA Manipulation Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21817v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CommitFlow: Semantic Commitment Verification and Local Correction for Long-Horizon Robot Manipulation VLA Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21908v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fewer Steps, Better Actions: Rethinking Flow-Matching Inference for VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21216v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Outcome-Conditioned End-Effector Geometry Across Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21659v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PRIME: Perception Feedback with Situational Memory Embeddings in VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.22040v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SynthDemo-RL: Breaking the Zero-Reward Barrier in VLA Adaptation with LLM-Guided Synthetic Demonstrations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21650v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Catch Me If You Can: Real-Time Feedback Denoising for Responsive VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21022v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PSR: Predictive Sensorimotor Representation Learning for Contact-Rich Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21753v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SafeStage: Evaluating Safety Before, During, and After Vision-Language-Conditioned Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21223v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AtomEgo: Exploring Ego-Robot Integration for Embodied Foundation Model Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21461v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Safe Real-Time Policy Steering via Noise-Space Trajectory Optimization for One-Step Generative Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21220v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ZYT-World: A Real-Time Controllable World Model for Closed-Loop Autonomous-Driving Simulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.21712v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
