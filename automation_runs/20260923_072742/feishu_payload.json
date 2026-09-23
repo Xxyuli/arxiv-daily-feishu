@@ -1,0 +1,281 @@
+{
+  "title": "2026-09-23",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Reconstruction Error: Analytical and Data-Driven Action Tokenization for Autoregressive Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25820v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "StrataVLA: Hierarchical and Efficient 3D Geometric Grounding for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26071v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25376v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HABILIS Brain 0: Geometry-Change Supervision for Vision-Language-Action and Residual Flow Recovery",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25558v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MedVLA: A Hierarchical Vision-Language-Action Framework for Closed-Loop Precision Medical Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25756v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RouteRLT: Learning When and Which RL Specialist Should Control a Vision-Language-Action Policy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26467v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SafeLoop: Risk-Aware Rollback for Vision-Language-Action Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26313v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fisheye-VLA: Decoupling Coverage and Acuity for Manipulation with a Single Fisheye Camera",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25750v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "IndustrialVLA-Bench: A Traceable Multi-Axis Evaluation of Open Robot Policy Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25562v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Capability-Aware Arbitration for Semantic Intent-Based Shared Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25369v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Imperfection for Precision: Upcycling Imperfect Data for High-Precision Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26672v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25627v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VisForce: Visual Grounding of Current and Desired Forces for Goal-Conditioned Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25785v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Brain-Inspired Hierarchical Modularity for General Continual Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25146v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CableVLA: Simulation-Privileged Global-Local Representation Learning for Cable Routing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25606v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GDLAM: Group-Disentangled Latent Action Model for Highly Disentangled Embodied Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26118v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MATE: Multi-Agent Virtual Teleoperation Platform for Humanoid Collaboration Data Collection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26520v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboFollow: Unveiling the Instruction Following Mirage in Embodied Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.25636v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
