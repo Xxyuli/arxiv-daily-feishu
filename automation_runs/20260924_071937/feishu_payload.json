@@ -1,0 +1,197 @@
+{
+  "title": "2026-09-24",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AWM-VLA: AlignedWorld Modeling for Efficient and Explainable Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27753v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27450v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MemBodied: Recurrent Associative Memory for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28256v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28314v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CereVLA: Cerebellum-Inspired Consequence-Aware Residual Governance for Efficient Vision-Language-Action Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27468v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dissecting Advantage-Guided Post-Training for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28161v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Less Language, More Latents: Annotation-Efficient VLAs for Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27747v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Backdoors in Learning-Based Industrial Robotic Arm Manipulation: An Empirical Security Study",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.26868v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Full-Covariance Smoothing of Bayesian Neural Networks for Online Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27244v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "InfiNoVA: Infinite Novel View Augmentation for Viewpoint Invariant Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27734v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LiMA: Bridging Long-term Imagination to Real-time Dexterous Manipulation via Asynchronous Diffusion",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28431v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.27308v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
