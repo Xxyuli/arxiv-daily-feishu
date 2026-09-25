@@ -1,0 +1,155 @@
+{
+  "title": "2026-09-25",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Direction-Scale Decomposition in Action Representation: Rethinking What to Tokenize for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28865v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AdaHVLA: Adaptive Harnesses for Long-Horizon Vision-Language-Action Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.29204v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Self-Adaptive VLA for Robust Robot Deployment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30092v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28838v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActGaze: Learning Action-Grounded Gaze through Counterfactual Visual Interventions for High-Precision Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28955v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CrossSafe: Towards Cross-Embodiment Latent Safety Filters",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.28984v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.29382v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.29669v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.29389v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
