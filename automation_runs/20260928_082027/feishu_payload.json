@@ -1,0 +1,169 @@
+{
+  "title": "2026-09-28",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fast Plans, Faithful Actions: Closing the Planning-Execution Gap in Hierarchical Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30833v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NAC: Neural Action Codec for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.21372v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "The Linear Representation Hypothesis for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30996v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLaRL: Augmenting Vision-Language-Action Models with Simulation-Trained Latent-Conditioned Residual RL",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30868v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards VLA-Dreamer: Refining VLA Behavior Using World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.31313v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLALight: Lightweight Vision-Language-Action Models for Emergency-Aware Traffic Signal Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30709v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Causeway: Restoring Task Accessibility for Instruction Switching in VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30913v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Cloak: Zero-Shot Cross-Embodiment Manipulation by Masking the End-Effector from the VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.22836v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Kintsugi-VLA: Turning Failed Robot Rollouts into Recovery Data through Interventional Recoverability",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.31048v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FRAM: Trajectory-Guided Visual Feature Selection for Compact Language-Conditioned Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.30965v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
