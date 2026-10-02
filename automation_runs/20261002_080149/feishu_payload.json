@@ -1,0 +1,337 @@
+{
+  "title": "2026-10-02",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.01741v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.22153v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00899v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UrbanVLA: A Vision-Language-Action Model for Urban Micromobility",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.23576v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.01856v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Devol-ONE: One Autoregressive Mixture of Transformers to Unify Vision-Language-Action and Latent World Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.32193v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Divide-and-Remember: Recursive Action-Relevant Memory for Long-Horizon VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00982v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00317v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00913v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.01351v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00604v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NarrativeFlow: Flow-Based Vision-Language-Action Model Using Robot Velocity Fields",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00981v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WBAG: A Whole-Body and Attached-Geometry Safety Framework for Vision-Language-Action Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.01083v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.02161v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Reasoning Helps Action: Monitoring and Steering Chain-of-Thought in Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00601v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Continuous Conditioning of VLAs with Augmenting EMG and Visual Task Descriptors",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.01794v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00801v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.01939v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Same Scene, Different Task: Skill Alignment for Compositional Generalization in VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00524v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00575v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UniWAM: Unified World-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.02054v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.00438v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
