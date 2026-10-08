@@ -1,0 +1,323 @@
+{
+  "title": "2026-10-08",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Do Vision-Language-Action Models Understand Instructions? A Mechanistic Interpretability Study on Language Grounding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.10178v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Juno: Taming Predictive Latents for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09940v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.10526v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Sparse Feature Policy Unlearning Mitigates State Hallucination in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09496v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SpikingVLA: Asynchronous Spiking Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09710v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Where Success Breaks: Failure-Boundary Learning for Robust Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.06114v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CARE: Certifying Acceleration for Vision-Language-Action Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.08917v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Explicit Geometric Chain-of-Thought for Vision-Language-Action in Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.10390v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09943v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TempoBridge: Language-Guided Tempo Control for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09451v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TMT: Runtime Backdoor Detection for Vision-Language-Action Policies on Unseen Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09462v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Agentic Scene Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2509.19571v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Reconstruction: What Matters in Action Tokenization for Robot Policies?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09170v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Co-Evolving Robot Orchestrators and Policies through Deployment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09228v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboIRS: Inference-Time Internal Representation Steering for Generalist Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.04681v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboPace: Contact-Aware Time-Optimal Retiming for Action-Chunk Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09696v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.09718v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Demonstration-Calibrated Port-Hamiltonian Retuning for Manipulation Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.05755v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Multisensory Continual Learning: Adapting Pretrained Visuomotor Policies to Force",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.30988v4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.10384v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Q-Learning with Scalar Adjoint Matching",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.10437v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
