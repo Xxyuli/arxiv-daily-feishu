@@ -1,0 +1,337 @@
+{
+  "title": "2026-10-12",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.21386v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Spa-Bench: A Real-Robot Benchmark for Spatial Grounding in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12696v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13212v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Decoupling the Declarative from the Procedural in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.21496v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Evo-World: A Lightweight Vision-Language-Action Model with Future Motion Prediction via Optical-Flow Supervision",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12936v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OGPO: Offline Goal-conditioned Policy Optimization for Recoverable Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12914v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ForeAct3D: Policy-Grounded Future World Modeling for VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.04607v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "JitterVLA: A Replay Benchmark for Motion Quality in VLA-Driven Human-Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13628v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Noise Space Learning for VLA Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13943v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reflect-VLA: Internalizing Reflective Guidance via Dual-Path On-Policy Self-Distillation for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13453v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Splat2Act: From Captured Scenes to Personalized VLA Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13945v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dual-Stream Memory for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13262v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Evidence-Guided Counterfactual Learning for Long-Tailed Robotic Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12861v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Forward Dynamics Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13117v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Gamma: Grounded Multi-Agent Memory with Mechanical Audit for Memory-Intensive Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12793v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RARA: Robust Policy Fine-Tuning through Retrieval-Anchored Representation Alignment for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13578v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RESCUE: Is This Alarm Worth Acting On? Counterfactual Evaluation of VLA Runtime Monitors",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13516v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "StereoEngine: Scaling Stereo Bimanual Robot Data without Stereo Cameras",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12734v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12832v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond In-Distribution Preservation: Recovering Generalization in Quantized VLAs via Vulnerability-Oriented Tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.05745v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LAPT-Scale: Scaling Embodied Policies with Latent Action Pre-Training on Human Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.13732v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "REMM: Revisable Embodied Memory for Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.12710v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
