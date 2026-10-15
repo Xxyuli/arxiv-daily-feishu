@@ -1,0 +1,631 @@
+{
+  "title": "2026-10-15",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-GAUGE: Systematically Evaluating Generalization and Robustness in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.16567v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AnolisVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.15046v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SPECTRA-VLA: Base-Fine Hyperspectral Token Transfer at Frozen Vision-Language-Action Interfaces",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19651v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LIBERO-RIG: A Hardware-Setup Robustness Benchmark for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.18843v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ObjDream: Guiding Vision-Language-Action Models with Object-Level Understanding and Future State Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20223v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "One-shot Human Video-Guided Adaptation for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19746v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.17540v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLRLA: Deployment-Time Adaptation of Vision-Language-Action Models through In-Context Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19517v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Matters for World Modeling in Vision-Language-Action Models?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19825v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Accelerating VLA Inference with Perturbation Informed Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19656v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AUGUstus: Autonomous Driving VLA Model with Unified Generation and Understanding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.16985v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Don't Run with Scissors: Pruning Breaks VLA Models but They Can Be Recovered",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.08464v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "End-to-End Vision-Language-Action Policies for Autonomous Lunar Rover Docking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19224v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Paraphrase Consensus Is Not Self-Consistency: Instruction Reliance and Robustness in VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19438v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboHarness: A Simple Harness Outperforms VLA and World Actions Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.14018v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19495v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Matters in Quality-Aware VLA Pretraining: A Benchmark and Empirical Study",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.18869v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20474v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ACRO: Actor-Critic Rollout Orchestration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19677v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ADAPT: Audio-Depth Action Planning with Transition-Aware Rewards for Lights-Out Industrial Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.15956v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Back on Track: Deployment-time Policy Improvement via World Model Planning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19579v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ChunkAct: Action Chunking for Agentic Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.18874v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19753v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19600v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ForceBench: Benchmarking Force Integration for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19604v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FoveaVLA: Foveation Actions Replace the Wrist Camera in VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20064v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Graph-Reweighted Behavior Cloning with Human Interventions for Precise Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20504v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Human Demonstrations as Post-Training Data for Any Robot Body: Retargeting the Object, Not the Hand",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20351v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Interaction Latents as Actions for Contact-Rich Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.18855v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LIBERO-Industry: Benchmarking Robotic Manipulation under Industrial Process Constraints",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.16782v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.14406v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NeuroVLA: A Brain-inspired Embodied Intelligence for Fluid and Fast Reflexive Robotics Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.14628v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PACER: Process-Aware VLA Policy Learning from Human Corrections for Robotic Disassembly",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19248v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Post-Training, Finetuning, and Steering:A Field Guide for Curating Training Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19143v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SafeDriveVLA: Navigation-Conditioned World Model Dreaming for Conflict-Aware End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20609v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SEAR: Self-Evolving Agentic Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.18792v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SurgiCLAW: An Interpretable Atomic-Skill Agent for Precision Robotic Micromanipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.15766v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards Agentic Robots: Model, Data, Environment, and Harness",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20442v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Active Generative Simulation: Meta-Learning What to Simulate for Sim-and-Real Policy Co-Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.19479v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MorphAct: Robot Policies Morphing with the Worlds They Act In",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20019v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Do Discrete Actions Make Good Continuous Controllers?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20429v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "YOUDrive: Driving Style as a Composable Direction for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.14802v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.17521v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
