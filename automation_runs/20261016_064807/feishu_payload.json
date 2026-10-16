@@ -1,0 +1,309 @@
+{
+  "title": "2026-10-16",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-$\\Delta$: Learning Physical State Transition for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21306v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Phenomenology of Neural Geometry in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20840v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Do VLAs Really Follow Instructions? Diagnosing How-Level Instruction Following in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21251v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.22146v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21522v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When to Ask for Help: A Decision-Theoretic Account and Measurement Standard for Slow-Module Scheduling in Dual-System Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21160v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fast-VLA: You Only Think Once for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21389v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LTM: Latent Transition Based In-Context Memory for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21362v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Policy-Aligned Predictive Verification for Adaptive VLA Action-Chunk Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21434v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Should Robot Policies Learn to Predict? Rethinking Supervision Targets in Vision-Language-Action Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21915v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "REKI: Registering Knowledge in VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.22178v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CarryOn: A Dual-Loop Harness for Personalized and Reliable Robot Assistance",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21453v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Causal Analysis of Robot Foundation Models Enables Efficiency Gains",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20750v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "KODA: Kinematics--Observation Data Alignment for Humanoid Learning from Human Egocentric Demonstration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21152v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Memory as Weights: Internalizing Long-Term History for Streaming Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.22070v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.20767v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VeriVLA: Adaptive Test-Time Verification for Flow-Based VLAs with Latent World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21985v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "An Agentic Framework for Proactive Robots with Procedural Assistance Memory",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21211v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.22372v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TS-WAM: Temporal Latent Actions and World-Action Coupling for Vision-Language Robot Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.21922v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
