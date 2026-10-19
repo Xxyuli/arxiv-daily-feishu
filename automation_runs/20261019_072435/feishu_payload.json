@@ -1,0 +1,197 @@
+{
+  "title": "2026-10-19",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Confidence Calibration in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2507.17383v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Enhancing Visual Task-Redirection Attacks on Vision-Language-Action Models via Closed-Loop Optimization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23566v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Look Before You Act: Bridging Active Perception and Vision-Language-Action Models via Observation-Aligned Data Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23378v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.22951v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23271v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Plans Change, Remember: Replanning-Guided Visual Memory for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.22556v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Success Rate: Interventional Evaluation of Memory in Vision-Language-Action Systems",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23372v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Sliding Windows to Self-evolving Lifelong Memory: A Dual-perspective Survey of Memory Paradigms for Long-Horizon Robotics VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23319v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-Fabric: Learning Interaction for Composable Multi-Arm VLA Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23018v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23288v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GRASP: Global-Local Representation Alignment and Spatial-Physical Grounding for Bimanual Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23123v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Unifying Embodied Foundation Models via a Model-to-Policy Formulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.23053v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
