@@ -1,0 +1,239 @@
+{
+  "title": "2026-10-21",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FIT-MAC: A Closed-Loop Multi-Agent Framework for Robust Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28109v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28166v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Would Removing This Corruption Change? Failure Attribution for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.27277v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28019v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboCasa-Shift: Stage-Aware Robustness Evaluation of Vision-Language-Action Policies in Long-Horizon Household Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.27861v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-Retain: Benchmarking Cross-Dimension Effects of Vision Tuning in VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.27698v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-Rolling: Fewer Denoising Steps, Better Control via Adaptive Action Reuse",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.25043v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CondenseVLA: Learnable History Condensation for Efficient Multi-Frame VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.25927v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EMMA: Enhancing Robotic Control Robustness through a Generative Visual Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2509.22407v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EventSync: Event-Driven Memory Updates for History-Dependent Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.27917v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "KPHarness: Co-Evolving Knowledge and Probing for Long-Horizon Gaming Harnesses",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.27417v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Perceives but Doesn't Brake: A Perception-Action Binding Gap in Reasoning Driving VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28184v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PLaCA: Learning Patch-Level Future Latent Change for Action Generation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.27657v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28589v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28164v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
