@@ -1,0 +1,225 @@
+{
+  "title": "2026-10-22",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29866v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.25961v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Post-hoc Epistemic Uncertainty for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29730v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.20698v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SimPT: An Automated Simulation Framework for Intervention-Based VLA Post-Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29161v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30044v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AtomicRL: Atomic Reinforcement Learning for Long-Horizon Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30097v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FlowVLA: Learning Flow-Aware Physical Completion for Quantitative Robotic Pouring",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29692v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29560v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NavBind: Diagnosing Instruction-Action Binding at Route Forks in Navigation VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29203v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29329v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Agentic World Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30136v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HarnessPAI: An Evolving Harness for Physical AI",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.29166v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Real2Sem2Real: 3D Semantic Augmentations for Robot Learning from a Single Human RGB Demonstration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.28880v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
