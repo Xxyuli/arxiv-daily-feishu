@@ -1,0 +1,211 @@
+{
+  "title": "2026-10-23",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Echo: Coupled Action and Task Status Signal Denoising for Vision Language Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31569v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FocusVLA: Future-Intent Guided Dynamic View Routing for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31423v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Progress Probes $P^2$: Lightweight Runtime Monitoring for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31613v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HiSTEVE 1.0: Harnessing Human-Interface VLA Agents for Open-World Games",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31162v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DRILL: Training World Models to Improve Policies, Not Predict Pixels",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30814v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31427v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Association to Decision Value: Testing Paired Instruction Dependence for VLA Corpus Selection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.29646v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31166v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31670v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SmolVLA-MoE: Sparse Mixture-of-Experts for Efficient Multi-Task Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30732v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30438v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30735v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Co^2Gen: Collaboratively Generating Task Plans for Decentralized Multi-Robot and Human Collaboration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.30671v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
