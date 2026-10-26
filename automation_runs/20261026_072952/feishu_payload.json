@@ -1,0 +1,211 @@
+{
+  "title": "2026-10-26",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32102v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Tabletop to Walking Bot: Deploying a VLA Model on a Legged Manipulator Robot",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32271v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Full-Weight VLA Fine-Tuning Without an fp32 Master Copy Silently Erases Most Updates",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31859v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MAST-VLA: Skill-Conditioned Adaptation with Trajectory-Affordance Priors for Multi-Skill Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32312v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Human Corrections Travel: Safety in Federated VLA Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32888v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32431v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Do VLAs Know They Will Fail? Interpretable Success and Failure Patterns in Physical AI Systems",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32208v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32941v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TTT in VLA Models: Exploring Training with Human Demonstrations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32094v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32093v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.31845v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Retiming Robot Demonstrations with a Learned Speed Prior",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32676v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RobustRLlib: A Unified Library and Benchmark for Robust Reinforcement Learning Algorithms",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.32971v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
