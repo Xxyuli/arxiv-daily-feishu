@@ -1,0 +1,421 @@
+{
+  "title": "2026-10-27",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34186v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.33074v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Behaviour: A Stimulus-Response Safety Evaluation of Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34837v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboDuo: Attempt, Check and Atomic Recovery through Code for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34108v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robot Learning with Vision-Language-Action Models for Agricultural Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.26717v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Variational Cognitive Memory Abstraction for Long-Horizon Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34251v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.04933v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.33685v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.35010v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Power-of-Two Leaky Integrate-and-Fire Neurons for Event-Driven Vision-Language-Action Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.33658v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robot-Aligned 3D Gaussian Splatting for Precise Reaching with Wrist-Camera VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.35626v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TAD: Distilling Vision-Language-Action Policies from Teacher Trajectories Alone",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.33650v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34519v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34717v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActECC: Action Chunk Temporal Harnessing for Edge-Cloud Collaborative VLA Inference System",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.07949v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboGene: Diversity-Driven Agentic Task Generation Framework for VLA Pre-training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.16444v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AdaThinkDrive: Adaptive Thinking via Reinforcement Learning for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2509.13769v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Benchmarking Obstacle-Conditioned Safety in Household Robot Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34674v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.13444v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Late Breaking Results: Audio-Language-Action Models with Direct Speech Conditioning for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.33866v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning Dexterous Manipulation: Hands, Simulators, Training, and Evaluation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.33486v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Profiling a Frontier Agent with EBench: From Direct Control to Harness with Policy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.35832v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RobotAgentBench: Towards Open-world Robot Autonomy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34649v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34356v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UniManip: Open-World Robotic Manipulation via Agentic Operational Graphs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.13086v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Behavior Spatial Benchmark: Evaluating Spatial Understanding for Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.34051v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Labference: Benchmarking the Reasoning-Action Connection in Robotic Laboratories",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.35252v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Pretraining Knows What, Simulation Teaches How: Compositional Generalization in a Sim-Trained Robot Agent",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.35817v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
