@@ -1,0 +1,248 @@
+{
+  "run_id": "20261031_080427",
+  "title": "2026-10-31",
+  "request": {
+    "feishu_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "topic_raw": null,
+    "date": null,
+    "last_n_days": null,
+    "max_papers": null,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "default_keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "output_root": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs",
+    "auto_open_auth_browser": false,
+    "include_processed": false,
+    "skip_zotero": false,
+    "list_only": true
+  },
+  "topic": {
+    "raw": null,
+    "keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "slug": "vision-language-action-model-vision-language-action-vla"
+  },
+  "date_range": {
+    "start": "2026-10-31",
+    "end": "2026-10-31",
+    "mode": "today_visible"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2610.38508v1",
+      "title": "SaiVLA-JEPA: Evaluating Future Latent Prediction in JEPA-Conditioned VLA Control",
+      "authors": [
+        "Rufeng Xiao (VLA Research Team, Synthoid.ai), Ruihao Xiao (VLA Research Team, Synthoid.ai), Wei Chen (VLA Research Team, Synthoid.ai), Xinhai Sun (VLA Research Team, Synthoid.ai)"
+      ],
+      "abstract": "arXiv:2610.38508v1 Announce Type: cross Abstract: Joint-embedding predictive architectures (JEPAs) learn to predict representations rather than pixels, offering a compact way to model how visual scenes evolve. We ask whether this predictive objective improves closed-loop control when a vision-language-action (VLA) policy already uses V-JEPA features. We call our JEPA-conditioned flow policy family SaiVLA-JEPA. It combines a vision-language model with a diffusion transformer action expert and receives features from a frozen V-JEPA encoder. Two lightweight auxiliary heads predict future representations during training and are omitted at inference, leaving the action sampler unchanged. We compare policies without JEPA features, with current JEPA conditioning, and with additional future supervision on 10,030 paired LIBERO-Plus episodes. Current JEPA conditioning reaches about 82.5% success versus 71.6% without JEPA, while future supervision provides no detectable aggregate gain at the evaluated training budget. We separately evaluate SaiVLA-JEPA-TCA, which adapts latent context, and SaiVLA-JEPA-TPA, which adapts selected parameters. The context-retry gain is a system-level result under a larger attempt budget; parameter adaptation shows no consistent advantage over the frozen policy and target controls. These results motivate assessing latent-prediction objectives through paired closed-loop rollouts rather than latent loss alone.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-10-31",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2610.40532v1",
+      "title": "BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing",
+      "authors": [
+        "Xiangyu Xu, Bangshuai Peng, Ziyi Liu, Mengjie Zhao, Chenhao Lu, Zhengyang Fan, Huazhe Xu, Kaizhe Hu"
+      ],
+      "abstract": "arXiv:2610.40532v1 Announce Type: cross Abstract: How effectively can vision-language-action (VLA) models learn diverse language-conditioned behaviors as training data scales? Investigating this question requires large and varied robot datasets, whose collection on physical robots remains costly. We introduce BURGER, a language-conditioned robotic drawing benchmark with a scalable, prompt-driven pipeline for generating continuous drawing trajectories, both in simulation and the real world. In BURGER, an agent starts from the same blank canvas and controls a robot arm to draw the object or spatial composition specified by language, while each instruction allows an open-ended variety of valid drawings and stroke orders. Using 28,200 simulated demonstrations spanning 282 drawing tasks, we evaluate five representative VLA models across data scales, language grounding, and multimodal behavior. BURGER supports fine-grained analysis of language grounding, spatial composition, and action generation, revealing distinct failure patterns across VLA models. Our experiments suggest that some VLA models can benefit from greater task diversity and demonstration scale, capture multimodal drawing behaviors, and generalize to unseen compositions of familiar objects. Finally, we deploy a trained policy on a Franka Panda arm, demonstrating the ability to draw reactively under human intervention. Project homepage and code can be found at https://siyingzhao.github.io/BURGER/.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-10-31",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2610.40565v1",
+      "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+      "authors": [
+        "Pranjal Aggarwal, Sean Welleck"
+      ],
+      "abstract": "arXiv:2610.40565v1 Announce Type: cross Abstract: Realistic, fast robotics simulations could enable large-scale training of embodied AI models that transfer to the real world. However, despite decades of progress, available simulations cover only a narrow range of real-world tasks and physical phenomena. The core bottleneck is that creating better simulations requires significant expert effort and therefore does not scale. To address this, we introduce Gym-Anything for Robotics, a framework in which coding agents create realistic robotics simulations. Our core insight is that simulation creation is a coding agent task, so improvements in coding agents translate directly into richer and more faithful simulations. We select simulations based on U.S. GDP data to cover economically valuable physical work, define what makes a good simulation and a good task, and develop an adversarial creation-audit loop that checks each simulation and task against these definitions. Using this pipeline, we build RoboWorld, a set of 25 simulations with 25 test and 175 training RL environments of varying difficulty. Even the best frontier models fail on every RoboWorld test task, achieving an average reward of only 0.06. Building on RoboWorld, we introduce several new ways for frontier models to improve, including in-context learning across repeated attempts, a privileged teacher that reads the simulator state and teaches a student in context, self-assisted learning from the model's own privileged experience, and code policies that generate demonstrations across varied scenes to train vision-language-action models (VLAs) such as $\\pi_{0.5}$. Each of these substantially improves performance. We release our pipeline, RL environments, and benchmark to facilitate future research. Code and data are available at https://gym-anything.github.io/robotics",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published_date": "2026-10-31",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2610.37917v1",
+      "title": "What Actually Matters? A Paired Evaluation of Inference Settings for $\\pi_{0.5}$ on BEHAVIOR-1K",
+      "authors": [
+        "Ruben Hammele, Samira Huber, Mohammad Nazeri, Amirreza Payandeh, Alexandyr T. Card, Aaron Nguyen, Anuj Pokhrel, Daeun Song, Xuesu Xiao, S\\\"oren Pirk"
+      ],
+      "abstract": "arXiv:2610.37917v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) models offer a promising paradigm for general-purpose household robotics. However, inference and data-collection strategies that have been deployed in smaller-scale settings do not necessarily generalize to large-scale, diverse task suites. To address this gap, we conduct a systematic, paired evaluation of previously proposed inference and data-collection strategies across all 100 tasks. Our evaluation uses a fine-tuned $\\pi_{0.5}$ model based on the 2025 BEHAVIOR Challenge winner, which achieves a Q-score of 0.39 on the public test set. These results show that proposed strategies do not transfer uniformly to new environments and tasks. Project page, videos, and detailed analysis: https://rubenhammele.github.io/behavior2026",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published_date": "2026-10-31",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2610.39385v1",
+      "title": "UMI-Live for In-The-Wild Bimanual Robotics Data Collection",
+      "authors": [
+        "Govind Velamoor, Adrian Lin, Sam Jung, Spencer Mateega, Brandon Y. Yang, Amish Sethi"
+      ],
+      "abstract": "arXiv:2610.39385v1 Announce Type: cross Abstract: Universal Manipulation Interface (UMI) devices allow human experts to demonstrate tasks for robot learning without teleoperating physical robots. Using these demonstrations as training data still requires a consistent hardware setup, calibration, and data processing. We present UMI-Live, a full-stack open-source bimanual UMI system for in-the-wild data collection. We design our custom UMI-Live hardware to integrate camera and LiDAR--inertial sensing, onboard compute, and power, without external tracking equipment or calibration within the collection environment. We implement a simple user interface for recording data while an asynchronous pipeline performs parallel SLAM reconstruction and publishes training-ready datasets. We also release software that supports dual-YAM teleoperation and VLA policy training and inference. We validate UMI-Live data quality by fine-tuning $\\pi_{0.5}$ and MolmoAct2, achieving success rates of 10/10 and 8/10, respectively on a bimanual pick-and-place task. Furthermore, we release 40 hours of UMI-Live data across three tasks, and complete hardware designs, software, and reproduction guides at our $\\href{https://umi-live.github.io/}{\\text{project website}}$.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-10-31",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    }
+  ],
+  "stats": {
+    "total_papers": 5,
+    "grouped_dates": 1,
+    "images_found": 0,
+    "analysis_failed": 0,
+    "run_overview": "本次共收录 5 篇论文。"
+  },
+  "feishu": {
+    "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "target_doc_id": null,
+    "target_title": "2026-10-31",
+    "publish_ready": true,
+    "ok": true,
+    "title": "Arxiv-paper-list",
+    "document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "block_count": 1186,
+    "appended_from_index": 1177,
+    "source_node_token": "GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "source_space_id": "7532825061615927324",
+    "source_document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "publish_mode": "append_to_wiki_document",
+    "bridge_stdout": "{\"ok\":true,\"source_doc_url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"title\":\"Arxiv-paper-list\",\"document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"block_count\":1186,\"appended_from_index\":1177,\"source_node_token\":\"GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"source_space_id\":\"7532825061615927324\",\"source_document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"publish_mode\":\"append_to_wiki_document\"}"
+  },
+  "zotero": {
+    "root_collection": "arxiv-daily",
+    "run_collection": null,
+    "skipped": true
+  },
+  "outputs": {
+    "report_markdown": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261031_080427/report.md",
+    "feishu_payload": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261031_080427/feishu_payload.json",
+    "publish_plan": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261031_080427/publish_plan.json"
+  },
+  "errors": [],
+  "status": "completed"
+}

@@ -1,0 +1,99 @@
+{
+  "title": "2026-10-31",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SaiVLA-JEPA: Evaluating Future Latent Prediction in JEPA-Conditioned VLA Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.38508v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.40532v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.40565v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Actually Matters? A Paired Evaluation of Inference Settings for $\\pi_{0.5}$ on BEHAVIOR-1K",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.37917v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UMI-Live for In-The-Wild Bimanual Robotics Data Collection",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.39385v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
