@@ -1,0 +1,197 @@
+{
+  "title": "2026-11-02",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.41408v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.39287v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA Policies Do Not Know When Not to Act: Unintended Task Execution and Start Suppression",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.41609v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.40799v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Nexus-VLA: Bridging Human and Robot Experiences via a Shared Hierarchical Semantic Latent Space",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.42021v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "$\\pi$-StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.02083v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.40016v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "STAR: Steering Action Representations during Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.41009v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TRACE: Target-State Risk-Aligned Conditional Execution for Embodied Tracking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.41275v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.41857v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.40828v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.42053v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
