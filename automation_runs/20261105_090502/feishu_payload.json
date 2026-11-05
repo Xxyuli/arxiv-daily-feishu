@@ -1,0 +1,141 @@
+{
+  "title": "2026-11-05",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.06447v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Pixels to Actions - Towards Native Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.06918v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.06710v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.05667v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MotoVerse: A Benchmark for Predictive Perception of Motorized Two-Wheelers in Dense Unstructured Traffic",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.06007v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.06598v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Can Astra Solve RoboMME without Breaking the Bank?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.06184v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.06475v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
