@@ -1,0 +1,127 @@
+{
+  "title": "2026-11-06",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08425v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "T3R: Training-Free Two-Stage Token Refinement Towards Efficient and Robust VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08413v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.07513v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "La-JEPA: Compact Robot Policies with Latent World Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08156v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Vision-Language Models Are Joint Denoisers in Robotic Action Generation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.01215v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VTAM: Efficient Visuo-Tactile World-Action Models for Contact-Rich Manipulation without Tactile Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.23481v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Kinematic Hypothesis Context: Embodiment-Conditioned Learned Video Coding for Bandwidth-Limited Robot Policy Uplinks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.07411v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
