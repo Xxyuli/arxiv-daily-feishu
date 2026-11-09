@@ -1,0 +1,211 @@
+{
+  "title": "2026-11-09",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActPrune: Action-Grounded Visual Token Pruning for Efficient Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08827v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HiMEM: Hippocampus-Inspired Memory Consolidation, Pruning, and Composition for Vision-Language-Action Models in 3D Scenes",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09355v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08698v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DobotTrack: Target-Grounded Vision-Language-Action Learning for Embodied Person Tracking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09041v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Localizing and Editing the Goal Representation of a Vision-Language-Action Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08895v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08577v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PRISM: Primitive Routing via In-context Skill Mixing for Retentive VLA Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08917v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SURE:Spatiotemporal Uncertainty Representation for Efficient Vision-Language-Action Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09684v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA Handover: Failure-Prediction-Based Switching from On-Robot to Server VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.08987v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "On Agentic Manipulation Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09892v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ODEAction: From Predicting Chunks to Evolving Actions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09672v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Can LLMs Debug Robots by Editing Their Weights?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09376v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Toward the Era of Agentic Embodied Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09124v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
