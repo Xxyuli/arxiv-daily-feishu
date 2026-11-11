@@ -1,0 +1,438 @@
+{
+  "run_id": "20261111_085733",
+  "title": "2026-11-11",
+  "request": {
+    "feishu_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "topic_raw": null,
+    "date": null,
+    "last_n_days": null,
+    "max_papers": null,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "default_keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "output_root": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs",
+    "auto_open_auth_browser": false,
+    "include_processed": false,
+    "skip_zotero": false,
+    "list_only": true
+  },
+  "topic": {
+    "raw": null,
+    "keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "slug": "vision-language-action-model-vision-language-action-vla"
+  },
+  "date_range": {
+    "start": "2026-11-11",
+    "end": "2026-11-11",
+    "mode": "today_visible"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2611.13030v1",
+      "title": "APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models",
+      "authors": [
+        "Xiaoyang Xing, Chun-Mei Feng, Anthony Cohn, Xiaoliang Gong, Asoke Nandi"
+      ],
+      "abstract": "arXiv:2611.13030v1 Announce Type: new Abstract: Vision-language-action (VLA) policies have demonstrated strong generalization in robotic manipulation, yet processing dense visual tokens often incurs high inference latency. Visual token pruning offers a practical way to reduce this cost, but identifying a compact set of tokens that preserves reliable action generation remains challenging. Existing methods largely rely on static or immediate heuristic cues to estimate token importance. We introduce APS-VLA, a framework that learns visual token selection from robot demonstrations while keeping the pretrained VLA backbone frozen. A lightweight Decision Influence Estimator scores tokens conditioned on current visual observations, language instructions, and robot proprioception. Its training combines two complementary signals: action supervision matches both the full-input policy predictions and demonstrated actions, while an auxiliary visual transition objective uses demonstrated actions to predict subsequent visual features from the selected representation. At deployment, the estimator performs a single hard selection and packing step before the policy's native action-generation procedure; the auxiliary predictor is removed. Experiments with OpenVLA-OFT on LIBERO and with $\\pi_{0.5}$ and XR-1 on RoboCasa365 demonstrate inference acceleration with modest changes in task success. Across five real-world tasks on two dual-arm platforms, APS-VLA reduces mean policy inference latency from 137.25 to 93.25 ms, achieving a $1.47\\times$ speedup with an average success rate of 61%, compared with 60% for the unpruned baseline. Together, these results support APS-VLA as a modular, plug-in framework for efficient robotic control across VLA architectures, preserving the underlying policy parameters and native action-generation procedure.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published_date": "2026-11-11",
+      "score": 12.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2602.02212v2",
+      "title": "3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds",
+      "authors": [
+        "Zheyuan Zhou, Liang Du, Zixun Sun, Xiaoyu Zhou, Ruimin Ye, Qihao Chen, Yinda Chen, Lemiao Qiu"
+      ],
+      "abstract": "arXiv:2602.02212v2 Announce Type: replace Abstract: Despite advances in vision-language-action (VLA) models, they remain limited in highly dynamic game settings such as 3D open worlds and competitive player versus player (PvP) settings, where agents must efficiently extract sparse, actionable signals from dense visual input while integrating multimodal cues to track off-screen high-value targets in real time. To address this, we introduce 3A-VLA (Abstraction-Aligned Action VLA), a framework that grounds action learning in explicit intention and environment abstractions rather than superficial pattern matching. We introduce dual task-agnostic abstractions: the intention abstraction (IA), which condenses verbose instructions and reasoning into explicit semantic primitives, and the environment semantics abstraction (ESA), which structures dense visual streams into a spatial-functional affordance representation to guide grounded actions. We further propose an abstraction alignment reweighting (AAR) module that adaptively reweights the action imitation loss. A continuous intention-environment alignment signal is used to emphasize reliable action supervision when abstractions agree and reduce the influence of ambiguous demonstrations when they diverge, thereby learning a policy that balances fine-grained control and high-level reasoning without the need for manual rules. Extensive experiments show that 3A-VLA performs competitively among the evaluated baselines in both open-world (Minecraft) and competitive PvP (Game for Peace) settings. It also demonstrates zero-shot combat transfer from Game for Peace to high-fidelity games, including Valorant, CS2, GTA V, Elden Ring, and Mount & Blade.",
+      "categories": [
+        "cs.CV"
+      ],
+      "published_date": "2026-11-11",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.09964v2",
+      "title": "How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning",
+      "authors": [
+        "Rahul Chand, Miguel Villa Floran"
+      ],
+      "abstract": "arXiv:2611.09964v2 Announce Type: replace Abstract: Pretrained vision language action (VLA) models show strong zero-shot performance but they are rarely deployed directly and are often first post-trained on demonstrations from the target setting. Yet VLAs are typically compared by zero-shot or full-data fine-tuned success which reveals little about the data and compute required for downstream adaptation. We study adaptation efficiency for six VLAs ($\\pi_0$, $\\pi_{0.5}$, and GR00T N1-N1.7) on four LIBERO suites, varying both demonstrations and training steps. This reveals differences hidden by full-data fine-tuning: models which are within two points on the full LIBERO-Spatial dataset differ by up to 3$\\times$ in success with 50 demonstrations. $\\pi_{0.5}$ needs 2-5$\\times$ fewer demonstrations than $\\pi_0$ and is the most sample-efficient model at every budget, with the largest gap on the long-horizon suite. Within GR00T, N1.5 adapts more efficiently than N1.6 and N1.7 on three of four suites, despite their stronger zero-shot performance. We also study one pretraining factor behind these differences by freezing the VLM during finetuning: this severely degrades the $\\pi$ models whose VLM is jointly trained with the action expert during pretraining, but barely affects GR00T models.",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "published_date": "2026-11-11",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.13160v1",
+      "title": "How Much of Your VLA Is kNN",
+      "authors": [
+        "Denis Grachev, Damien LaRocque, Omar Moured"
+      ],
+      "abstract": "arXiv:2611.13160v1 Announce Type: cross Abstract: Vision-language-action (VLA) models now exceed 95% success on the LIBERO simulation benchmark, yet it remains unclear how much of this performance requires generalization beyond the training demonstrations. In this work, we show that retrieving nearby demonstrations and reusing their action chunks achieves a success rate of 91.7 % on LIBERO without policy training. Under LIBERO-Plus perturbations, retrieval shows the smallest drop of all evaluated policies. Across nine publicly available VLAs, fine-tuning mostly makes the vision-language backbone a better retrieval key, and the actions of the VLAs remain close to the demonstrations. In addition, we introduce Local Action Consistency (LAC), an offline metric that measures whether nearby observations in representation space are also associated with similar future actions. We show that LAC tracks the success rate of retrieval and can guide the training of a retrieval key. Our evaluation and source code are available at https://github.com/sereact/lerobot_knn.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published_date": "2026-11-11",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.14488v1",
+      "title": "Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies",
+      "authors": [
+        "Chubin Zhang, Bo An"
+      ],
+      "abstract": "arXiv:2611.14488v1 Announce Type: new Abstract: Memory-augmented vision-language-action (VLA) policies are meant to remember what happened. Many of them, however, fill memory by time: they sample frames uniformly across the episode and stamp each frame with its time step. Because time passes even when nothing happens, such a memory may not tell waiting from working. We show that it does not. On the counting tasks of RoboMME, we make the robot briefly pause or fidget its wrist. Such a null event changes nothing the task depends on, yet a released memory VLA counts the interval as work done and stops early. We call this failure phantom progress. It cuts success from 47 to 16 of 50 on one task and from 44 to 10 on the other. When the same frames are withheld from memory, success returns, so the cause lies in memory rather than in the interruption itself. We trace the failure to a temporal shortcut: because demonstrations proceed at a steady pace, elapsed time predicts progress. Indeed, rescaling the time stamps alone makes the policy stop early when the clock runs fast and repeat when it runs slow. Surprisingly, removing the time encoding does not cure the failure, because the frames of a null event still occupy slots of the time-sampled memory. Across RoboMME's released designs, vulnerability follows how memory is indexed. Of the fixes the diagnosis suggests, training with injected pauses does not remove the failure and impairs counting, whereas indexing memory by events recovers half or more of the loss without retraining. A memory meant to remember what happened should count events rather than clock ticks.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-11",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.11089v2",
+      "title": "Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution",
+      "authors": [
+        "Takayuki Osa, Kazuki Ota"
+      ],
+      "abstract": "arXiv:2611.11089v2 Announce Type: replace Abstract: Vision-based control policies, including vision-language-action models, have enabled robots to perform increasingly complex tasks. However, their execution speed is often limited by the high computational cost of action inference. In this work, we investigate what can be achieved at the control level without modifying the underlying policy learning process. We introduce an asynchronous inference and control framework that enables fast task execution while maintaining smooth and stable robot motions. By formulating the generation of continuous target positions from discontinuous model predictions as a tracking control problem, our method makes asynchronous inference practical for real robots. We further accelerate execution through adaptive action skipping based on the variance of predicted positions. Experiments with Action Chunking Transformer and OpenVLA-OFT on a bimanual robot demonstrate substantial speedups while preserving high task success rates.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-11",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.14092v1",
+      "title": "DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning",
+      "authors": [
+        "Huaijin Pi, Zehong Shen, Yong Wang, Kechun Xu, Changpeng Wang, Dingkun Wei, Xueyang Wang, Wenjia Wang, Xing Zhu, Yujun Shen, Taku Komura"
+      ],
+      "abstract": "arXiv:2611.14092v1 Announce Type: new Abstract: We study how to generate diverse, physically executable robot demonstrations for dexterous vision-language-action (VLA) learning. Existing demonstration-generation methods typically rely on costly teleoperated examples. Meanwhile, human hand--object datasets provide a reusable source, but existing transfer methods mainly reproduce given interactions. Turning these interactions into VLA training data further requires coverage of different objects and manipulation locations, together with executable arm and finger actions, and visual observations. To achieve this, we present DexSeed, a framework for low-cost generation of dexterous robot data from human hand--object interactions. Our key idea is to expand human sequences while preserving their grasps and realizing the resulting motions under arm-tracking dynamics in physics simulation. Specifically, we organize source sequences by grasp mode with shared language descriptions. InteractionMesh-based retargeting and arm trajectory augmentation adapt these sequences to the robot hand, different object geometries, and pick-and-place locations while preserving local hand--object relationships. An RL finger-control policy produces executable rollouts, while the arm tracks precomputed trajectories. Rendered observations and recorded actions from successful rollouts are paired with grasp descriptions to fine-tune a VLA. Experiments show improved contact fidelity in retargeting and more reliable whole-arm execution than the evaluated baselines. Simulation evaluation and real-world deployment further demonstrate that a VLA fine-tuned solely on the generated demonstrations can execute language-specified grasps. Project page: https://robbyant-research.github.io/DexSeed/.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-11",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2601.11475v2",
+      "title": "Generative Scenario Rollouts for End-to-End Autonomous Driving",
+      "authors": [
+        "Rajeev Yasarla, Deepti Hegde, Shizhong Han, Hsin-Pai Cheng, Yunxiao Shi, Meysam Sadeghigooghari, Shweta Mahajan, Apratim Bhattacharyya, Litian Liu, Risheek Garrepalli, Thomas Svantesson, Fatih Porikli, Mohammad Ghavamzadeh, Hong Cai"
+      ],
+      "abstract": "arXiv:2601.11475v2 Announce Type: replace Abstract: Vision-Language-Action (VLA) models are emerging as highly effective planning models for end-to-end autonomous driving systems. However, current works mostly rely on imitation learning from sparse trajectory annotations and underutilize their potential as generative models. We propose Generative Scenario Rollouts (GeRo), a plug-and-play framework for VLA models that jointly performs planning and generation of language-grounded future traffic scenes through an autoregressive rollout strategy. First, a VLA model is trained to encode ego vehicle and agent dynamics into latent tokens under supervision from planning, motion, and language tasks, facilitating text-aligned generation. Next, GeRo performs language-conditioned autoregressive generation. Given multi-view images, a scenario description, and ego-action questions, it generates future latent tokens and textual responses to guide long-horizon rollouts. A rollout-consistency loss stabilizes predictions using ground truth or pseudo-labels, mitigating drift and preserving text-action alignment. This design enables GeRo to perform temporally consistent, language-grounded rollouts that support long-horizon reasoning and multi-agent planning. On Bench2Drive, GeRo improves driving score and success rate by +15.7 and +26.2, respectively. By integrating reinforcement learning with generative rollouts, GeRo achieves state-of-the-art closed-loop and open-loop performance, demonstrating strong zero-shot robustness. These results highlight the promise of generative, language-conditioned reasoning as a foundation for safer and more interpretable end-to-end autonomous driving.",
+      "categories": [
+        "cs.CV"
+      ],
+      "published_date": "2026-11-11",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.14432v1",
+      "title": "One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge",
+      "authors": [
+        "Ilia Larchenko, Gleb Zarin, Atindra Nair, Keerti Manney, Vitaly Kleban, Mirko Kiefer, Anjana Yodaiken"
+      ],
+      "abstract": "arXiv:2611.14432v1 Announce Type: cross Abstract: We describe our solution for the 2026 BEHAVIOR Challenge: 100 long-horizon household tasks in the OmniGibson simulator. We placed 9th on the final leaderboard, the only independent team in the top 10. The core of the solution is a single vision-language-action (VLA) model, one checkpoint for all 100 tasks, built on our 1st-place 2025 solution, which is based on $\\pi_{0.5}$. On the 50 tasks shared with 2025, its Q rises from 0.260 to 0.371; across all 100 tasks it scores 0.392. Our main conclusion from 2025 was that the model was undertrained, so most of the 2026 work went into training the model for longer, optimizing some training parameters, making each training step slightly faster and reducing the gradient noise: a migration from 50 to 100 tasks (semantic stages built from the demonstrations' skill annotations, task and stage embeddings of new tasks warm-started from similar old ones, and a 21-dimensional action space matching the teleoperation controls); variance-reduced multi-sample flow matching with a simple noise-vs-compute model that picks the number of action-expert samples per observation without ablations; and a 200k-step training run, about one pass over the 211M frames of the demonstrations. A cloud evaluation infrastructure keeps a shared record with provenance, episode diagnostics and restorable simulator states, and runs six simulators on one GPU together faster than real time. On top of the learned policy, 14 tasks are routed to a GPT-6 Astra coding agent that controls the robot through observation and motion tools, starting every episode from a frozen copy of its own practice session on training instances. Across these 14 tasks, Astra's mean Q is 0.639, against 0.108 for the learned policy. The public submission included only part of the Astra results and scored 0.446 Q with 27.3% full-task success.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published_date": "2026-11-11",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.13039v1",
+      "title": "Robo-MLT: Dual-System Robotic Manipulation for Long-Horizon Medical Laboratory Tasks",
+      "authors": [
+        "Zequan Zeng, Kai Wang, Delvin Ce Zhang, Huaping Liu, Zhipeng Yuan, Junqin Yang, YunLong Zhang"
+      ],
+      "abstract": "arXiv:2611.13039v1 Announce Type: new Abstract: Reliable medical laboratory automation requires robots to complete entire workflows in protocol order while handling changes during execution. A robot may execute each motion correctly yet fail the workflow by confusing visually similar stages or stalling after human intervention. We present Robo-MLT, a dual-system framework that couples explicit workflow monitoring with learned action generation. A vision--language planner composes an ordered atomic-skill sequence from the protocol and the initial workspace observation. A multiframe execution monitor detects when the active skill has completed or become infeasible, then advances the workflow or triggers replanning. A skill-conditioned vision--language--action policy generates the manipulation trajectories, and an asynchronous runtime coordinates it with the monitor. We evaluate Robo-MLT against four policy baselines and a VLM-based monitor baseline on blood gas analysis and blood sample tube sorting, with 50 nominal configurations per method and 20 sample-removal configurations. Robo-MLT achieves task success rates of 82\\% and 70\\%, exceeding $\\pi_{0.5}$ by 30 and 22 percentage points, respectively. After an operator removes the sample being handled, the system revises the remaining plan and continues processing the other samples. These results indicate that, under the evaluated conditions, explicit workflow monitoring makes long-horizon laboratory manipulation more reliable and recoverable.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-11",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.13034v1",
+      "title": "RoboACE: Adversarial Co-Evolution for Robot Self-Improvement",
+      "authors": [
+        "Delin Zhao, Zhengrong Yue, Junlin He, Yali Wang"
+      ],
+      "abstract": "arXiv:2611.13034v1 Announce Type: new Abstract: Robot agents can improve reusable skills, planning procedures, and recovery strategies from execution feedback, yet a fixed practice source leaves the search for new weaknesses unchanged. Useful practice depends on the agent's current capabilities, so the procedure that chooses practice must also be revisable. We present RoboACE (Robot Adversarial Co-Evolution), a framework that jointly evolves curriculum and execution harnesses around frozen foundation models. The curriculum harness uses accumulated capability evidence to propose informative challenges, while the execution harness responds with reusable revisions that expand execution capabilities. Alternating updates hold one side fixed as the other changes, and admitted challenges form fixed snapshots for comparing execution revisions. Starting from a compact set of LIBERO practice conditions, the resulting frozen deployment outperforms the evaluated controllers and agent systems across four LIBERO-family panels. On LIBERO-PRO, it reaches 74.0% success, exceeding the initial deployment by 15.0 percentage points and direct execution by its VLA controller by 13.5 points. Case studies document changes to evidence-guided practice selection, drawer-skill grounding, and controller intervention.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-11",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    }
+  ],
+  "stats": {
+    "total_papers": 11,
+    "grouped_dates": 1,
+    "images_found": 0,
+    "analysis_failed": 0,
+    "run_overview": "本次共收录 11 篇论文。"
+  },
+  "feishu": {
+    "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "target_doc_id": null,
+    "target_title": "2026-11-11",
+    "publish_ready": true,
+    "ok": true,
+    "title": "Arxiv-paper-list",
+    "document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "block_count": 1257,
+    "appended_from_index": 1242,
+    "source_node_token": "GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "source_space_id": "7532825061615927324",
+    "source_document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "publish_mode": "append_to_wiki_document",
+    "bridge_stdout": "{\"ok\":true,\"source_doc_url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"title\":\"Arxiv-paper-list\",\"document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"block_count\":1257,\"appended_from_index\":1242,\"source_node_token\":\"GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"source_space_id\":\"7532825061615927324\",\"source_document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"publish_mode\":\"append_to_wiki_document\"}"
+  },
+  "zotero": {
+    "root_collection": "arxiv-daily",
+    "run_collection": null,
+    "skipped": true
+  },
+  "outputs": {
+    "report_markdown": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261111_085733/report.md",
+    "feishu_payload": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261111_085733/feishu_payload.json",
+    "publish_plan": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261111_085733/publish_plan.json"
+  },
+  "errors": [],
+  "status": "completed"
+}

@@ -1,0 +1,183 @@
+{
+  "title": "2026-11-11",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.13030v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.02212v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.09964v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "How Much of Your VLA Is kNN",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.13160v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.14488v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.11089v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.14092v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Generative Scenario Rollouts for End-to-End Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.11475v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.14432v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robo-MLT: Dual-System Robotic Manipulation for Long-Horizon Medical Laboratory Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.13039v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboACE: Adversarial Co-Evolution for Robot Self-Improvement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.13034v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
