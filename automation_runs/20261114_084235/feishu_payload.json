@@ -1,0 +1,85 @@
+{
+  "title": "2026-11-14",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.11854v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning Low-Latency Action Verification for Frozen Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.14834v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CARE-Drive: Coupled Alternating Refinement for Ego-trajectories",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.15360v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AI Sandboxes: A Threat Model, Taxonomy, and Measurement Framework",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.18532v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
