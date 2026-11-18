@@ -1,0 +1,864 @@
+{
+  "run_id": "20261118_094958",
+  "title": "2026-11-18",
+  "request": {
+    "feishu_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "topic_raw": null,
+    "date": null,
+    "last_n_days": null,
+    "max_papers": null,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "default_keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "output_root": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs",
+    "auto_open_auth_browser": false,
+    "include_processed": false,
+    "skip_zotero": false,
+    "list_only": true
+  },
+  "topic": {
+    "raw": null,
+    "keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "slug": "vision-language-action-model-vision-language-action-vla"
+  },
+  "date_range": {
+    "start": "2026-11-18",
+    "end": "2026-11-18",
+    "mode": "today_visible"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2611.20314v1",
+      "title": "NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning",
+      "authors": [
+        "Ruichen Deng, Qinyu Zhao, Yong-Hyun Park, Mutian Tong, Liang Zheng, Jiatao Gu"
+      ],
+      "abstract": "arXiv:2611.20314v1 Announce Type: new Abstract: Autoregressive normalizing flows (NFs) provide a tractable density for learning and sampling continuous robot actions. We show that a single maximum-likelihood objective can train vision--language--action (VLA) policies competitive with leading methods on manipulation benchmarks. We present NF-VLA, which combines conditional autoregressive normalizing flows with score-based action refinement. Its deep--shallow architecture concentrates visual, language, and proprioceptive prefix conditioning in a high-capacity deep block, while unconditioned shallow blocks provide a shared invertible action transformation. The vision--language backbone and flow are jointly trained by exact maximum likelihood on Gaussian-smoothed action chunks. The same learned density supplies a single score-based correction at inference, refining generated actions to account for training-time smoothing without a separately trained denoiser. Trained on LIBERO from a pretrained vision--language backbone without robot pretraining, NF-VLA achieves 98.35\\% success across the four standard suites and 72.6\\% on LIBERO-Plus using the same checkpoint without further fine-tuning. Ablations show that deep-only prefix conditioning and score-based refinement both improve closed-loop success. Together, these results establish carefully structured autoregressive flows as a competitive approach to VLA control, with one learned density supporting policy training, action generation, and refinement.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-11-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20010v1",
+      "title": "PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models",
+      "authors": [
+        "Hanbo Zhang, Lianlei Shan, Liuhaichen Yang, Zezhi Tang"
+      ],
+      "abstract": "arXiv:2611.20010v1 Announce Type: new Abstract: Test-time scaling improves vision-language-action (VLA) policies by drawing several action candidates and executing the best one. We find that its returns diminish quickly when the candidates are resampled from one decoder: they differ by noise rather than by plan, and for each of three resampling sources, going from four to eight candidates adds only 0.06-0.07 to the average number of completed tasks on CALVIN. We introduce PlanDiv, an action head that makes the candidates differ by plan: a lightweight planner proposes K latent plan hypotheses, a shared masked-diffusion executor decodes one action chunk per plan from a single backbone pass, and the policy executes the chunk that its own likelihood ranks highest. The plans are learned from demonstrations alone, without plan labels or rewards. With the backbone, data and training recipe held fixed, eight plan-conditioned candidates raise five-task chain success on CALVIN ABC$\\rightarrow$D from 56.9% to 69.9%, while eight candidates from autoregressive, plan-free or same-plan resampling reach at most 64.9%. The same-plan baseline is PlanDiv's own checkpoint with the plan held fixed, so this gap comes from the plans, not from drawing more samples. On LIBERO-Long, four plans remove 40% of single-candidate failures, against at most 21% for matched resampling. On a real Franka arm the gain appears where a task admits more than one solution: PlanDiv is on par with a single-output OpenVLA-OFT+ baseline on a one-solution task and succeeds in 51 of 54 trials against 40 of 54 on two tasks with two solutions.",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published_date": "2026-11-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.21607v1",
+      "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
+      "authors": [
+        "Ruixi Yu, Dairu Liu, Xuchuan Chen, Zekun Qi, Zekai Li, Zhuo Cao, Luyang Niu, Yingsheng Zhang, Sikai Liang, Ke Fan, He Wang, Li Yi"
+      ],
+      "abstract": "arXiv:2611.21607v1 Announce Type: new Abstract: Frontier Vision-Language Models (VLMs) such as GPT-6 Astra have demonstrated remarkable capabilities in robot control, suggesting that broad pretraining provides knowledge valuable for physical action. Yet most Vision-Language-Action (VLA) policies still rely on much smaller VLM backbones, leaving this potential largely untapped. We ask whether frontier-scale representations can provide a stronger foundation for robot learning. We introduce ScaleVLA, which connects a 552B DeepSeek-V4.1-Flash backbone to a trainable action DiT, and systematically compare VLMs from 2B to 552B under a shared training setup. We evaluate three fundamental capabilities of robot foundation models. In sample efficiency, just 10 demonstrations outperform a 2B backbone trained with 50 (87.8% vs. 85.6%). In generalization, LIBERO-PRO success reaches 45.1%, compared with at most 31.3% for smaller backbones. In precise manipulation, real-world charger insertion improves from 4/10 to 9/10 successes, with gains concentrated in contact-sensitive alignment. Despite its scale, ScaleVLA achieves 216 ms median latency per action chunk. Our findings suggest that frontier VLMs can serve not only as reasoning agents, but also as powerful representational foundations for efficient and generalizable robot policies.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20460v1",
+      "title": "Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models",
+      "authors": [
+        "Jingru Guo, Alessandra Russo, Joey Bose, Christos Ziakas"
+      ],
+      "abstract": "arXiv:2611.20460v1 Announce Type: new Abstract: Flow-based vision-language-action (VLA) models achieve strong performance in robotics through imitation learning, yet fine-tuning them with on-policy reinforcement learning (RL) is limited. In group-based RL methods like Group Relative Policy Optimization (GRPO), every rollout step requires multi-step ODE integration, and the sampler's limited stochasticity leads to rollout groups with low variance. We propose VLA-SSD, which addresses both high inference latency and limited stochasticity. In particular, our method self-distills a pretrained flow-matching action head into a stochastic one-step policy by conditioning a single-jump generator on a Brownian path. We derive a conditional action density via our stochastic one-step policy, enabling efficient post-training via likelihood-ratio RL algorithms. We show that distilling VLA-SSD from the $\\pi_0$ VLA reduces the action head's forward-pass time by a factor of 7.7, at the cost of a 5.5% relative decrease in the success rate on the LIBERO benchmark. However, by leveraging the increased sample diversity of VLA-SSD during group generation, post-training a $\\pi_{0.5}$ VLA using GRPO yields a 20.6% relative improvement.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.19131v1",
+      "title": "Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI",
+      "authors": [
+        "Fatih Temiz, Melike Erol-Kantarci"
+      ],
+      "abstract": "arXiv:2611.19131v1 Announce Type: new Abstract: Vision-language-action (VLA) models enable embodied artificial intelligence (AI) by translating visual observations and language instructions into robotic actions. Emerging use cases in physical AI are expected to drive the need for efficient inference and communication, as the computational demands of the VLA models pose challenges for real-time control with limited onboard resources. Test-time scaling through latent reasoning allows these models to refine hidden representations without generating explicit chain-of-thought (CoT) tokens, but introduces a trade-off between task success, inference latency, and energy consumption. In this paper, we address the efficient collaborative inference under a realistic communication scenario. We propose a wireless edge-assisted framework for adaptive latent reasoning (WEALR) that augments onboard computation with edge computing. A decision-making agent jointly selects the execution location and latent-reasoning convergence threshold. We formulate this joint adaptation as a constrained Markov decision process (CMDP). A Lagrangian-constrained deep reinforcement learning (CDRL) approach, namely trust region policy optimization Lagrangian (TRPO-Lag), learns to balance task performance and resource consumption under varying wireless conditions and task requirements. We evaluate the framework using LIBERO manipulation tasks, profiled VLA inference costs, and ray-traced wireless channels. Experimental results demonstrate that TRPO-Lag achieves up to 23% higher feasibility-weighted task success rate compared to benchmark CDRL methods.",
+      "categories": [
+        "cs.RO",
+        "cs.NI"
+      ],
+      "published_date": "2026-11-18",
+      "score": 9.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.34982v4",
+      "title": "ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning",
+      "authors": [
+        "Di Zhu, Ziheng Yan, Fang Wan"
+      ],
+      "abstract": "arXiv:2609.34982v4 Announce Type: replace-cross Abstract: Vision-Language-Action (VLA) models have shown great promise for robotic manipulation by mapping multi-modal semantics to physical actions. However, this mapping inherently struggles to align these coarse-grained semantics with fine-grained temporal execution. It leaves VLA models with limited generalization and insufficient robustness in cluttered environments. To overcome this issue, we propose ActionUNet, an efficient multi-scale fine-tuning framework that enhances pre-trained VLA models with minimal computational cost. ActionUNet first constructs a lightweight temporal U-Net within the temporal-aligned action feature space to fuse hierarchical structural priors, effectively bridging the scale gap between semantics and temporal executions. Recognizing that multi-scale modeling can disrupt microscopic temporal continuity and cause mechanical oscillations, ActionUNet then employs a conditional SIREN as a continuous action decoder. Equipped with explicit second-order smoothness constraints, this decoder guarantees temporal continuity and reduces high-frequency motion jitter. By smoothing temporal discontinuities from multi-scale fusion, this continuous formulation reduces mechanical execution failures while preserving the base VLA model's generalization and manipulation robustness. Extensive experiments on RoboTwin 2.0 and LIBERO-Plus benchmarks, together with real-world hard evaluations, demonstrate that ActionUNet significantly improves {\\pi}0.5 success rates by absolute 9.8%, 6.1%, and 11.4%, respectively, while also generalizing to the regression-based OpenVLA-OFT backbone, highlighting its effectiveness and efficiency as a fine-tuning strategy. Code and implementation details are available at https://github.com/Di-Zhu123/ActionUNet.",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20971v2",
+      "title": "FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies",
+      "authors": [
+        "Qixuan Wu (School of Artificial Intelligence, Beihang University, Beijing, China), Xiaole Yang (School of Software, Beihang University, Beijing, China), Yuguang Yang (School of Electronic and Information Engineering, Beihang University, Beijing, China), Canyu Chen (National College for Excellent Engineers, Beihang University, Beijing, China), Linlin Yang (Communication University of China, Beijing, China), Haixia Pan (School of Software, Beihang University, Beijing, China), Guodong Guo (Lane Department of Computer Science and Electrical Engineering, West Virginia University, Morgantown, USA), Baochang Zhang (School of Artificial Intelligence, Beihang University, Beijing, China)"
+      ],
+      "abstract": "arXiv:2611.20971v2 Announce Type: replace Abstract: Pretrained video representations provide rich temporal information for robotic manipulation, yet effectively integrating them into existing vision-language-action (VLA) policies remains challenging. We present Flow-Aware Visual Residual Alignment (FAVR), a lightweight framework for flow-aware visual conditioning of frozen VLA policies. FAVR maintains a compact temporal visual state through linear Test-Time Training (TTT) and retrieves action-conditioned visual features throughout flow-based action generation. By exploiting the affine structure of the frozen action head, we explicitly characterize how injected visual features influence predicted action velocities and formulate flow-aware channel selection as a box-constrained optimization problem. We develop a FISTA-based solver for joint gate optimization and derive an efficient closed-form approximation through diagonalization and rescaling. With only 1.74-2.19M trainable parameters and 5,000 adaptation steps, FAVR improves pretrained VLA policies across benchmarks. On RoboTwin 2.0, FAVR improves LingBot-VLA from 87.12% to 90.04% under clean conditions and from 86.88% to 89.38% under randomized conditions. A controlled ablation on five RoboTwin tasks further shows that flow-aware gating increases average success from 72.0% with a gate shared across flow steps to 82.0%, demonstrating the benefit of adapting visual conditioning throughout action generation.",
+      "categories": [
+        "cs.CV"
+      ],
+      "published_date": "2026-11-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20631v1",
+      "title": "Instructions Before Actions: Prospective and Retrospective Language Supervision for Driving Vision-Language-Action Data",
+      "authors": [
+        "Angel Martinez-Sanchez, Ross Greer"
+      ],
+      "abstract": "arXiv:2611.20631v1 Announce Type: cross Abstract: Driving vision-language-action (VLA) models can accept navigation instructions, yet predicting a driver's trajectory does not establish that a model follows the instruction. We study how driving-language supervision is collected and evaluated, distinguishing prospective instructions issued before an action from retrospective labels written after observing it. We develop ADVLAT-Engine to synchronize spoken instructions, road-scene video, and vehicle trajectories, and compare three navigation apps on 48 replayed routes. On 87 maneuvers announced by both Google Maps and a passenger, the passenger uses more scene-dependent language. We evaluate four open driving VLAs before and after fine-tuning on prospective navigation-app drives. Fine-tuning reduces passenger-drive trajectory error by 23-59%, but instruction effects remain inconsistent. At real intersections, counterfactual instructions reveal stronger responsiveness: fine-tuned Alpamayo~2 Super gains 31 and 18 accuracy points at 15 and 5~m, while Qwen-Drive follows alternative maneuvers more reliably with a discrete command than with a sentence. We additionally collected retrospective annotations from four people for the driving recordings and describe controlled comparisons of annotation content, timing, and downstream learning; those analyses are pending. Our findings separate maneuver prediction from instruction-following and establish a framework for comparing prospective and retrospective supervision.",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.18702v1",
+      "title": "Robustness as a Transferable Skill: Cross-Task Adversarial Defense for Vision-Language-Action Policies",
+      "authors": [
+        "Jinquan Zhang, Run Yang, Dongfu Yin, Qiang Lai, Yufeng Yan, Pengshuai Yin, F. Richard Yu"
+      ],
+      "abstract": "arXiv:2611.18702v1 Announce Type: new Abstract: Vision-Language-Action (VLA) policies are vulnerable to adversarial visual perturbations, while defenses often require task-specific adversarial fine-tuning. We investigate whether robustness learned on source manipulation tasks can protect independently specialized target policies without target-side adversarial training. We first show that even a single source defense update improves robustness on held-out tasks, establishing cross-task defense reuse independently of multi-source aggregation. To combine source updates, we introduce Source-Norm Transferable Robustness Vector (SN-TRV), which retains the direction of their mean while calibrating its magnitude using source-update norms. The resulting update is applied to the target visual encoder without target adversarial data, target-side gradient optimization, or additional inference modules. Evaluations across three VLA backbones, fixed and adaptive attacks, and different source defense recipes show improved robustness over naive averaging and identify limits in attack coverage. Physical PiPER trials increase average success under printed adversarial patches from 20.3% to 45.8%.",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published_date": "2026-11-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.03103v2",
+      "title": "VLALagBench: Understanding When and Why VLA Inference Latency Matters",
+      "authors": [
+        "Qi Wen, Borui Xu, Hussein Amro, Hongshi Tan, Hanmin Lin, Chaoyi Ruan, Shanghao Liu, Gang Yang, Yuejiang Liu, Jiafei Duan, Bingsheng He, Jason Clemons, Christos Kozyrakis, Wenqi Jiang"
+      ],
+      "abstract": "arXiv:2611.03103v2 Announce Type: replace Abstract: Vision-language-action (VLA) models offer a promising path toward general-purpose robot manipulation. While inference latency can affect task success in a constantly evolving physical world, the relationship between latency and task success rate remains poorly understood. In this paper, we introduce VLALagBench, a comprehensive benchmark for studying VLA inference latency sensitivity across task types, object speeds, execution modes (synchronous and asynchronous), and VLA policies. Using VLALagBench, we find that even a modest inference latency of 100 ms can nearly halve task success on moving targets, with sensitivity varying substantially across tasks and policies. These differences reflect task-specific requirements for precision and continuous motion. By overlapping inference with action execution, asynchronous execution can recover some of the lost success at the cost of more frequent inference requests. Building on these findings, we develop an empirical model that predicts task success from limited calibration data, achieving root-mean-square prediction errors of only 5.7-7.8% across various VLA policies. Given an inference system's latency and per-robot throughput, these predictions guide the selection of system-specific VLA algorithm configurations to maximize task success. We believe VLALagBench and these findings provide a solid foundation for future robotics algorithm-system co-design.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.16246v3",
+      "title": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "authors": [
+        "Jinze Tao, Yuxiao Han, Kangkang Dong, Yancong Wei, Xiaojun Zhu, Bokui Chen, Houde Liu"
+      ],
+      "abstract": "arXiv:2611.16246v3 Announce Type: replace-cross Abstract: Vision-language-action (VLA) models drive the robot directly from camera views, yet a VLA alone shows three typical failures. It walks past the goal, stops before reaching it, and rarely recovers after going off track. Pairing a VLA with a large language model (LLM) planner fixes these failures, but queries the LLM throughout every episode, adding token costs and latency. We introduce Harness-to-Executor (H2E), a task-level distillation method that pairs an LLM planner and a frozen VLA as a heterogeneous training agent, keeps only sessions that reach the goal, and then trains a VLA alone on them so no LLM is used at test time. In these sessions, the planner gives sub-instructions and moves the robot with its own tools, detours are common, and the planner decides when to stop. H2E therefore labels every motion as a VLA action for the original task, whoever made it. It masks the loss on steps moving away from the goal and assigns end labels to states near it, so the VLA learns where the task ends. H2E sets a new state of the art on REVERIE-CE and NavRAG-CE. It raises an 8B VLA's success rate by 15.6% and 11.1% respectively, surpassing a method trained on 10M samples. The distilled VLA exceeds its agent on unseen episodes with zero LLM tokens and runs 3.7 times faster.",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "published_date": "2026-11-18",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.19198v1",
+      "title": "Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning",
+      "authors": [
+        "Jae Hun Hwang, Yechan Seo, Hong-In Won"
+      ],
+      "abstract": "arXiv:2611.19198v1 Announce Type: new Abstract: In simulation, Vision-Agent-Action (VAA) performs pick-and-place in robot cells with gripper or base-frame changes without robot demonstrations or fine-tuning. It uses pre-trained vision-language and language models for interpretation, measures the command map and camera geometry from its own motion and fingertips, estimates lens distortion, and plans grasps from measured object depth. A controlled study of eight public LIBERO-fine-tuned vision-language-action models (VLAs) varies robot hardware, camera geometry, appearance, and base frame. Gripper and frame changes dominate their losses in the tested fractional design. Across 18 cells with these changes, frozen VAA achieves 230/360 successes (64%), the refined VAA 268/360 (74%), and the strongest released VLA on this subset 76/360 (21%). Paired ablations support the self-calibration bundle, lens estimation under compounded changes, and the measured-depth pipeline. On a two-step LIBERO-Goal chain with object state carried between instructions, VAA completes 54/60 chains in changed cells, while four evaluated VLAs complete none.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 4.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.22395v1",
+      "title": "CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation",
+      "authors": [
+        "Mehul Arora, Dhruv Agarwal, Ambuj Agrawal"
+      ],
+      "abstract": "arXiv:2611.22395v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models achieve high success rates on the LIBERO benchmark but remain sensitive to paraphrasing. Existing VLAs ranging from 0.6B to 7.5B parameters experience a 22-52 point performance drop on LIBERO-Para while SmolVLA exhibits an even larger decline, from 83\\% to 8\\%. Because most VLAs jointly learn language understanding and action generation, it is difficult to determine whether a failure originates from misunderstanding an instruction or executing it incorrectly. To address these challenges, we introduce CoBoVLA, or CodeBookVLA, a 250M-parameter VLA that decouples language understanding, planning, and control through learned discrete interpretable codes. A text encoder maps the instructions to shared step codes, which a visual planner then converts into action code sequences executed by a language-independent actor. This design improves robustness to instruction paraphrasing while allowing failures to be traced to individual stages. It also enables efficient real-time control on resource-constrained hardware by encoding instructions only once and using compact discrete representations to keep each component lightweight. CoBoVLA achieves 91.4\\% success on LIBERO-Goal, compared with 82.8\\% for SmolVLA, under a matched protocol, with 17 ms per control step latency. On LIBERO-Para, it achieves 81.1\\% across 4,092 unseen paraphrases and 78.5\\% on matched episodes, compared with 36.5\\% for SmolVLA LoRA fine-tuned on paraphrases. Without two-step demonstrations, CoBoVLA completes 48.8\\% of 160 free-form two-step tasks. Finally, success reaches 91\\% when instructions are correctly encoded but falls to 27.2\\% otherwise, identifying language understanding as the main source of remaining failures. Together, these results demonstrate that decoupling language understanding and control can improve instruction robustness while making VLA failures easier to diagnose.",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2609.02653v3",
+      "title": "HINT: Human-Intent Inception for Agentic Robot Manipulation",
+      "authors": [
+        "Mingyu Mei, Haojie Xu, Shihao Jin, Zibo Dai, Qihao Cheng, Zhengrui Lv, Hongjie Fang, Shirun Tang, Guang Chen, Xinyue Zhao, Huiliang Shen, Zaixing He"
+      ],
+      "abstract": "arXiv:2609.02653v3 Announce Type: replace Abstract: Humans can perform complex manipulations given a simple intent through an overall instruction, while continuously adapting to evolving visual observations. However, current vision-language action (VLA) models and other action policies struggle to realize this high-level intelligent behavior under dense, evolving visual inputs and sparse language guidance. Visual correlations can then dominate semantic intent, leading actions to follow visual shortcuts rather than human goals. We present HINT (Human-INTent INcepTion), an agentic framework inspired by the human manipulation principles: semantic intent changes sparsely at manipulation-pattern transitions, whereas continuous control primarily depends on the evolving object-hand relationship. HINT invokes semantic reasoning only at pattern transitions to resolve the current subtask and target, then maintains this commitment through multi-view grounding and visual tracking. We explore two visual interfaces-image-space semantic highlighting and attention-prior injection-to communicate the tracked intent to the action policy without introducing additional trainable parameters into the foundation action model. Experiments across three long-horizon tasks and out-of-distribution variants show that HINT substantially improves intent understanding, task progress, and end-to-end success across two foundation policies while preserving low-latency control. Project page: https://robot-hint.github.io/",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.19324v1",
+      "title": "MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation",
+      "authors": [
+        "Zequan Zeng, Junqin Yang, Kai Wang"
+      ],
+      "abstract": "arXiv:2611.19324v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models have demonstrated strong capabilities in multi-task robotic manipulation. However, they still face limitations in control precision and execution stability during critical manipulation stages, such as object grasping, alignment and insertion. To combine general-purpose manipulation capabilities with task-specific fine-grained control, while enabling effective coordination between generalist and specialized policies throughout multi-stage manipulation tasks, this paper proposes MARS (Modular Atomic-skill Routing System), a dynamic routing framework for reinforcement learning-based atomic skills. MARS integrates a frozen generalist VLA policy with multiple independently trained atomic skill policies. Using a shared RL Token state representation and the reference action of VLA, specialized control policies are optimized through reinforcement learning for different cr`itical manipulation stages. For high-level policy selection, we develop a dynamic router that integrates temporal context and skill semantics. The router employs Mamba-based recurrent encoding and a historical feature window to capture state evolution during manipulation. Skill descriptions of candidate policies are encoded into semantic queries, and attention mechanisms are used to establish correspondences between skill semantics and temporal state features. Experimental results show that MARS achieves an average Macro-F1 score of 90.47% across four LIBERO task suites under fixed-trajectory evaluation, outperforming an MLP-based router by 7.08 percentage points. In the simulated Tube Transport task, the full-task success rate increases from 20.04% to 85.67%. These results demonstrate that stage-specific reinforcement learning and temporal state-aware dynamic policy routing can improve multi-policy coordination and overall task execution performance in multi-stage robotic manipulation.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20011v1",
+      "title": "ReactBench-AD: Do Driving VLAs and World-Action Models React to Imminent Hazards in Their Path?",
+      "authors": [
+        "Nikos Theodoridis, Reenu Mohandas, Sushil Sharma, Ciar\\'an Hogan, Ganesh Sistu, Anthony Scanlan, Tim Brophy, Ciar\\'an Eising"
+      ],
+      "abstract": "arXiv:2611.20011v1 Announce Type: cross Abstract: Vision-Language-Action models (VLAs) and World-Action Models (WAMs) have emerged in autonomous driving with the promise of strong generalization to long-tail scenarios. Although these models achieve state-of-the-art results on autonomous driving benchmarks, most existing benchmarks are dominated by nominal scenarios and therefore cannot test this promise. To test one such long-tail capability that is critical for safety, we introduce ReactBench-AD, a benchmark that measures how driving models react to objects that appear in the ego vehicle's path. Built on real NAVSIM and PhysicalAI-Autonomous-Vehicles scenes, ReactBench-AD composites a crossing pedestrian, a standing pedestrian, or a stationary car consistently across all camera views and history frames. Each edited scene thus forms an exact, pixel-level counterfactual pair with its original, which allows us to isolate the causal effect of the inserted object on the predicted trajectory. Evaluating four VLAs and two WAMs, we find that they react weakly, often barely at all. Finally, we test how easily one of the evaluated VLAs, ReCogDrive, can be taught to brake hard for imminent hazards: a short fine-tuning stage on edited scenes substantially improves its reactions, with the learned behavior generalizing to unseen objects and fully real scenes, at minimal cost to nominal driving. These results call into question the out-of-the-box long-tail capabilities of these models, but suggest that they can be a strong foundation for acquiring them with little additional training, highlighting the value of real or synthetic data that demonstrates the long-tail behaviors nominal datasets rarely contain. Code and data will be made publicly available.",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20244v1",
+      "title": "Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift",
+      "authors": [
+        "Umer Siddique, Peilang Li, Yongcan Cao"
+      ],
+      "abstract": "arXiv:2611.20244v1 Announce Type: new Abstract: Vision-language-action (VLA) models are capable of producing desired robotic behaviors in ideal settings. However, they often fail when the robot's actuation changes at deployment. For example, remounting, mechanical wear, or command latency changes can lead to failed tasks and unsafe behaviors. To address the inevitable actuation shift, we propose ReGround, an inference-time method that keeps the VLA frozen and re-grounds its intended motion. ReGround learns the deployed robot's dynamics from task-agnostic motor babbling, and then tracks the policy's intended motion while staying close to the policy's own plan. ReGround activates only upon detecting a shift, and needs no rewards, demonstrations, or retraining. We show via two VLAs, eight LIBERO tasks, and five shift settings that ReGround can restore near-oracle success, such as raising $\\pi_{0.5}$'s success from 0.16 to 0.90 under 400 ms latency, while remaining safer than a linear-calibration baseline. Project website and open-source code: https://umersiddique94.github.io/ReGround/.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.19081v1",
+      "title": "RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution",
+      "authors": [
+        "Ran Qi, Yixin Xiao, Dawei Wang, Zhiyuan Li, Jinbang Huang, Xuan Zhao, Yintao Ma, Yangzheng Wu, Tongtong Cao, Yingxue Zhang"
+      ],
+      "abstract": "arXiv:2611.19081v1 Announce Type: new Abstract: Integrating MLLM-based agents with robotic foundation models has attracted increasing attention as a means of enhancing robotic capabilities. However, the improvement of such integrated systems remains largely decoupled across their agent and model components, with advances in one component not necessarily benefiting the other, substantially limiting the capabilities of the combined system. As both MLLMs and robotic foundation models become increasingly capable, fully realizing their combined potential calls for co-evolution, an iterative process in which improvements in agents and robotic foundation models reinforce one another. We propose RoboCoEvo, a failure-guided co-evolution framework that couples the refinement of the agent's explicit and reusable executable knowledge with parameter learning in robotic foundation models, such as vision-language-action (VLA) models. Through a code-as-policy formulation, the agent develops and refines executable failure-detection and recovery programs, generating targeted corrective experience. Post-training consolidates the resulting corrective behaviors into the robotic model's end-to-end policy, improving autonomous task execution. Changes in the updated policy's failure distribution, in turn, guide subsequent revisions to the agent's programs. Experiments on BEHAVIOR-1K, RoboCasa, and RoboTwin demonstrate sustained improvements in autonomous VLA task performance across successive co-evolution rounds.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.22295v1",
+      "title": "Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility",
+      "authors": [
+        "Jiachen Li, Zhigen Zhao, Shihao Li, Dongmei Chen, Long Chen, Zhuo Xu"
+      ],
+      "abstract": "arXiv:2611.22295v1 Announce Type: new Abstract: Retrieval-augmented vision-language-action (VLA) policies fill their context with the demonstrations whose frames look most like the current observation under frozen DINOv2 embeddings. We ask whether visual similarity selects the demonstrations that make the policy succeed. For a frozen retrieval-augmented VLA (RICL on $\\pi_0$-FAST, LIBERO), we make the demonstration pool swappable at run time and score each demonstration's utility by regressing the closed-loop success of 60 fixed-size pools on their membership. On initial states disjoint from those used for scoring, pools of the five highest-utility demonstrations succeed on 66.4% of 760 paired episodes across 19 tasks, pools of the five most similar on 55.7%, and random pools on 55.5%. Utility beats similarity by 10.8 points ($p=3.2\\times10^{-6}$; positive on 15 of 18 untied tasks), including on 12 tasks the policy was never primed on, and similarity-selected pools do no better than random ($+0.1$ points). Within a task, a pool's visual similarity to the test scenes tracks its success at Spearman 0.10; across tasks, similarity separates tasks whose scenes differ and falls to chance when two tasks share a scene. The gain comes from on-task closed-loop evidence: best-of-ten direct search over pools recovers two-thirds of it with 100 rollouts. Against the shipped 20-demonstration pool, utility-curated pools of five lead by 7.0 points over 560 paired episodes from two evaluation runs ($p=0.006$), and utility-ordered retrieval inside the full pool leads by 4.5 points ($p=0.055$).",
+      "categories": [
+        "cs.LG"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.19138v1",
+      "title": "SuperGlance: Driving at a Glance with a Vision-Language Model",
+      "authors": [
+        "Jieyuan Pei, Xin Yan, Mingwei Xu, Haiyi Zhang, Siyu Zou, Zhangyi Hu, Zhuoxuan Li, Yuguang Yang, Rongjunchen Zhang, Cheng Chi, Hui Xiong, Yan Wang"
+      ],
+      "abstract": "arXiv:2611.19138v1 Announce Type: new Abstract: Autonomous driving is turning to vision-language-action models (VLAs). They answer and plan by decoding, one step at a time. Each step is another forward pass, so a plan can take over a second of GPU time. Embodied AI often pairs such a slow, reasoning System 2 with a fast System 1 that acts. Human drivers plan at a glance, with System 1. Faster designs usually put System 1 outside the vision-language model (VLM), in a planner without its abilities. Yet before a VLM writes its first token, it has already read the scene into one hidden state. We show that, once trained, this hidden state is enough to drive and to answer questions about what the model sees. SuperGlance reads it to turn a decoder-only VLM into an encoder-style driving policy. Its linear head scores a fixed set of 5,273 candidate trajectories. With the set fixed, rewards are computed offline, so supervised targets can be reward-weighted and reinforcement learning maximizes the exact expected reward. Before and during policy training, multiple-choice training keeps the VLM's visual abilities in one pass, so the policy still answers questions about driving scenes. Training questions are built against shortcuts. Each must be answered right in two option orders. Against drift, a KL term keeps each stage near its starting model. One pass offers VLAs a more plausible path to System 1. SuperGlance answers visual multiple-choice questions as well as its base VLM does by decoding. It plans in 84 ms of GPU time, six times faster than Qwen-Drive-1.0, and at least as well on NAVSIM, PAI-AV and WOD-E2E. In AlpaSim closed loop, km per at-fault incident holds for both planners up to a 300-ms delay and drops beyond. With GPU time charged as delay, SuperGlance's lead over Qwen-Drive-1.0 grows from 2.8 to 3.9 times. Delayed by 1.2 s, our model falls below Qwen-Drive-1.0 at its own 518 ms.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20719v1",
+      "title": "ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers",
+      "authors": [
+        "Haixiang Wu, Zhihao Guan, Yang Yang"
+      ],
+      "abstract": "arXiv:2611.20719v1 Announce Type: new Abstract: Visuomotor policies condition action prediction on visual and proprioceptive observations. While historical proprioceptive sequences carry rich dynamic priors, current methods treat them as equal to high-dimensional vision, causing the proprioceptive signal to be overwhelmed. To identify what is lost in equal-conditioning fusion, we analyze proprioceptive data and find that strong inter-joint coupling is the key action-determining structure. This finding aligns with the neural sensorimotor loop, in which proprioception first forms a body-centered prior and vision is later calibrated via parietal remapping. Inspired by this, we propose ACiT, Proprioceptive-Prior Action Chunking with Inverted Transformers, which reinforces historical joint-coupling as the primary condition with vision as a later calibration. This design is instantiated through three modules: Inverted State Encoding builds a proprioceptive prior via per-joint tokens and inter-joint self-attention. State-Visual Grounding lets joint tokens query visual evidence, making vision goal- and calibration-only. Inverted Action Chunking decodes per-joint trajectories independently. ACiT improves success rates on most LIBERO, RoboTwin 2.0, and real-world tasks, with the largest gains on those that require dynamics and coordination. The same conditioning design transferred to the VLA backbone pi_0-ACiT yields significant gains with better execution efficiency.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.20465v1",
+      "title": "ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations",
+      "authors": [
+        "Xu Su, Shunlong Xiao, Qintao Yi, Mingkuan Zhao, Xinmiao Yu, Yizhe Li, Zihan Wang, Bokui Chen"
+      ],
+      "abstract": "arXiv:2611.20465v1 Announce Type: new Abstract: When a pretrained robot policy fails on challenging tasks, common remedies include retraining the backbone, adding an external visual encoder, or introducing a memory module. We argue that wrong predictions do not imply wrong representations: a policy can retain the required information yet fail to read it out as the correct action. To test this view, we propose ReRead: with the backbone frozen, a corrector re-reads the current and two previous caches to predict an action residual. The corrector sees no images, is trained solely on offline demonstrations from all 50 RoboTwin 2.0 tasks, and adds only 4.17% latency. Ablations and interventions show that the correction relies on the backbone's own representations: none of four external visual encoders adds further gain, and swapping in past caches from other trajectories sharply increases action error. On the 11 hardest RoboTwin 2.0 tasks, ReRead improves the success rates of LingBot-VLA, $\\pi_{0.5}$, and Fast-WAM by 23.45, 13.09, and 8.00 percentage points, respectively. In paired evaluation on all 50 tasks, it raises Fast-WAM's average success rate from 90.73% to 92.66%. On a Flexiv dual-arm robot, it raises success on a phase-ambiguous task from 0% to 36%.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-11-18",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.19559v1",
+      "title": "ResWAM: Learning What Changes, Not What Stays, for World-Action Models",
+      "authors": [
+        "Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Jason Corso, Sijia Liu"
+      ],
+      "abstract": "arXiv:2611.19559v1 Announce Type: new Abstract: World-action models (WAMs) augment vision-language-action policies (VLAs) with future prediction so that the policy can anticipate how its actions will affect the physical world. Existing WAMs supervise complete future observations. However, observations typically change little over an action chunk, so the future loss is dominated by copying static background content rather than learning task-relevant robot and object motion, limiting policy learning. Moreover, existing WAMs rely on large video generation models or separate world models, incurring heavy training and inference compute that hinders closed-loop deployment. To improve policy performance, we propose visual residual learning, supervising only the feature change from the current frame to the future frame in a frozen DINOv3 space. Compared with complete future features, this residual learning target yields a higher feature rank with richer and more diverse representations of scene changes, and spatially concentrates on the robot arm and manipulated objects rather than the background. To further improve computational efficiency, we present ResWAM, a residual world-action model with 2.3B parameters in total, including a lightweight 0.5B dual-branch DiT that jointly trains an action branch and a residual branch via conditional flow matching. Without robot pretraining (i.e., pretraining on external robot action trajectories beyond the benchmark demonstrations), ResWAM achieves top average success rates on LIBERO-Plus (81.1%), RoboTwin 2.0 (93.8%), and RoboDojo (9.40% success, 13.41 score) at the lowest training (2.7-4.0 TFLOPs) and inference compute (1.0-1.4 TFLOPs), and leads real-robot Open, Put, and Stack (80.0% average, +10.0% over $\\pi_{0.5}$) at 92.7 ms latency.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2611.21057v2",
+      "title": "WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation",
+      "authors": [
+        "Haotian He, Yiyang Chen, Congsheng Xu, Wenchao Yue, Mingze Ye, Shuai Chen, Yi Yang, Yaping Li, Haonan Wang, Weinan E, Wenzhao Lian, Zhijie Deng"
+      ],
+      "abstract": "arXiv:2611.21057v2 Announce Type: new Abstract: Similar tactile contacts can call for different corrections depending on the configuration of the hand, object and target. Rather than supplying touch and wrist vision separately, fusing them before policy injection better grounds tactile features in visual context, yielding more accurate contact representations. We introduce Wrist-Informed Tactile Representations (WiTac), a pretrained encoder that learns such representations before action generation. Pretrained on nearly 300 hours of SharpaDex data, WiTac deeply fuses tactile signals with hand motion and wrist views into a comprehensive contact representation. Conditioning downstream VLA policies (GR00T N1.7 and $\\pi_{0.5}$) on WiTac substantially improves task success over vision-only base policies across four contact-rich manipulation tasks (+28.8% and +15.0% on average), and further outperforms a wrist-free tactile encoder by 18.8% and 7.5%, respectively. Offline analyses further show that incorporating wrist vision yields more accurate contact descriptors, stronger joint task-contact discrimination, greater feature stability under tactile noise, and clearer action-direction readout from similar contacts. Project page: https://wrist-informed-tactile-representations.github.io/.",
+      "categories": [
+        "cs.RO"
+      ],
+      "published_date": "2026-11-18",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    }
+  ],
+  "stats": {
+    "total_papers": 24,
+    "grouped_dates": 1,
+    "images_found": 0,
+    "analysis_failed": 0,
+    "run_overview": "本次共收录 24 篇论文。"
+  },
+  "feishu": {
+    "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "target_doc_id": null,
+    "target_title": "2026-11-18",
+    "publish_ready": true,
+    "ok": true,
+    "title": "Arxiv-paper-list",
+    "document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "block_count": 1302,
+    "appended_from_index": 1274,
+    "source_node_token": "GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "source_space_id": "7532825061615927324",
+    "source_document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "publish_mode": "append_to_wiki_document",
+    "bridge_stdout": "{\"ok\":true,\"source_doc_url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"title\":\"Arxiv-paper-list\",\"document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"block_count\":1302,\"appended_from_index\":1274,\"source_node_token\":\"GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"source_space_id\":\"7532825061615927324\",\"source_document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"publish_mode\":\"append_to_wiki_document\"}"
+  },
+  "zotero": {
+    "root_collection": "arxiv-daily",
+    "run_collection": null,
+    "skipped": true
+  },
+  "outputs": {
+    "report_markdown": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261118_094958/report.md",
+    "feishu_payload": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261118_094958/feishu_payload.json",
+    "publish_plan": "/home/runner/work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261118_094958/publish_plan.json"
+  },
+  "errors": [],
+  "status": "completed"
+}

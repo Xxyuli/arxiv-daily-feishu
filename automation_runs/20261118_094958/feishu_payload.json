@@ -1,0 +1,365 @@
+{
+  "title": "2026-11-18",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20314v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20010v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.21607v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20460v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.19131v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.34982v4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20971v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Instructions Before Actions: Prospective and Retrospective Language Supervision for Driving Vision-Language-Action Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20631v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robustness as a Transferable Skill: Cross-Task Adversarial Defense for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.18702v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLALagBench: Understanding When and Why VLA Inference Latency Matters",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.03103v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.16246v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.19198v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.22395v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HINT: Human-Intent Inception for Agentic Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.02653v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.19324v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ReactBench-AD: Do Driving VLAs and World-Action Models React to Imminent Hazards in Their Path?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20011v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20244v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.19081v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Similar Is Not Useful: Selecting In-Context Demonstrations by Closed-Loop Utility",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.22295v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SuperGlance: Driving at a Glance with a Vision-Language Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.19138v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20719v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.20465v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ResWAM: Learning What Changes, Not What Stays, for World-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.19559v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.21057v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
