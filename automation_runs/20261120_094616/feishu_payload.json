@@ -1,0 +1,155 @@
+{
+  "title": "2026-11-20",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Flatness Preserves Instruction Following in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.23641v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.11136v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.34170v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SimVLA: Attributing Gains in VLA Models Through Controlled Ablation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.18224v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.25251v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Agent-Centric Observation Adaptation for Robust Visual Control under Dynamic Perturbations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2604.24661v5"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.25105v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PILOT: Guiding Long-Horizon World-Model Planning for Robot Manipulation with Imagined Subgoals and Policy Priors",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.14335v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.03168v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
