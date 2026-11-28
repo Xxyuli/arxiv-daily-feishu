@@ -3,6 +3,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 
 SCRIPT_DIR = Path(__file__).resolve().parents[1] / "scripts"
@@ -13,18 +14,15 @@ import config_loader
 
 class ConfigLoaderTests(unittest.TestCase):
     def setUp(self):
+        env = patch.dict(os.environ, {}, clear=True)
+        env.start()
+        self.addCleanup(env.stop)
         self.original_loaded = config_loader._LOADED
         self.original_paths = list(config_loader._LOADED_PATHS)
 
     def tearDown(self):
         config_loader._LOADED = self.original_loaded
         config_loader._LOADED_PATHS = self.original_paths
-        for key in [
-            "ARXIV_DAILY_FEISHU_DOC_URL",
-            "DEEPSEEK_API_KEY",
-            "ARXIV_DAILY_DEFAULT_KEYWORDS",
-        ]:
-            os.environ.pop(key, None)
 
     def test_load_runtime_env_reads_export_style_env_file(self):
         with tempfile.TemporaryDirectory() as temp_dir:
