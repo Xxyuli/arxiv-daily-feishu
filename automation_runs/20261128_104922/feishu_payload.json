@@ -1,0 +1,183 @@
+{
+  "title": "2026-11-28",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.34698v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.33398v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.33993v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.34864v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.04241v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.33794v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.30209v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboThink: Let the Agent Think, Let the Policy Act",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.30111v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Towards 360$^\\circ$ Embodied UAV Tracking Without Turning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.33934v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.33390v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.34675v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
