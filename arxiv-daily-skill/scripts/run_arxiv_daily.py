@@ -255,6 +255,9 @@ def execute_run(request: RunRequest) -> Path | None:
         for paper in manifest.papers:
             if paper.status["feishu"] == "pending":
                 paper.status["feishu"] = "failed"
+        manifest.status = "publish_failed"
+        save_manifest(manifest, run_dir / "manifest.json")
+        raise RuntimeError(f"Feishu publishing failed; saved retryable state in {run_dir}") from exc
     manifest.status = "completed"
     save_manifest(manifest, run_dir / "manifest.json")
     print(f"Run completed: {run_dir}", flush=True)

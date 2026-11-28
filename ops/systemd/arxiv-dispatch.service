@@ -1,0 +1,16 @@
+[Unit]
+Description=Dispatch arXiv daily to the private server runner
+After=arxiv-runner.service mihomo.service
+Wants=arxiv-runner.service
+StartLimitIntervalSec=3600
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Workspace/arxiv-daily-feishu
+EnvironmentFile=%h/Workspace/.arxiv-runner/.env
+ExecStart=/usr/bin/python3 ops/dispatch.py
+TimeoutStartSec=120
+Restart=on-failure
+RestartSec=300
+Nice=10

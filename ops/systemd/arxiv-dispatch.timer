@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily arXiv paper list at 10:00 Hong Kong time
+
+[Timer]
+OnCalendar=*-*-* 10:00:00 Asia/Hong_Kong
+Persistent=true
+AccuracySec=30s
+Unit=arxiv-dispatch.service
+
+[Install]
+WantedBy=timers.target

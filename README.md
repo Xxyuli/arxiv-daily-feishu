@@ -2,6 +2,10 @@
 
 `arxiv-daily-feishu` is the GitHub Actions deployment repo for the `arxiv-daily` workflow.
 
+Execution now uses a private runner on the local Linux server, with a server timer
+at 10:00 Hong Kong time and GitHub cron as fallback. See
+[server deployment and operations](docs/server-deployment.md).
+
 It keeps the original local Codex skill untouched and adds a cloud execution path for:
 
 - querying the latest visible arXiv papers by topic
@@ -61,6 +65,7 @@ The appended daily section uses a level-2 date heading, so you can create level-
    - optional full-report mode: `DEEPSEEK_API_KEY`
    - optional Zotero import: `ZOTERO_API_KEY`, `ZOTERO_USER_ID`, `JIANGUOYUN_WEBDAV_URL`, `JIANGUOYUN_WEBDAV_USER`, `JIANGUOYUN_WEBDAV_PASSWORD`
 3. Confirm the Feishu app has permission to write to the target resource.
+   Register and start the `arxiv-server` runner described in the server deployment notes.
 4. Run the workflow manually once for smoke testing.
 5. After the smoke test passes, keep using the built-in daily schedule or trigger manually when needed.
 
@@ -88,6 +93,7 @@ Cron in UTC:
 If you want to change the schedule later, edit:
 
 - [.github/workflows/arxiv-daily.yml](.github/workflows/arxiv-daily.yml)
+- [ops/systemd/arxiv-dispatch.timer](ops/systemd/arxiv-dispatch.timer), then reinstall the unit and reload the user systemd manager.
 
 ## Where To Change Things
 

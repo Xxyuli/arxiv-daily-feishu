@@ -1,3 +1,4 @@
+import json
 import sys
 import tempfile
 import unittest
@@ -14,6 +15,33 @@ import run_arxiv_daily
 
 
 class RunArxivDailyTests(unittest.TestCase):
+    def test_failed_feishu_write_is_not_completed_or_deduplicated(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            request = RunRequest(
+                feishu_doc_url="https://example.feishu.cn/docx/example",
+                topic_raw=None, date=None, last_n_days=None, max_papers=None,
+                categories=["cs.CV"], default_keywords=["vla"],
+                output_root=temp_dir, list_only=True,
+            )
+            paper = PaperRecord(
+                arxiv_id="2501.00001v1", title="Paper", authors=[], abstract="VLA",
+                categories=["cs.CV"], published_date="2026-03-18", score=1.0,
+            )
+            topic = TopicSpec(raw=None, keywords=["vla"], slug="vla")
+            dates = DateRange(mode="today_visible", start="2026-03-18", end="2026-03-18")
+            with patch.object(run_arxiv_daily, "query_papers", return_value=(topic, dates, [paper])), patch.object(
+                run_arxiv_daily, "can_auto_publish", return_value=False
+            ), patch.object(run_arxiv_daily, "publish_via_local_bridge", side_effect=RuntimeError("write denied")):
+                with self.assertRaisesRegex(RuntimeError, "Feishu publishing failed"):
+                    run_arxiv_daily.execute_run(request)
+            path = next(Path(temp_dir).glob("*/manifest.json"))
+            manifest = json.loads(path.read_text())
+            self.assertEqual(manifest["status"], "publish_failed")
+            self.assertEqual(manifest["papers"][0]["status"]["feishu"], "failed")
+            self.assertIn("write denied", manifest["errors"])
+            self.assertEqual(run_arxiv_daily.collect_historical_arxiv_ids(Path(temp_dir)), set())
+            self.assertIsNone(run_arxiv_daily.find_duplicate_manifest(Path(temp_dir), "next_run", [paper.arxiv_id]))
+
     def test_execute_run_returns_none_without_creating_records_when_no_papers(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             request = RunRequest(

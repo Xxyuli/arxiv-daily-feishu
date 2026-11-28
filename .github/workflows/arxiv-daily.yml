@@ -33,8 +33,11 @@ concurrency:
 
 jobs:
   run:
-    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Linux, X64, arxiv-server]
+    timeout-minutes: 30
     env:
+      TZ: Asia/Hong_Kong
       ARXIV_DAILY_FEISHU_DOC_URL: ${{ secrets.ARXIV_DAILY_FEISHU_DOC_URL }}
       ARXIV_DAILY_DEFAULT_KEYWORDS: vision language action model,vision-language-action,vla
       ARXIV_DAILY_CATEGORIES: cs.CV,cs.AI,cs.LG,cs.CL,cs.RO
@@ -66,6 +69,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -76,8 +81,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-          cache: npm
-          cache-dependency-path: Feishu-MCP/package-lock.json
 
       - name: Install Python dependencies
         run: |
@@ -87,6 +90,13 @@ jobs:
       - name: Install Feishu-MCP dependencies
         working-directory: Feishu-MCP
         run: npm ci --ignore-scripts
+
+      - name: Check pipeline tests
+        run: |
+          python -m unittest discover -s arxiv-daily-skill/tests
+          python -m unittest discover -s ops/tests
+          cd Feishu-MCP
+          node --import tsx ../arxiv-daily-skill/tests/feishu_local_publish.test.mjs
 
       - name: Prepare automation-state workspace
         env:
@@ -116,20 +126,38 @@ jobs:
             )
           fi
 
+      - name: Verify Feishu document access
+        run: |
+          python - <<'PY'
+          import os
+          import sys
+          sys.path.insert(0, "arxiv-daily-skill/scripts")
+          from publish_to_feishu import check_local_auth
+          result = check_local_auth(os.environ["ARXIV_DAILY_FEISHU_DOC_URL"], open_browser=False)
+          if result.get("status") != "ok":
+              raise RuntimeError("Feishu document access check did not succeed")
+          print("Feishu document access: OK")
+          PY
+
       - name: Run arxiv-daily
+        env:
+          MAX_PAPERS: ${{ inputs.max_papers }}
+          LAST_N_DAYS: ${{ inputs.last_n_days }}
+          SKIP_ZOTERO: ${{ inputs.skip_zotero }}
+          INCLUDE_PROCESSED: ${{ inputs.include_processed }}
         run: |
           set -euo pipefail
           args=()
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.max_papers }}" ]; then
-            args+=(--max-papers "${{ inputs.max_papers }}")
+          if [ -n "$MAX_PAPERS" ]; then
+            args+=(--max-papers "$MAX_PAPERS")
           fi
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.last_n_days }}" ]; then
-            args+=(--last-n-days "${{ inputs.last_n_days }}")
+          if [ -n "$LAST_N_DAYS" ]; then
+            args+=(--last-n-days "$LAST_N_DAYS")
           fi
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.skip_zotero }}" = "true" ]; then
+          if [ "$SKIP_ZOTERO" = "true" ]; then
             args+=(--skip-zotero)
           fi
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.include_processed }}" = "true" ]; then
+          if [ "$INCLUDE_PROCESSED" = "true" ]; then
             args+=(--include-processed)
           fi
           python arxiv-daily-skill/scripts/run_arxiv_daily.py "${args[@]}"
@@ -148,7 +176,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if [ ! -d automation-state ]; then
+          if [ ! -d automation-state/.git ]; then
             echo "automation-state directory does not exist; skipping persistence."
             exit 0
           fi
@@ -160,4 +188,11 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Update arxiv-daily state"
             git push origin automation-state
+          fi
+
+      - name: Remove state repository credentials
+        if: always()
+        run: |
+          if [ -d automation-state/.git ]; then
+            git -C automation-state remote set-url origin "https://github.com/${GITHUB_REPOSITORY}.git"
           fi

@@ -1,0 +1,22 @@
+[Unit]
+Description=arXiv daily private GitHub Actions runner
+After=network-online.target mihomo.service
+
+[Service]
+WorkingDirectory=%h/Workspace/.arxiv-runner
+ExecStart=%h/Workspace/.arxiv-runner/runsvc.sh
+Restart=always
+RestartSec=15
+TimeoutStopSec=300
+Nice=10
+CPUQuota=200%
+MemoryHigh=3G
+MemoryMax=4G
+Environment=OMP_NUM_THREADS=2
+Environment=OPENBLAS_NUM_THREADS=2
+Environment=PYTHONUNBUFFERED=1
+Environment=PIP_CACHE_DIR=%h/Workspace/.arxiv-runner/_cache/pip
+Environment=npm_config_cache=%h/Workspace/.arxiv-runner/_cache/npm
+
+[Install]
+WantedBy=default.target
