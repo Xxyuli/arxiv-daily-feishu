@@ -14,8 +14,13 @@ compute. The Stock Observer runner is separate.
 - The dispatcher skips queued/running jobs. Workflow concurrency serializes jobs;
   successful historical paper IDs in `automation-state` prevent repeat publication.
 - A dispatch/network failure is retried after 5 minutes, at most 3 starts per hour.
-  This does not automatically retry a failed publication job; inspect that job's
-  manifest before rerunning because a remote write may have partially succeeded.
+- Feishu tenant token requests retry transient HTTP 429/5xx and connection errors
+  up to 3 attempts, with a 20-second request timeout. Read-only document access
+  checks retry transient failures up to 3 attempts, with a 90-second bridge timeout.
+- `arxiv-recovery.timer` checks at **10:30 and 11:30 Beijing time**. It dispatches
+  only if today's latest job failed and the `Run arxiv-daily` step was skipped.
+  A paper pipeline that started may have partially published; inspect its manifest
+  before manually rerunning it. Whole document appends are not automatically replayed.
 - The original VLA keyword/category selection, list-only report and destination
   document are unchanged. No PDF/DeepSeek/Zotero processing is enabled.
 - Empty valid feeds or fully processed lists produce no new Feishu section.
@@ -26,6 +31,27 @@ compute. The Stock Observer runner is separate.
 The default RSS workflow sees the current feed, not a complete historical archive.
 Restarting it does not automatically recover every paper missed during the outage.
 
+## Historical backfill
+
+Use the existing `last_n_days` workflow input (inclusive, ending today):
+
+```bash
+gh workflow run arxiv-daily.yml --repo Xxyuli/arxiv-daily-feishu --ref main -f last_n_days=11
+```
+
+Historical queries use the official Atom API's `submittedDate` filter in UTC,
+with 100 records per page and at least 5 seconds between requests. The reported
+total and page offsets are checked. A failed/incomplete API result fails the run;
+it does not silently substitute today's RSS. Details of dates and pagination:
+[arXiv API manual](https://info.arxiv.org/help/api/user-manual.html).
+
+All modes exclude previously completed paper IDs, including different versions,
+unless `include_processed=true` is explicitly set. Backfill sections have a date
+range title and each link is labelled with its first submission date. These dates
+differ from RSS announcement dates; use an overlapping start date and let the
+history remove duplicates. Old-paper revisions whose first submission predates
+the range are outside this query's coverage.
+
 ## Installed services
 
 Unit templates are in `ops/systemd/`, installed in `~/.config/systemd/user/`:
@@ -34,6 +60,7 @@ Unit templates are in `ops/systemd/`, installed in `~/.config/systemd/user/`:
   caches, CPU/memory limits.
 - `arxiv-dispatch.service`: runs `ops/dispatch.py` using the existing `gh` login.
 - `arxiv-dispatch.timer`: local daily schedule.
+- `arxiv-recovery.service` / `arxiv-recovery.timer`: guarded recovery after pre-publication failures.
 
 User lingering is enabled so these services can run without an interactive login.
 The runner's directory is `~/Workspace/.arxiv-runner`, accessible only by its owner.
@@ -60,6 +87,7 @@ gh run list --repo Xxyuli/arxiv-daily-feishu --workflow arxiv-daily.yml --limit 
 
 # Stop both daily triggers (stopping only the local timer leaves GitHub cron):
 systemctl --user disable --now arxiv-dispatch.timer
+systemctl --user disable --now arxiv-recovery.timer
 gh workflow disable arxiv-daily.yml --repo Xxyuli/arxiv-daily-feishu
 ```
 

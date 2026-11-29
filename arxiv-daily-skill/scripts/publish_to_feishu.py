@@ -5,6 +5,7 @@ import os
 import re
 import shutil
 import subprocess
+import time
 from pathlib import Path
 
 from models import RunManifest
@@ -53,7 +54,7 @@ def can_auto_publish(url: str) -> bool:
     return extract_wiki_token(url) is not None or extract_doc_token(url) is not None
 
 
-def _run_node_bridge(script_name: str, args: list[str]) -> subprocess.CompletedProcess[str]:
+def _run_node_bridge(script_name: str, args: list[str], *, timeout: float | None = None) -> subprocess.CompletedProcess[str]:
     node_binary = shutil.which("node")
     if node_binary is None:
         raise RuntimeError("node is required for Feishu publishing")
@@ -73,17 +74,35 @@ def _run_node_bridge(script_name: str, args: list[str]) -> subprocess.CompletedP
         text=True,
         capture_output=True,
         check=False,
+        timeout=timeout,
     )
 
 
 def check_local_auth(source_doc_url: str, open_browser: bool = False) -> dict:
+    for attempt in range(3):
+        try:
+            return _check_local_auth_once(source_doc_url, open_browser)
+        except (RuntimeError, subprocess.TimeoutExpired) as exc:
+            transient = isinstance(exc, subprocess.TimeoutExpired) or re.search(
+                r"status code (?:429|5\d\d)\b|ECONNRESET|ETIMEDOUT|ECONNABORTED|EAI_AGAIN|socket hang up",
+                str(exc), re.IGNORECASE,
+            )
+            if not transient or attempt == 2:
+                raise
+            delay = 5 * (2 ** attempt)
+            print(f"Feishu access check transient failure; retrying in {delay}s ({attempt + 1}/2).", flush=True)
+            time.sleep(delay)
+    raise RuntimeError("Feishu access check retries exhausted")
+
+
+def _check_local_auth_once(source_doc_url: str, open_browser: bool = False) -> dict:
     if not can_auto_publish(source_doc_url):
         return {"status": "skipped", "reason": "auth preflight currently supports wiki/docx anchor URLs only"}
 
     bridge_args = ["--source-doc-url", source_doc_url]
     if open_browser:
         bridge_args.extend(["--open-browser", "1"])
-    completed = _run_node_bridge("feishu_local_auth.ts", bridge_args)
+    completed = _run_node_bridge("feishu_local_auth.ts", bridge_args, timeout=90)
 
     stdout = (completed.stdout or "").strip()
     stderr = (completed.stderr or "").strip()

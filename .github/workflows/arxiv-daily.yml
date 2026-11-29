@@ -97,6 +97,7 @@ jobs:
           python -m unittest discover -s ops/tests
           cd Feishu-MCP
           node --import tsx ../arxiv-daily-skill/tests/feishu_local_publish.test.mjs
+          node --import tsx ../arxiv-daily-skill/tests/feishu_token_retry.test.mjs
 
       - name: Prepare automation-state workspace
         env:

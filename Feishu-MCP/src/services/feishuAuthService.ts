@@ -4,6 +4,32 @@ import { Logger } from '../utils/logger.js';
 import { TokenCacheManager } from '../utils/auth/tokenCacheManager.js';
 import { AuthRequiredError } from '../utils/error.js';
 
+// Token acquisition is safe to retry; document append requests are not replayed here.
+export async function requestTenantToken(
+  appId: string,
+  appSecret: string,
+  sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms)),
+): Promise<any> {
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const response = await axios.post(
+        'https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal',
+        { app_id: appId, app_secret: appSecret },
+        { headers: { 'Content-Type': 'application/json' }, timeout: 20000 },
+      );
+      return response.data;
+    } catch (error) {
+      const status = axios.isAxiosError(error) ? error.response?.status : undefined;
+      const code = axios.isAxiosError(error) ? error.code : undefined;
+      const transient = status === 429 || (status !== undefined && status >= 500 && status < 600)
+        || ['ECONNRESET', 'ETIMEDOUT', 'ECONNABORTED', 'EAI_AGAIN'].includes(code || '');
+      if (!transient || attempt === 3) throw error;
+      await sleep(1000 * attempt);
+    }
+  }
+  throw new Error('Tenant token retries exhausted');
+}
+
 export class AuthService {
   public config = Config.getInstance();
 
@@ -142,13 +168,7 @@ export class AuthService {
 
     Logger.info('缓存中没有租户token，请求新的租户访问令牌');
     try {
-      const requestData = { app_id: appId, app_secret: appSecret };
-      const url = 'https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal';
-      const headers = { 'Content-Type': 'application/json' };
-
-      Logger.debug('请求租户访问令牌:', url, requestData);
-      const response = await axios.post(url, requestData, { headers });
-      const data = response.data;
+      const data = await requestTenantToken(appId, appSecret);
 
       if (data.code !== 0) {
         throw new Error(`获取租户访问令牌失败：${data.msg || '未知错误'} (错误码: ${data.code})`);

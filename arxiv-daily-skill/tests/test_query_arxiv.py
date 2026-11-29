@@ -13,6 +13,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 import config_loader
 from run_arxiv_daily import build_request
+from models import DateRange
 from query_arxiv import (
     ARXIV_MIN_INTERVAL_SECONDS,
     _build_category_query,
@@ -21,6 +22,7 @@ from query_arxiv import (
     _request_feed_page,
     _sleep_for_rate_limit,
     fetch_today_visible_candidates,
+    fetch_candidates,
     normalize_topic,
     query_papers,
     resolve_date_range,
@@ -125,6 +127,45 @@ class BuildRequestTests(unittest.TestCase):
 
 
 class ArxivRequestTests(unittest.TestCase):
+    @staticmethod
+    def atom_page(start, total, ids):
+        entries = ''.join(
+            f'<entry><id>http://arxiv.org/abs/{paper_id}</id><published>2026-11-21T12:00:00Z</published></entry>'
+            for paper_id in ids
+        )
+        return f'''<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+          <opensearch:totalResults>{total}</opensearch:totalResults>
+          <opensearch:startIndex>{start}</opensearch:startIndex>{entries}</feed>'''
+
+    def test_history_paginates_until_reported_total_with_date_filter(self):
+        responses = [
+            (SimpleNamespace(text=self.atom_page(0, 3, ["2611.00001", "2611.00002"])), 0),
+            (SimpleNamespace(text=self.atom_page(2, 3, ["2611.00003"])), 0),
+        ]
+        dates = DateRange(start="2026-11-20", end="2026-11-29", mode="last_n_days")
+        with mock.patch("query_arxiv._request_feed_page", side_effect=responses) as request:
+            papers = fetch_candidates(["cs.CV"], dates)
+        self.assertEqual(len(papers), 3)
+        self.assertEqual(request.call_count, 2)
+        self.assertEqual(request.call_args.args[1]["start"], 2)
+        self.assertIn("submittedDate:[202611200000 TO 202611292359]", request.call_args.args[1]["search_query"])
+
+    def test_history_rejects_incomplete_or_wrong_pages(self):
+        dates = DateRange(start="2026-11-20", end="2026-11-29", mode="last_n_days")
+        for text in [self.atom_page(0, 2, []), self.atom_page(100, 2, ["2611.00001"]), '<html>502</html>']:
+            with self.subTest(response=text), mock.patch(
+                "query_arxiv._request_feed_page", return_value=(SimpleNamespace(text=text), 0)
+            ):
+                with self.assertRaises(RuntimeError):
+                    fetch_candidates(["cs.CV"], dates)
+
+    def test_history_rejects_duplicate_ids_across_pages(self):
+        dates = DateRange(start="2026-11-20", end="2026-11-29", mode="last_n_days")
+        responses = [(SimpleNamespace(text=self.atom_page(start, 2, ["2611.00001"])), 0) for start in (0, 1)]
+        with mock.patch("query_arxiv._request_feed_page", side_effect=responses):
+            with self.assertRaisesRegex(RuntimeError, "repeated"):
+                fetch_candidates(["cs.CV"], dates)
+
     def test_fetch_today_visible_candidates_reads_each_category_feed(self):
         feeds = {
             "https://export.arxiv.org/rss/cs.CV": SimpleNamespace(entries=[SimpleNamespace(title="cv")]),
@@ -262,7 +303,7 @@ class ArxivRequestTests(unittest.TestCase):
         self.assertEqual(len(papers), 1)
         self.assertEqual(papers[0].arxiv_id, "2603.12345v2")
 
-    def test_query_papers_falls_back_to_rss_when_api_is_rate_limited(self):
+    def test_history_rate_limit_cannot_silently_fall_back_to_current_rss(self):
         request = SimpleNamespace(
             topic_raw=None,
             default_keywords=["vision language action model", "vision-language-action", "vla"],
@@ -271,26 +312,15 @@ class ArxivRequestTests(unittest.TestCase):
             categories=["cs.CV"],
             max_papers=None,
         )
-        entry = SimpleNamespace(
-            id="http://arxiv.org/abs/2603.12345v1",
-            title="A Vision-Language-Action Model Paper",
-            summary="A VLA system for manipulation.",
-            published=datetime.now().date().isoformat(),
-            authors=[],
-            tags=[],
-        )
         error = requests.HTTPError("429 Client Error")
         error.response = SimpleNamespace(status_code=429)
 
         with mock.patch("query_arxiv.fetch_candidates", side_effect=error), mock.patch(
-            "query_arxiv.fetch_rss_candidates_for_range", return_value=[{"entry": entry, "category": "cs.CV"}]
+            "query_arxiv.fetch_today_visible_candidates"
         ) as mocked_fallback:
-            _, date_range, papers = query_papers(request)
-
-        self.assertEqual(date_range.mode, "last_n_days")
-        mocked_fallback.assert_called_once()
-        self.assertEqual(len(papers), 1)
-        self.assertEqual(papers[0].arxiv_id, "2603.12345v1")
+            with self.assertRaises(requests.HTTPError):
+                query_papers(request)
+        mocked_fallback.assert_not_called()
 
     def test_extract_published_date_supports_rss_format(self):
         entry = SimpleNamespace(published="Wed, 18 Mar 2026 12:34:56 GMT")

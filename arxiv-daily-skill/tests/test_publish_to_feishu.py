@@ -2,7 +2,9 @@ import os
 import sys
 import tempfile
 import unittest
+import subprocess
 from pathlib import Path
+from unittest.mock import patch
 
 
 SCRIPT_DIR = Path(__file__).resolve().parents[1] / "scripts"
@@ -12,6 +14,38 @@ import publish_to_feishu
 
 
 class PublishToFeishuTests(unittest.TestCase):
+    def test_auth_preflight_retries_transient_502_without_republishing(self):
+        fail = subprocess.CompletedProcess([], 1, '', '{"message":"Request failed with status code 502"}')
+        ok = subprocess.CompletedProcess([], 0, '{"status":"ok"}', '')
+        with patch.object(publish_to_feishu, "_run_node_bridge", side_effect=[fail, ok]) as bridge, patch.object(
+            publish_to_feishu.time, "sleep"
+        ) as sleep:
+            result = publish_to_feishu.check_local_auth("https://example.feishu.cn/docx/example")
+        self.assertEqual(result["status"], "ok")
+        self.assertEqual(bridge.call_count, 2)
+        self.assertEqual(bridge.call_args.args[0], "feishu_local_auth.ts")
+        self.assertEqual(bridge.call_args.kwargs["timeout"], 90)
+        sleep.assert_called_once_with(5)
+
+    def test_auth_preflight_does_not_retry_permission_errors(self):
+        fail = subprocess.CompletedProcess([], 1, '', '{"message":"Request failed with status code 403"}')
+        with patch.object(publish_to_feishu, "_run_node_bridge", return_value=fail) as bridge, patch.object(
+            publish_to_feishu.time, "sleep"
+        ) as sleep:
+            with self.assertRaisesRegex(RuntimeError, "403"):
+                publish_to_feishu.check_local_auth("https://example.feishu.cn/docx/example")
+        self.assertEqual(bridge.call_count, 1)
+        sleep.assert_not_called()
+
+    def test_auth_preflight_timeouts_have_a_retry_limit(self):
+        with patch.object(publish_to_feishu, "_run_node_bridge", side_effect=subprocess.TimeoutExpired("node", 90)) as bridge, patch.object(
+            publish_to_feishu.time, "sleep"
+        ) as sleep:
+            with self.assertRaises(subprocess.TimeoutExpired):
+                publish_to_feishu.check_local_auth("https://example.feishu.cn/docx/example")
+        self.assertEqual(bridge.call_count, 3)
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [5, 10])
+
     def tearDown(self):
         os.environ.pop("ARXIV_DAILY_FEISHU_MCP_ROOT", None)
 

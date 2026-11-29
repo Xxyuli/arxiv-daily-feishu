@@ -105,9 +105,11 @@ def execute_run(request: RunRequest) -> Path | None:
     prompt_path = Path(__file__).resolve().parents[1] / "references" / "default_prompt.md"
     print("Querying arXiv candidates...", flush=True)
     topic, date_range, papers = query_papers(request)
-    if date_range.mode == "today_visible" and not request.include_processed:
+    candidate_count = len(papers)
+    if not request.include_processed:
         historical_ids = collect_historical_arxiv_ids(Path(request.output_root))
         papers = [paper for paper in papers if normalize_arxiv_id(paper.arxiv_id) not in historical_ids]
+        print(f"History check: {candidate_count} matched, {candidate_count - len(papers)} already processed, {len(papers)} new.", flush=True)
     if not papers:
         return None
     print(f"Matched {len(papers)} paper(s).", flush=True)
@@ -136,7 +138,12 @@ def execute_run(request: RunRequest) -> Path | None:
     run_dir = Path(request.output_root) / run_id
     work_dir = run_dir / "papers"
     manifest = init_manifest(request, topic, date_range, run_id)
+    if date_range.mode != "today_visible":
+        manifest.title = f"历史补抓 {date_range.start} 至 {date_range.end}"
+        manifest.feishu["target_title"] = manifest.title
     manifest.papers = papers
+    manifest.stats["matched_before_dedup"] = candidate_count
+    manifest.stats["already_processed"] = candidate_count - len(papers)
     manifest.stats["total_papers"] = len(papers)
     manifest.stats["grouped_dates"] = len({paper.published_date for paper in papers})
     manifest.status = "queried"

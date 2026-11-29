@@ -68,17 +68,6 @@ def fetch_today_visible_candidates(categories: list[str]) -> list[dict]:
     return candidates
 
 
-def fetch_rss_candidates_for_range(categories: list[str], date_range: DateRange) -> list[dict]:
-    start_boundary = datetime.strptime(date_range.start, "%Y-%m-%d").date()
-    end_boundary = datetime.strptime(date_range.end, "%Y-%m-%d").date()
-    candidates: list[dict] = []
-    for candidate in fetch_today_visible_candidates(categories):
-        published = _extract_published_date(candidate["entry"])
-        if start_boundary <= published <= end_boundary:
-            candidates.append(candidate)
-    return candidates
-
-
 def fetch_candidates(categories: list[str], date_range: DateRange) -> list[dict]:
     start_boundary = datetime.strptime(date_range.start, "%Y-%m-%d").date()
     end_boundary = datetime.strptime(date_range.end, "%Y-%m-%d").date()
@@ -86,11 +75,13 @@ def fetch_candidates(categories: list[str], date_range: DateRange) -> list[dict]
     session = requests.Session()
     last_request_at: float | None = None
     category_query = _build_category_query(categories)
+    date_query = f"submittedDate:[{start_boundary:%Y%m%d}0000 TO {end_boundary:%Y%m%d}2359]"
+    seen_ids: set[str] = set()
 
     start = 0
     while True:
         params = {
-            "search_query": category_query,
+            "search_query": f"({category_query}) AND {date_query}",
             "sortBy": "submittedDate",
             "sortOrder": "descending",
             "start": start,
@@ -98,15 +89,23 @@ def fetch_candidates(categories: list[str], date_range: DateRange) -> list[dict]
         }
         response, last_request_at = _request_feed_page(session, params, last_request_at)
         feed = feedparser.parse(response.text)
+        if feed.version != "atom10" or feed.get("bozo"):
+            raise RuntimeError("arXiv history response is not a valid Atom feed")
+        total = int(feed.feed["opensearch_totalresults"])
+        if int(feed.feed["opensearch_startindex"]) != start:
+            raise RuntimeError("arXiv history returned the wrong page; refusing an incomplete backfill")
         entries = list(feed.entries)
         if not entries:
+            if start < total:
+                raise RuntimeError("arXiv history ended before all results were received")
             break
 
-        page_has_recent_entry = False
         for entry in entries:
+            arxiv_id = _extract_arxiv_id(entry)
+            if arxiv_id in seen_ids:
+                raise RuntimeError("arXiv history repeated a paper across pages; retry the query")
+            seen_ids.add(arxiv_id)
             published = _extract_published_date(entry)
-            if published >= start_boundary:
-                page_has_recent_entry = True
             if not (start_boundary <= published <= end_boundary):
                 continue
             candidates.append(
@@ -116,9 +115,10 @@ def fetch_candidates(categories: list[str], date_range: DateRange) -> list[dict]
                 }
             )
 
-        if len(entries) < PAGE_SIZE or not page_has_recent_entry:
+        start += len(entries)
+        print(f"arXiv history {date_range.start}..{date_range.end}: {start}/{total} records fetched", flush=True)
+        if start >= total:
             break
-        start += PAGE_SIZE
 
     return candidates
 
@@ -230,12 +230,8 @@ def query_papers(request: RunRequest) -> tuple[TopicSpec, DateRange, list[PaperR
     if date_range.mode == "today_visible":
         candidates = fetch_today_visible_candidates(request.categories)
     else:
-        try:
-            candidates = fetch_candidates(request.categories, date_range)
-        except requests.HTTPError as exc:
-            if getattr(exc.response, "status_code", None) != 429:
-                raise
-            candidates = fetch_rss_candidates_for_range(request.categories, date_range)
+        # A current RSS feed cannot prove coverage of a historical date range.
+        candidates = fetch_candidates(request.categories, date_range)
 
     dedup: dict[str, PaperRecord] = {}
     for candidate in candidates:

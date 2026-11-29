@@ -36,7 +36,8 @@ def render_markdown(manifest: RunManifest) -> str:
         "",
     ]
     for paper in manifest.papers:
-        lines.append(f"- [{paper.title}](https://arxiv.org/abs/{paper.arxiv_id})")
+        date_prefix = f"{paper.published_date} · " if manifest.date_range.mode != "today_visible" else ""
+        lines.append(f"- {date_prefix}[{paper.title}](https://arxiv.org/abs/{paper.arxiv_id})")
 
     lines.extend(["", "## 逐篇分析", ""])
     counter = 1
@@ -123,7 +124,10 @@ def _render_list_only_feishu_payload(manifest: RunManifest) -> dict:
             "style": "heading_2",
             "text": {"content": "📋 论文清单", "link": None},
         },
-        {"tag": "bullet_list", "items": [_paper_list_item(paper) for paper in manifest.papers]},
+        {"tag": "bullet_list", "items": [
+            _paper_list_item(paper, include_date=manifest.date_range.mode != "today_visible")
+            for paper in manifest.papers
+        ]},
     ]
     return {"title": build_report_title(manifest), "content": content}
 
@@ -137,14 +141,14 @@ def save_rendered_outputs(manifest: RunManifest, output_dir: Path) -> dict[str, 
     return {"report_markdown": str(markdown_path), "feishu_payload": str(payload_path)}
 
 
-def _paper_list_item(paper: PaperRecord) -> dict:
+def _paper_list_item(paper: PaperRecord, *, include_date: bool = False) -> dict:
     return {
         "tag": "list_item",
         "children": [
             {
                 "tag": "text",
                 "text": {
-                    "content": paper.title,
+                    "content": f"{paper.published_date} · {paper.title}" if include_date else paper.title,
                     "link": {"url": f"https://arxiv.org/abs/{paper.arxiv_id}"},
                 },
             }

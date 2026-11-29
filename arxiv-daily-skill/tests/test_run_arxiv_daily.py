@@ -15,6 +15,35 @@ import run_arxiv_daily
 
 
 class RunArxivDailyTests(unittest.TestCase):
+    def test_history_backfill_excludes_partial_overlap_and_marks_date_range(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            request = RunRequest(
+                feishu_doc_url="https://example.feishu.cn/docx/example", topic_raw=None,
+                date=None, last_n_days=10, max_papers=None, categories=["cs.CV"],
+                default_keywords=["vla"], output_root=temp_dir, list_only=True,
+            )
+            papers = [PaperRecord(
+                arxiv_id=paper_id, title="Paper", authors=[], abstract="VLA", categories=["cs.CV"],
+                published_date="2026-11-21", score=1.0,
+            ) for paper_id in ["2611.00001v2", "2611.00002v1"]]
+            old = Path(temp_dir) / "previous" / "manifest.json"
+            old.parent.mkdir()
+            old.write_text(json.dumps({"status":"completed", "papers":[{"arxiv_id":"2611.00001v1"}]}))
+            topic = TopicSpec(raw=None, keywords=["vla"], slug="vla")
+            dates = DateRange(mode="last_n_days", start="2026-11-20", end="2026-11-29")
+            with patch.object(run_arxiv_daily, "query_papers", return_value=(topic, dates, papers)), patch.object(
+                run_arxiv_daily, "can_auto_publish", return_value=False
+            ), patch.object(run_arxiv_daily, "publish_via_local_bridge", return_value={"ok":True}) as publish:
+                run_dir = run_arxiv_daily.execute_run(request)
+                manifest = json.loads((run_dir / "manifest.json").read_text())
+                self.assertEqual([p["arxiv_id"] for p in manifest["papers"]], ["2611.00002v1"])
+                self.assertEqual(manifest["stats"]["already_processed"], 1)
+                self.assertEqual(manifest["title"], "历史补抓 2026-11-20 至 2026-11-29")
+                payload = json.loads((run_dir / "feishu_payload.json").read_text())
+                self.assertEqual(payload["content"][-1]["items"][0]["children"][0]["text"]["content"], "2026-11-21 · Paper")
+                self.assertIsNone(run_arxiv_daily.execute_run(request))
+                self.assertEqual(publish.call_count, 1)
+
     def test_failed_feishu_write_is_not_completed_or_deduplicated(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             request = RunRequest(
