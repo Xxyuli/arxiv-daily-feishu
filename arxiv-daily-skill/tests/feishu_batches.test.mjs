@@ -1,4 +1,9 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { spawnSync } from 'node:child_process';
 import { appendBlockBatches, filterPublishedPapers, paperIdsInBlocks } from '../scripts/feishu_local_publish.ts';
 
 const input = Array.from({ length: 130 }, (_, index) => ({ text: `block ${index}` }));
@@ -41,4 +46,30 @@ assert.deepEqual(remaining.missing, ['2611.23456']);
 assert.equal(remaining.content[1].items.length, 1);
 assert.deepEqual([...paperIdsInBlocks(remaining.content)], ['2611.23456']);
 assert.deepEqual(filterPublishedPapers(content, content).content, []);
+const root = fs.mkdtempSync(path.join(os.tmpdir(), 'feishu-inspect-test-'));
+try {
+  fs.mkdirSync(path.join(root, 'src/services'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'src/services/feishuApiService.ts'), `
+    export class FeishuApiService {
+      static getInstance() { setInterval(() => {}, 1000); return new FeishuApiService(); }
+      async getDocumentInfo() { return { _type: 'document', document: { document_id: 'test-doc' } }; }
+      async getDocumentBlocks() { return [{ block_id: 'test-doc', children: [] }]; }
+      async createDocumentBlocks() { throw new Error('Inspection must not write'); }
+    }
+  `);
+  const payload = path.join(root, 'payload.json');
+  const result = path.join(root, 'result.json');
+  fs.writeFileSync(payload, JSON.stringify({ title: 'Audit', content }));
+  const child = spawnSync(process.execPath, ['--import', 'tsx',
+    fileURLToPath(new URL('../scripts/feishu_local_publish.ts', import.meta.url)),
+    '--feishu-root', root, '--payload', payload, '--source-doc-url', 'https://example.feishu.cn/docx/test-doc',
+    '--title', 'Audit', '--result-path', result, '--list-only', '1', '--inspect-only', '1',
+  ], { cwd: fileURLToPath(new URL('../../Feishu-MCP/', import.meta.url)), timeout: 5000, encoding: 'utf8' });
+  assert.equal(child.status, 0, child.error?.message || child.stderr);
+  const audit = JSON.parse(fs.readFileSync(result, 'utf8'));
+  assert.equal(audit.missing_papers, 2);
+  assert.equal(audit.inspect_only, true);
+} finally {
+  fs.rmSync(root, { recursive: true, force: true });
+}
 console.log('Publication tests passed: 130 blocks batched, lost-response retry uses one token, document deduplication.');

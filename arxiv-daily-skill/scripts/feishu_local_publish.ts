@@ -296,7 +296,7 @@ async function main(): Promise<void> {
       missing_papers: papers?.missing.length, missing_ids: papers?.missing };
     fs.writeFileSync(resultPath, JSON.stringify(audit, null, 2), 'utf8');
     console.log(JSON.stringify(audit));
-    return;
+    process.exit(0);
   }
 
   async function flushPending(): Promise<void> {
