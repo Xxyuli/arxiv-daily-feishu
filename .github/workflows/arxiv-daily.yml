@@ -3,6 +3,10 @@ name: arxiv-daily
 on:
   workflow_dispatch:
     inputs:
+      inspect_run_id:
+        description: Read-only Feishu inspection for an existing run ID (skips publishing)
+        required: false
+        default: ""
       max_papers:
         description: Optional max papers override
         required: false
@@ -98,6 +102,7 @@ jobs:
           cd Feishu-MCP
           node --import tsx ../arxiv-daily-skill/tests/feishu_local_publish.test.mjs
           node --import tsx ../arxiv-daily-skill/tests/feishu_token_retry.test.mjs
+          node --import tsx ../arxiv-daily-skill/tests/feishu_batches.test.mjs
 
       - name: Prepare automation-state workspace
         env:
@@ -140,7 +145,14 @@ jobs:
           print("Feishu document access: OK")
           PY
 
+      - name: Inspect Feishu publication
+        if: inputs.inspect_run_id != ''
+        env:
+          INSPECT_RUN_ID: ${{ inputs.inspect_run_id }}
+        run: python arxiv-daily-skill/scripts/inspect_feishu.py
+
       - name: Run arxiv-daily
+        if: inputs.inspect_run_id == ''
         env:
           MAX_PAPERS: ${{ inputs.max_papers }}
           LAST_N_DAYS: ${{ inputs.last_n_days }}

@@ -111,14 +111,14 @@ export class FeishuBlockService extends FeishuBaseApiService {
    * @param index 起始插入位置的索引，默认 0
    * @returns 创建结果，包含各新块的 block_id 等信息
    */
-  public async createDocumentBlocks(documentId: string, parentBlockId: string, blockContents: any[], index: number = 0): Promise<any> {
+  public async createDocumentBlocks(documentId: string, parentBlockId: string, blockContents: any[], index: number = 0, clientToken?: string): Promise<any> {
     try {
       const normalizedDocId = ParamUtils.processDocumentId(documentId);
       const endpoint = `/docx/v1/documents/${normalizedDocId}/blocks/${parentBlockId}/children?document_revision_id=-1`;
       Logger.debug(`准备请求API端点: ${endpoint}`);
       const payload = { children: blockContents, index };
       Logger.debug(`请求数据: ${JSON.stringify(payload, null, 2)}`);
-      return await this.post(endpoint, payload);
+      return await this.post(endpoint + (clientToken ? `&client_token=${encodeURIComponent(clientToken)}` : ''), payload);
     } catch (error) {
       this.handleApiError(error, '批量创建文档块失败');
       return null;

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { randomUUID } from 'node:crypto';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -78,7 +79,7 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function withRetry<T>(fn: () => Promise<T>): Promise<T> {
+async function withRetry<T>(fn: () => Promise<T>, retryTransient = false, sleepFn = sleep): Promise<T> {
   let lastError: unknown;
   for (let attempt = 1; attempt <= 4; attempt += 1) {
     try {
@@ -86,13 +87,48 @@ async function withRetry<T>(fn: () => Promise<T>): Promise<T> {
     } catch (error) {
       lastError = error;
       const message = String((error as any)?.err || (error as any)?.message || error);
-      if (!message.includes('429') || attempt === 4) {
+      const status = Number((error as any)?.status || (error as any)?.response?.status);
+      const transient = (status >= 500 && status < 600)
+        || /(?:status code |错误码: )5\d\d|ECONNRESET|ETIMEDOUT|socket hang up/i.test(message);
+      if (!(message.includes('429') || status === 429 || (retryTransient && transient)) || attempt === 4) {
         throw error;
       }
-      await sleep(800 * attempt);
+      await sleepFn(800 * attempt);
     }
   }
   throw lastError;
+}
+
+export function paperIdsInBlocks(blocks: unknown): Set<string> {
+  return new Set([...JSON.stringify(blocks).matchAll(/https?:\/\/(?:www\.)?arxiv\.org\/abs\/(\d{4}\.\d{4,5})(?:v\d+)?/g)].map(match => match[1]));
+}
+
+export function filterPublishedPapers(content: PayloadBlock[], existingBlocks: unknown) {
+  const existing = paperIdsInBlocks(existingBlocks);
+  const requested = paperIdsInBlocks(content);
+  const missing = [...requested].filter(id => !existing.has(id));
+  const filtered = content.map(item => item.tag !== 'bullet_list' ? item : {
+    ...item,
+    items: (item.items || []).filter((entry: unknown) => ![...paperIdsInBlocks(entry)].some(id => existing.has(id))),
+  });
+  return { content: missing.length ? filtered : [], requested: [...requested], missing,
+    alreadyPresent: requested.size - missing.length };
+}
+
+export async function appendBlockBatches(api: any, documentId: string, blocks: any[], index: number, sleepFn = sleep): Promise<number> {
+  for (let offset = 0; offset < blocks.length; offset += 20) {
+    const batch = blocks.slice(offset, offset + 20);
+    const clientToken = randomUUID();
+    const result = await withRetry(
+      () => api.createDocumentBlocks(documentId, documentId, batch, index, clientToken), true, sleepFn,
+    ) as any;
+    if (!Array.isArray(result?.children) || result.children.length !== batch.length) {
+      throw new Error('Feishu append did not confirm every block; inspect document before retrying');
+    }
+    index += batch.length;
+    await sleepFn(500);
+  }
+  return index;
 }
 
 function normalizeSourceDocUrl(sourceDocUrl: string, documentId: string): string {
@@ -156,6 +192,8 @@ async function main(): Promise<void> {
   const resultPath = path.resolve(args['result-path']);
   const sourceDocUrl = args['source-doc-url'];
   const title = args.title;
+  const listOnly = args['list-only'] === '1';
+  const inspectOnly = args['inspect-only'] === '1';
 
   process.env.NODE_ENV = process.env.NODE_ENV || 'cli';
   process.chdir(feishuRoot);
@@ -202,7 +240,7 @@ async function main(): Promise<void> {
     return [];
   }
 
-  const sourceInfo = await withRetry(() => api.getDocumentInfo(sourceDocUrl, sourceDocUrl.includes('/wiki/') ? 'wiki' : undefined));
+  const sourceInfo = await withRetry(() => api.getDocumentInfo(sourceDocUrl, sourceDocUrl.includes('/wiki/') ? 'wiki' : undefined), true);
   let documentId: string;
   let resultUrl: string;
   let resultTitle: string;
@@ -241,22 +279,33 @@ async function main(): Promise<void> {
 
   let index = 0;
   let pending: any[] = [];
-  const existingBlocks = await withRetry(() => api.getDocumentBlocks(documentId));
+  const existingBlocks = await withRetry(() => api.getDocumentBlocks(documentId), true);
   const rootBlock = Array.isArray(existingBlocks)
     ? existingBlocks.find((block: any) => String(block?.block_id || '') === documentId)
     : null;
-  index = Array.isArray(rootBlock?.children) ? rootBlock.children.length : 0;
+  if (!Array.isArray(rootBlock?.children)) {
+    throw new Error('Feishu document root was not returned; refusing to append without inspecting existing content');
+  }
+  index = rootBlock.children.length;
   const startIndex = index;
+  const papers = listOnly ? filterPublishedPapers(appendContent, existingBlocks) : null;
+  if (papers) appendContent = papers.content;
+  if (inspectOnly) {
+    const audit = { inspect_only: true, block_count: existingBlocks.length, root_children: startIndex,
+      requested_papers: papers?.requested.length, already_present: papers?.alreadyPresent,
+      missing_papers: papers?.missing.length, missing_ids: papers?.missing };
+    fs.writeFileSync(resultPath, JSON.stringify(audit, null, 2), 'utf8');
+    console.log(JSON.stringify(audit));
+    return;
+  }
 
   async function flushPending(): Promise<void> {
     if (pending.length === 0) {
       return;
     }
     const blocks = pending;
+    index = await appendBlockBatches(api, documentId, blocks, index);
     pending = [];
-    await withRetry(() => api.createDocumentBlocks(documentId, documentId, blocks, index));
-    index += blocks.length;
-    await sleep(500);
   }
 
   for (const item of appendContent) {
@@ -292,7 +341,11 @@ async function main(): Promise<void> {
   }
 
   await flushPending();
-  const blocks = await withRetry(() => api.getDocumentBlocks(documentId));
+  const blocks = await withRetry(() => api.getDocumentBlocks(documentId), true);
+  const verified = paperIdsInBlocks(blocks);
+  if (papers && papers.requested.some(id => !verified.has(id))) {
+    throw new Error('Feishu verification found missing paper links after append');
+  }
   const result = {
     ok: true,
     source_doc_url: sourceDocUrl,
@@ -301,6 +354,9 @@ async function main(): Promise<void> {
     url: resultUrl,
     block_count: Array.isArray(blocks) ? blocks.length : null,
     appended_from_index: startIndex,
+    verified_paper_count: papers?.requested.length,
+    already_present_papers: papers?.alreadyPresent,
+    newly_appended_papers: papers?.missing.length,
     ...sourceContext,
   };
 

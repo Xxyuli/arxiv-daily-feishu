@@ -27,6 +27,11 @@ compute. The Stock Observer runner is separate.
   A separate read-only Feishu access check runs even when no papers match.
 - Failed Feishu writes now fail the job and save `publish_failed`, rather than
   incorrectly entering the completed-paper history.
+- List-only publication also reads the document's existing arXiv links before
+  writing. Already present IDs (including other versions) are excluded; an entirely
+  present list produces no new heading. Requests contain at most 20 blocks.
+  Each batch has a `client_token` retained across transient retries, and all
+  requested paper links are read back before publication is marked complete.
 
 The default RSS workflow sees the current feed, not a complete historical archive.
 Restarting it does not automatically recover every paper missed during the outage.
@@ -37,6 +42,9 @@ Use the existing `last_n_days` workflow input (inclusive, ending today):
 
 ```bash
 gh workflow run arxiv-daily.yml --repo Xxyuli/arxiv-daily-feishu --ref main -f last_n_days=11
+
+# Read-only comparison of a saved run against the actual document:
+gh workflow run arxiv-daily.yml --repo Xxyuli/arxiv-daily-feishu --ref main -f inspect_run_id=20261129_175614
 ```
 
 Historical queries use the official Atom API's `submittedDate` filter in UTC,
@@ -51,6 +59,12 @@ range title and each link is labelled with its first submission date. These date
 differ from RSS announcement dates; use an overlapping start date and let the
 history remove duplicates. Old-paper revisions whose first submission predates
 the range are outside this query's coverage.
+
+Inspection skips querying and publishing, saves `feishu_inspect_result.json`
+alongside the selected manifest, and reports present/missing paper counts.
+After an uncertain write, inspect first. A subsequent list-only rerun checks
+document links again so it can complete the remaining papers without resending
+ones already present.
 
 ## Installed services
 

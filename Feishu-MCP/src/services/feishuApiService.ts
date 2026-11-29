@@ -147,8 +147,8 @@ export class FeishuApiService {
    * 在指定父块下批量创建多个子块
    * @see FeishuBlockService.createDocumentBlocks
    */
-  public async createDocumentBlocks(documentId: string, parentBlockId: string, blockContents: any[], index: number = 0): Promise<any> {
-    return this.blockService.createDocumentBlocks(documentId, parentBlockId, blockContents, index);
+  public async createDocumentBlocks(documentId: string, parentBlockId: string, blockContents: any[], index: number = 0, clientToken?: string): Promise<any> {
+    return this.blockService.createDocumentBlocks(documentId, parentBlockId, blockContents, index, clientToken);
   }
 
   /**

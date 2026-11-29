@@ -199,6 +199,8 @@ def publish_via_local_bridge(manifest: RunManifest, payload_path: Path, output_d
         manifest.title,
         "--result-path",
         str(result_path),
+        "--list-only",
+        "1" if manifest.request.list_only else "0",
         ],
     )
 
