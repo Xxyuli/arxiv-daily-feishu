@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "daily_failure_run": 46213757893,
+  "daily_recovery_run": 46249347615,
+  "backfill_run": 46250660067,
+  "manifest_run_id": "20261129_181206",
+  "range": {
+    "start": "2026-11-19",
+    "end": "2026-11-29",
+    "mode": "last_n_days"
+  },
+  "matched": 136,
+  "history_excluded": 10,
+  "published": 126,
+  "verified_papers": 126,
+  "existing_in_document_before_publish": 0,
+  "document_blocks_before": 1355,
+  "document_blocks_after": 1484,
+  "by_submission_date_utc": {
+    "2026-11-19": 23,
+    "2026-11-20": 15,
+    "2026-11-21": 9,
+    "2026-11-22": 11,
+    "2026-11-23": 27,
+    "2026-11-24": 22,
+    "2026-11-25": 19
+  },
+  "rss_check": [
+    {
+      "category": "cs.CV",
+      "http": 200,
+      "format": "rss20",
+      "entries": 0,
+      "date": "Sun, 29 Nov 2026 05:00:00 +0000",
+      "parse_error": false
+    },
+    {
+      "category": "cs.AI",
+      "http": 200,
+      "format": "rss20",
+      "entries": 0,
+      "date": "Sun, 29 Nov 2026 05:00:00 +0000",
+      "parse_error": false
+    },
+    {
+      "category": "cs.LG",
+      "http": 200,
+      "format": "rss20",
+      "entries": 0,
+      "date": "Sun, 29 Nov 2026 05:00:00 +0000",
+      "parse_error": false
+    },
+    {
+      "category": "cs.CL",
+      "http": 200,
+      "format": "rss20",
+      "entries": 0,
+      "date": "Sun, 29 Nov 2026 05:00:00 +0000",
+      "parse_error": false
+    },
+    {
+      "category": "cs.RO",
+      "http": 200,
+      "format": "rss20",
+      "entries": 0,
+      "date": "Sun, 29 Nov 2026 05:00:02 +0000",
+      "parse_error": false
+    }
+  ],
+  "independent_inspection_run": 46251261366,
+  "independent_inspection": {
+    "inspect_only": true,
+    "block_count": 1484,
+    "root_children": 1483,
+    "requested_papers": 126,
+    "already_present": 126,
+    "missing_papers": 0,
+    "missing_ids": []
+  },
+  "failure_stage": "Verify Feishu document access",
+  "failure_reason": "HTTP 502 while acquiring a Feishu tenant token",
+  "repairs": [
+    "Bounded transient auth and read retries",
+    "Guarded recovery at 10:30 and 11:30 Asia/Shanghai",
+    "Complete historical pagination and paper-ID history deduplication",
+    "20-block batches with a stable client_token per retry",
+    "Read document links before writing and verify all requested links afterwards"
+  ]
+}
