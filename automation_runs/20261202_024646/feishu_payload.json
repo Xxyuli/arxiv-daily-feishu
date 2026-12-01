@@ -1,0 +1,155 @@
+{
+  "title": "2026-12-02",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.37948v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.35981v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.37854v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.37025v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.36784v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Value-Guided Adaptive Action Chunking for Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2605.10044v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.37799v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Boundary Fragility in Chunked Robot Manipulation and Post-Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.35684v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.37129v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
