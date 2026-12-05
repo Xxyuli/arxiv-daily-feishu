@@ -1,0 +1,239 @@
+{
+  "title": "2026-12-05",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.06308v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.06007v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.06133v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05733v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05789v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05317v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.04896v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05699v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05720v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CMU-Drive: Cooperative Multi-agent Unified Driving with Reasoning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.07621v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Scaling Neural Network Verification with Distributed $\\alpha\\beta$-CROWN",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.06067v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05666v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05412v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05836v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.04466v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
