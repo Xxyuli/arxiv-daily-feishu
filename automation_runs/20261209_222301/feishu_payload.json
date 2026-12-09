@@ -1,0 +1,435 @@
+{
+  "title": "2026-12-09",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13645v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12009v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12304v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11964v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Transferring Vision-Language-Action Models to Industry Applications: Architectures, Performance, and Challenges",
+                "link": {
+                  "url": "https://arxiv.org/abs/2509.23121v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13120v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12911v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12066v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13296v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12633v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12919v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Structured Experience Distillation for VLA Self-Improvement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12927v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12567v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13613v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.05273v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12606v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13474v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13580v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhysGuide: Steering Robotic Actions through Active Physical Perception",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13239v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13404v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12375v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12818v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.35507v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13611v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12116v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13192v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11989v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.12668v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13258v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
