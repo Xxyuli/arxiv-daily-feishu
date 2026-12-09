@@ -1,0 +1,799 @@
+{
+  "title": "2026-12-09",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09814v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10381v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09378v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09598v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08621v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10401v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09185v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08770v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11135v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Between Policy and Controller: Post-Training Position Correction for a Frozen VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09961v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08651v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08215v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08445v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.41246v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LIRA: Local Cross-Layer Information Routing for Vision-Language-Action Decoding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2608.07596v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08956v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09076v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08624v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.41235v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10297v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10340v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10434v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09116v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08595v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11112v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.06252v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10306v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09925v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08887v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10500v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08581v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11385v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09684v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10228v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11564v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11498v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LAGEN: Are Vision-Language Agents Latency Aware?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08038v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10030v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08663v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10458v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10080v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Residual Ordered Action Tokenization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.00919v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective",
+                "link": {
+                  "url": "https://arxiv.org/abs/2511.11478v4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10470v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09980v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.08606v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09158v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10240v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11628v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09138v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.02290v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.10940v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.01632v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.09653v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.11015v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
