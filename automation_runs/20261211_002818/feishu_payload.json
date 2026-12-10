@@ -1,0 +1,211 @@
+{
+  "title": "2026-12-11",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14495v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14342v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14355v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14388v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.15210v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14886v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13899v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14378v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Dynamics-Supervised Continuous Action Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14443v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14069v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.13815v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14646v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14607v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
