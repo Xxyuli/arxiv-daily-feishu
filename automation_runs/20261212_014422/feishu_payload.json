@@ -1,0 +1,351 @@
+{
+  "title": "2026-12-12",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.17024v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.15996v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16444v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16438v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Language2Drive: Do Vision-Language-Action Models Really Follow the Instructions in Autonomous Driving?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.16634v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16918v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.15873v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.17206v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16123v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16706v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16278v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16143v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.05650v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16461v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Embodied AI with Foundation Models for Mobile Service Robots: A Systematic Review",
+                "link": {
+                  "url": "https://arxiv.org/abs/2505.20503v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.14455v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "FoosBench: A Real-Robot Adversarial Benchmark",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.15836v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From Single-Stage to Long-Horizon: Completion-Aware VLAs for Sequential Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2509.14138v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Real-Time VLAs with World Model Foresight",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.17132v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16579v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.17072v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.16633v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.17172v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
