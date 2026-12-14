@@ -1,0 +1,85 @@
+{
+  "title": "2026-12-15",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness",
+                "link": {
+                  "url": "https://arxiv.org/abs/2603.07904v4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.19034v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Beyond Task Success in Language-Conditioned Robotics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.18169v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.18668v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
