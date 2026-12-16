@@ -1,0 +1,217 @@
+{
+  "run_id": "20261216_211514",
+  "title": "2026-12-16",
+  "request": {
+    "feishu_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "topic_raw": null,
+    "date": null,
+    "last_n_days": null,
+    "max_papers": null,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "cs.RO"
+    ],
+    "default_keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "output_root": "/home/lxy45/Workspace/.arxiv-runner/_work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs",
+    "auto_open_auth_browser": false,
+    "include_processed": false,
+    "skip_zotero": false,
+    "list_only": true
+  },
+  "topic": {
+    "raw": null,
+    "keywords": [
+      "vision language action model",
+      "vision-language-action",
+      "vla"
+    ],
+    "slug": "vision-language-action-model-vision-language-action-vla"
+  },
+  "date_range": {
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "mode": "today_visible"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2612.24820v1",
+      "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+      "authors": [
+        "Guiyi Wu, Zhuzi Cheng, Siyuan Xu"
+      ],
+      "abstract": "arXiv:2612.24820v1 Announce Type: cross Abstract: Early failure detection for frozen vision-language-action (VLA) policies remains a key challenge for enabling timely intervention by upper-level robot-use agents (RUAs), as existing monitors rely on monotonic accumulation or time-varying conformal bands that drift or destabilize across unseen tasks. In contrast, sequential change-point detection naturally accumulates sustained anomalies while resetting after transient false scares. Motivated by this, we propose ReSET (Resetting Sequential Evidence Testing), a lightweight causal monitor that tracks ordered action-chunk evolution using only binary episode-level supervision. ReSET trains a three-branch relative sequence model with a length-normalized terminal objective and supermartingale regularization, and deploys the self-resetting Shiryaev-Roberts recursion with a constant threshold from inner leave-one-task-out calibration. Experiments across seven cohorts spanning three VLAs and three benchmarks show that one ReSET model per fold outperforms strong monitoring baselines in timeliness and stability, while triggering timely RUA takeover that substantially improves closed-loop recovery on alarmed episodes.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-12-16",
+      "score": 6.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2612.24257v1",
+      "title": "Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings",
+      "authors": [
+        "Tim Yu, Lin Xuhan, Senhua Zhu, Siyuan Nong, Pengcheng Yu"
+      ],
+      "abstract": "arXiv:2612.24257v1 Announce Type: cross Abstract: Explicit visual subgoal conditioning improves multi-stage vision-language-action (VLA) manipulation over global language alone, yet retrieving or generating goal images at deployment adds latency, causes stage-switch encoding spikes, and degrades under layout drift. Inspired by biological sensorimotor control, we pair top-down prefrontal stage framing with internalized predictive coding so skilled action proceeds without online goal templates. Across 24 simulated RoboMemArena tasks (seed 42, paired evaluation), we test how closely goal-free internalized foresight approaches calibrated visual-subgoal ceilings on $\\pi_{0.5}$. From global-only $\\pi_{0.5}$ (Pure, 18.75% on the 480-case subset; 19.25% historical baseline), zero-parameter stage prompt structuring (Stage-Text) lifts goal-free execution to 34.12% ($N=2,400$). Keeping the PaliGemma prefix strictly goal-free ($B=[V,T]$), we append 16 block-causal prospective queries ($B\\to F\\to A$, Foresight-JEPA) trained only to forecast offline $t+10$ frozen V-JEPA 2-AC latents via a decoder discarded at rollout. Over 2,400 matched starts, goal-free Foresight-JEPA reaches 39.29% terminal success (63.96% stage completion), beating Stage-Text by +5.17 pp ([+3.25, +7.08], 17/2/5 tasks; +7.71 pp on 1,440 same-device starts) and static-image foresight (Foresight-SigLIP, 34.96%) by +4.33 pp ([+2.46, +6.17]), at 54.44 ms (18.37 Hz) with zero query overhead. Auditing four oracle-goal controls (RGB, RGB-L2, Pooled, Full) exposes a ~190x token-norm confound (197.92 vs. 1.06): per-token $\\ell_2$ divisive normalization (RGB-L2) alone captures +9.58 pp to reach 41.83%, while pooling (42.04%) and visible-goal autoencoding (Full, 42.88%, +1.04 pp) add no reliable gain. Against RGB-L2, Foresight-JEPA retains 93.9% of terminal success (-2.54 pp overall; -2.15 pp same-device), runs 10.9% faster, and eliminates the 73.57 ms stage-change spike.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published_date": "2026-12-16",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2612.23741v1",
+      "title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+      "authors": [
+        "Yongxin Zhang, Xiaodong Ma, Shuai Song, Yipeng Liu, Zihao Zhan, Songyan Guo, Yongji Fu, Yuhao Wang, Cai Liang, Jie Lai, Peng Sun"
+      ],
+      "abstract": "arXiv:2612.23741v1 Announce Type: cross Abstract: We present Lumo-2-PT (PT stands for post-training), a vision-language-action (VLA) policy that follows fine-grained manipulation instructions one movement at a time. A human can specify the gripper, object and destination for the next movement in fine-grained natural language, e.g., \"Use the left gripper to place the held black can on the right side of the middle layer of the black storage rack.\" Moreover, a large language model (LLM) planner can use the same interface to direct the robot over a longer task. Post-training a VLA to follow such instructions reliably is challenging. Fine-tuning on pooled demonstrations can improve one skill while a previously learned grasp gets forgotten. To address these difficulties, we use verbs and verb phrases as action-type labels for individual movements in 356 hours of teleoperated demonstrations on the Astribot S1. A bandit adjusts the sampling probability of each of 15 action-types based on its validation loss. Compared with fixed sampling, the bandit lowers validation loss both on average and for most individual action-types. We apply this post-training recipe to Lumo-2 and $\\pi_{0.5}$ on the same dataset to obtain Lumo-2-PT and $\\pi_{0.5}$-SFT, respectively. Both on the physical Astribot S1 and in simulation, Lumo-2-PT achieves a higher overall success rate than pretrained Lumo-2 in following fine-grained instructions. On the physical robot, Lumo-2-PT also outperforms $\\pi_{0.5}$-SFT on both individual commands and human-written command sequences. We further demonstrate that Lumo-2-PT can serve as the execution policy for an LLM planner on a long-horizon shelving task. Given a high-level goal, GPT-6.1 Sol plans a sequence of object transfers, and Lumo-2-PT executes the fine-grained instructions for each transfer.",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "published_date": "2026-12-16",
+      "score": 3.0,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    },
+    {
+      "arxiv_id": "2612.24283v1",
+      "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+      "authors": [
+        "Wanfang Yang, Zechen Bai, Weiming Han, Zijian Zhang, Rui Yan, Fuwei Zhang, Min Li, Alex Jinpeng Wang"
+      ],
+      "abstract": "arXiv:2612.24283v1 Announce Type: new Abstract: Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about when and why events occur. Despite this shared dependency, multimodal large language models (MLLMs), world models, and vision-language-action systems (VLAs) have historically been evaluated in isolation, with no unified framework for exposing their common limitations in temporal reasoning and event progression understanding. We introduce Orderbench, which identifies temporal ordering as a natural intersection across these model families and enables task-aligned evaluation under a shared event-centric data foundation. Orderbench adapts this foundation to each model family's strengths: frame ranking for MLLMs, task progress estimation for VLAs, and future-frame prediction for world models. The resulting benchmark contains 4,000 event sequences spanning the Daily Life and Robot domains. Extensive experiments show that even advanced models struggle substantially: in the two ordering-based protocols, the best performance remains below 40% accuracy, with gaps of approximately 10-20 percentage points between daily and robotic scenarios. We further investigate training-free contextual and reasoning strategies, together with supervised fine-tuning. The results show that structured context and explicit relational reasoning yield modest gains, while supervised adaptation more clearly improves complete-sequence recovery. We believe Orderbench will support future research on temporally robust and causally aware world models and embodied AI systems.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published_date": "2026-12-16",
+      "score": 1.5,
+      "pdf_path": null,
+      "full_text": null,
+      "image_type": "none",
+      "image_path": null,
+      "image_caption": null,
+      "result_image_type": "none",
+      "result_image_path": null,
+      "result_image_caption": null,
+      "zotero_item_key": null,
+      "zotero_attachment_key": null,
+      "analysis": null,
+      "status": {
+        "pdf": "skipped",
+        "assets": "skipped",
+        "zotero": "skipped",
+        "analysis": "skipped",
+        "feishu": "ok"
+      },
+      "errors": []
+    }
+  ],
+  "stats": {
+    "total_papers": 4,
+    "grouped_dates": 1,
+    "images_found": 0,
+    "analysis_failed": 0,
+    "matched_before_dedup": 5,
+    "already_processed": 1,
+    "run_overview": "本次共收录 4 篇论文。"
+  },
+  "feishu": {
+    "source_doc_url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "target_doc_id": null,
+    "target_title": "2026-12-16",
+    "publish_ready": true,
+    "ok": true,
+    "title": "Arxiv-paper-list",
+    "document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "url": "https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "block_count": 1743,
+    "appended_from_index": 1735,
+    "verified_paper_count": 4,
+    "already_present_papers": 0,
+    "newly_appended_papers": 4,
+    "source_node_token": "GHnkwEYhGiVM60kd6nxcKfpDnKc",
+    "source_space_id": "7532825061615927324",
+    "source_document_id": "TeUvdOdcAo8zJcxL97ocxYlonQe",
+    "publish_mode": "append_to_wiki_document",
+    "bridge_stdout": "{\"ok\":true,\"source_doc_url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"title\":\"Arxiv-paper-list\",\"document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"url\":\"https://qcnl6d35gduv.feishu.cn/wiki/GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"block_count\":1743,\"appended_from_index\":1735,\"verified_paper_count\":4,\"already_present_papers\":0,\"newly_appended_papers\":4,\"source_node_token\":\"GHnkwEYhGiVM60kd6nxcKfpDnKc\",\"source_space_id\":\"7532825061615927324\",\"source_document_id\":\"TeUvdOdcAo8zJcxL97ocxYlonQe\",\"publish_mode\":\"append_to_wiki_document\"}"
+  },
+  "zotero": {
+    "root_collection": "arxiv-daily",
+    "run_collection": null,
+    "skipped": true
+  },
+  "outputs": {
+    "report_markdown": "/home/lxy45/Workspace/.arxiv-runner/_work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261216_211514/report.md",
+    "feishu_payload": "/home/lxy45/Workspace/.arxiv-runner/_work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261216_211514/feishu_payload.json",
+    "publish_plan": "/home/lxy45/Workspace/.arxiv-runner/_work/arxiv-daily-feishu/arxiv-daily-feishu/automation-state/automation_runs/20261216_211514/publish_plan.json"
+  },
+  "errors": [],
+  "status": "completed"
+}
