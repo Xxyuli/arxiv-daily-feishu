@@ -1,0 +1,127 @@
+{
+  "title": "2026-12-17",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.23105v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Few Minutes of Robot Motion Make Location Words Usable for a VLA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.23524v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.24470v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.24279v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.24999v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.23995v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.15277v2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
