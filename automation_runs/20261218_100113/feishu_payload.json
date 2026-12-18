@@ -1,0 +1,225 @@
+{
+  "title": "2026-12-18",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.25745v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.25945v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "SAMBAR: Selective Anchoring via Method of Multipliers for Balanced Knowledge Acquisition and Retention in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.32108v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.26742v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.25949v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.26459v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EffectVLA: Grounding Action Representations through Effect Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.25986v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.19892v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.26675v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.25825v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.24688v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2602.10093v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.25782v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.26856v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
