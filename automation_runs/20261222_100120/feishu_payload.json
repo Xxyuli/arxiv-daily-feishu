@@ -1,0 +1,169 @@
+{
+  "title": "2026-12-22",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30380v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.41170v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30083v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30211v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30271v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "EventVLA: Where Actions Meet the World",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.29910v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Harnessing Frontier Models for Closed-Loop Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30158v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Hyper-Dynamic Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.29536v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.29585v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RoLT: Robot Learning with Text",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30082v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
