@@ -1,0 +1,701 @@
+{
+  "title": "2026-12-23",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context",
+                "link": {
+                  "url": "https://arxiv.org/abs/2510.04246v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33332v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32655v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.31680v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MatVLA: Material Knowledge to Action in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33271v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34418v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34336v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35168v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Empowering Vision-Language-Action Models to Respond to Visual Evidence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2601.16667v4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals",
+                "link": {
+                  "url": "https://arxiv.org/abs/2611.41679v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32650v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35065v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34118v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32977v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33472v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Observing and Steering Affordance in VLA Hidden States for Spatial Robustness",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35018v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PLATO: A Unified World-State Representation for VLA Perception and Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34276v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PRISM: Precision Forcing for Generalist Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2610.14704v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32184v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32937v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34230v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35054v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "AfterImage: Object-Grounded Attention for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34384v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33305v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Boosting Compositional Generalization in VLAs with World Understanding from JEPA",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33834v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35237v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.31971v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35193v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32128v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Instruction Following or Behavior Selection? An Empirical Study of $\\pi_{0.5}$ on LIBERO",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32277v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33969v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33253v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34830v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "RCVLA: 4D Radar-Grounded Semantic Reasoning and Trajectory Arbitration for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.32681v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34257v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34207v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Taming Generative Control Policies for Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2607.10369v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.30564v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.33811v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WeaveMem: Scalable Streaming Memory with Interval Dynamics",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34096v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.34519v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32213v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.35138v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32223v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MagicSim: A Path to Infinite Data for Embodied AI",
+                "link": {
+                  "url": "https://arxiv.org/abs/2606.17511v3"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32280v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32028v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.32770v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
