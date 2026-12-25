@@ -1,0 +1,57 @@
+{
+  "title": "2026-12-25",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37610v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.38580v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
