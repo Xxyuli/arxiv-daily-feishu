@@ -1,0 +1,113 @@
+{
+  "title": "2026-12-27",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41035v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41454v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Brain-Conditioned Action Policies for Neural Motor Decoding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2609.34561v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40796v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41273v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.39999v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
