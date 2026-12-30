@@ -1,0 +1,43 @@
+{
+  "title": "2026-12-30",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43281v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
