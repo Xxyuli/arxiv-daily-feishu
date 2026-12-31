@@ -14,6 +14,10 @@ compute. The Stock Observer runner is separate.
 - The dispatcher skips queued/running jobs. Workflow concurrency serializes jobs;
   successful historical paper IDs in `automation-state` prevent repeat publication.
 - A dispatch/network failure is retried after 5 minutes, at most 3 starts per hour.
+- Daily RSS requests use a 60-second timeout and a 5-second pause between categories.
+  Disconnects, incomplete feeds, HTTP 429 and server errors retry only the affected
+  category, up to 4 attempts total. The job stops before publication if any feed
+  still fails. Logs show the category, retry reason and number of entries read.
 - Feishu tenant token requests retry transient HTTP 429/5xx and connection errors
   up to 3 attempts, with a 20-second request timeout. Read-only document access
   checks retry transient failures up to 3 attempts, with a 90-second bridge timeout.

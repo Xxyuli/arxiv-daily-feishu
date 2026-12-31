@@ -6,6 +6,8 @@ import time
 from collections import OrderedDict
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
+from http.client import IncompleteRead, RemoteDisconnected
+from io import BytesIO
 
 import feedparser
 import requests
@@ -56,16 +58,41 @@ def resolve_date_range(date: str | None, last_n_days: int | None, now: datetime)
 
 def fetch_today_visible_candidates(categories: list[str]) -> list[dict]:
     candidates: list[dict] = []
-    for category in list(OrderedDict.fromkeys(categories)):
-        feed = feedparser.parse(ARXIV_RSS_URL_TEMPLATE.format(category=category))
-        for entry in getattr(feed, "entries", []):
-            candidates.append(
-                {
-                    "category": category,
-                    "entry": entry,
-                }
-            )
+    with requests.Session() as session:
+        for index, category in enumerate(dict.fromkeys(categories)):
+            if index:
+                time.sleep(ARXIV_MIN_INTERVAL_SECONDS)
+            entries = _fetch_rss_entries(session, category)
+            print(f"arXiv RSS {category}: {len(entries)} entries", flush=True)
+            candidates.extend({"category": category, "entry": entry} for entry in entries)
     return candidates
+
+
+def _fetch_rss_entries(session: Session, category: str) -> list[dict]:
+    url = ARXIV_RSS_URL_TEMPLATE.format(category=category)
+    headers = _build_request_headers("application/rss+xml, application/xml")
+    for attempt in range(1, ARXIV_MAX_ATTEMPTS + 1):
+        delay = ARXIV_MIN_INTERVAL_SECONDS * attempt
+        try:
+            response = session.get(url, headers=headers, timeout=ARXIV_TIMEOUT_SECONDS)
+        except (requests.RequestException, RemoteDisconnected, IncompleteRead) as exc:
+            reason = type(exc).__name__
+        else:
+            if response.status_code == 429 or 500 <= response.status_code < 600:
+                reason = f"HTTP {response.status_code}"
+                delay = _compute_retry_delay(response, attempt)
+            else:
+                response.raise_for_status()
+                # feedparser can return partial entries even when the XML is truncated.
+                feed = feedparser.parse(BytesIO(response.content))
+                if feed.get("version", "").startswith("rss") and feed.feed and not feed.bozo:
+                    return feed.entries
+                reason = "invalid or incomplete RSS"
+
+        if attempt == ARXIV_MAX_ATTEMPTS:
+            raise RuntimeError(f"arXiv RSS {category} failed after {attempt} attempts: {reason}")
+        print(f"arXiv RSS {category} attempt {attempt} failed ({reason}), retrying in {delay:g}s", flush=True)
+        time.sleep(delay)
 
 
 def fetch_candidates(categories: list[str], date_range: DateRange) -> list[dict]:
@@ -165,14 +192,14 @@ def _request_feed_page(
     raise RuntimeError("arXiv request retries exhausted")
 
 
-def _build_request_headers() -> dict[str, str]:
+def _build_request_headers(accept: str = "application/atom+xml") -> dict[str, str]:
     contact_email = (os.getenv("ARXIV_DAILY_CONTACT_EMAIL") or "").strip()
     user_agent = "arxiv-daily/1.0"
     if contact_email:
         user_agent = f"{user_agent} ({contact_email})"
     return {
         "User-Agent": user_agent,
-        "Accept": "application/atom+xml",
+        "Accept": accept,
     }
 
 

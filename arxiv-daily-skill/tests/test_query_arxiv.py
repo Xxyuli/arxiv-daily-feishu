@@ -15,7 +15,9 @@ import config_loader
 from run_arxiv_daily import build_request
 from models import DateRange
 from query_arxiv import (
+    ARXIV_MAX_ATTEMPTS,
     ARXIV_MIN_INTERVAL_SECONDS,
+    ARXIV_TIMEOUT_SECONDS,
     _build_category_query,
     _extract_announce_type,
     _extract_published_date,
@@ -165,16 +167,6 @@ class ArxivRequestTests(unittest.TestCase):
         with mock.patch("query_arxiv._request_feed_page", side_effect=responses):
             with self.assertRaisesRegex(RuntimeError, "repeated"):
                 fetch_candidates(["cs.CV"], dates)
-
-    def test_fetch_today_visible_candidates_reads_each_category_feed(self):
-        feeds = {
-            "https://export.arxiv.org/rss/cs.CV": SimpleNamespace(entries=[SimpleNamespace(title="cv")]),
-            "https://export.arxiv.org/rss/cs.AI": SimpleNamespace(entries=[SimpleNamespace(title="ai")]),
-        }
-        with mock.patch("query_arxiv.feedparser.parse", side_effect=lambda url: feeds[url]):
-            candidates = fetch_today_visible_candidates(["cs.CV", "cs.AI", "cs.CV"])
-        self.assertEqual(len(candidates), 2)
-        self.assertEqual([candidate["category"] for candidate in candidates], ["cs.CV", "cs.AI"])
 
     def test_build_category_query_joins_unique_categories(self):
         query = _build_category_query(["cs.CV", "cs.AI", "cs.CV"])
@@ -329,6 +321,82 @@ class ArxivRequestTests(unittest.TestCase):
     def test_extract_announce_type_from_summary(self):
         entry = SimpleNamespace(summary="arXiv:2603.12345v1 Announce Type: replace-cross  Abstract: ...")
         self.assertEqual(_extract_announce_type(entry), "replace-cross")
+
+
+@mock.patch("query_arxiv.time.sleep")
+@mock.patch("query_arxiv.requests.Session.get")
+class DailyRssTests(unittest.TestCase):
+    @staticmethod
+    def response(body=b"", status=200, **headers):
+        response = requests.Response()
+        response.status_code = status
+        response._content = body
+        response.headers.update(headers)
+        return response
+
+    @staticmethod
+    def feed(title=None):
+        item = f"<item><title>{title}</title></item>" if title else ""
+        return f'<rss version="2.0"><channel><title>arXiv</title>{item}</channel></rss>'.encode()
+
+    def test_disconnect_and_short_read_retry_only_the_failed_category(self, get, sleep):
+        get.side_effect = [
+            self.response(self.feed("cv")),
+            requests.ConnectionError("Remote end closed connection without response"),
+            requests.exceptions.ChunkedEncodingError("IncompleteRead"),
+            self.response(self.feed("ai")),
+        ]
+        candidates = fetch_today_visible_candidates(["cs.CV", "cs.AI", "cs.CV"])
+        self.assertEqual(
+            [(c["category"], c["entry"].title) for c in candidates],
+            [("cs.CV", "cv"), ("cs.AI", "ai")],
+        )
+        self.assertEqual(
+            [call.args[0] for call in get.call_args_list],
+            [f"https://export.arxiv.org/rss/{cat}" for cat in ("cs.CV", "cs.AI", "cs.AI", "cs.AI")],
+        )
+        self.assertEqual(get.call_args.kwargs["timeout"], ARXIV_TIMEOUT_SECONDS)
+        self.assertIn("application/rss+xml", get.call_args.kwargs["headers"]["Accept"])
+        self.assertEqual(sleep.call_args_list, [mock.call(ARXIV_MIN_INTERVAL_SECONDS * n) for n in (1, 1, 2)])
+
+    def test_rate_limit_and_server_error_retry_then_valid_empty_feed_succeeds(self, get, sleep):
+        get.side_effect = [
+            self.response(status=429, **{"Retry-After": "23"}),
+            self.response(status=503),
+            self.response(self.feed()),
+        ]
+        self.assertEqual(fetch_today_visible_candidates(["cs.RO"]), [])
+        self.assertEqual(sleep.call_args_list, [mock.call(23), mock.call(2 * ARXIV_MIN_INTERVAL_SECONDS)])
+
+    def test_truncated_feed_with_partial_entries_and_html_are_discarded(self, get, sleep):
+        get.side_effect = [
+            self.response(self.feed("partial").split(b"</channel>")[0]),
+            self.response(b"<html>Bad Gateway</html>"),
+            self.response(self.feed("complete")),
+        ]
+        candidates = fetch_today_visible_candidates(["cs.LG"])
+        self.assertEqual([c["entry"].title for c in candidates], ["complete"])
+
+    def test_failure_after_valid_category_does_not_return_a_partial_list(self, get, sleep):
+        get.side_effect = [self.response(self.feed("cv"))] + [requests.Timeout()] * ARXIV_MAX_ATTEMPTS
+        with self.assertRaisesRegex(RuntimeError, rf"cs.CL failed after {ARXIV_MAX_ATTEMPTS} attempts: Timeout"):
+            fetch_today_visible_candidates(["cs.CV", "cs.CL"])
+        self.assertEqual(get.call_count, 1 + ARXIV_MAX_ATTEMPTS)
+        self.assertEqual(sleep.call_count, ARXIV_MAX_ATTEMPTS)
+
+    def test_empty_response_is_not_an_empty_feed(self, get, sleep):
+        get.return_value = self.response()
+        with self.assertRaisesRegex(RuntimeError, "cs.AI.*invalid or incomplete RSS"):
+            fetch_today_visible_candidates(["cs.AI"])
+        self.assertEqual(get.call_count, ARXIV_MAX_ATTEMPTS)
+        self.assertEqual(sleep.call_count, ARXIV_MAX_ATTEMPTS - 1)
+
+    def test_permanent_http_error_is_not_retried(self, get, sleep):
+        get.return_value = self.response(status=404)
+        with self.assertRaises(requests.HTTPError):
+            fetch_today_visible_candidates(["cs.CV"])
+        get.assert_called_once()
+        sleep.assert_not_called()
 
 
 if __name__ == "__main__":
