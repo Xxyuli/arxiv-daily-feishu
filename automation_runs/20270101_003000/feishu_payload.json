@@ -1,0 +1,1261 @@
+{
+  "title": "历史补抓 2026-12-22 至 2027-01-01",
+  "content": [
+    {
+      "tag": "header",
+      "style": "title_1",
+      "text": {
+        "content": "📚 arXiv 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "divider"
+    },
+    {
+      "tag": "heading",
+      "style": "heading_2",
+      "text": {
+        "content": "📋 论文清单",
+        "link": null
+      }
+    },
+    {
+      "tag": "bullet_list",
+      "items": [
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-25 · TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42222v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.48262v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.38437v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Alignment-Keyed Replay: Retrieving by Execution Phase to Specialize Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36454v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37227v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36206v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36153v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40558v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-25 · Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41990v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42555v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44319v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46521v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46774v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · When and How to Apply Visual Instructions for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46896v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46477v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.39048v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46243v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37085v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36440v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40587v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40282v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-25 · Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41960v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-27 · FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43532v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-27 · From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43411v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44403v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44465v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.45130v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44350v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46019v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.45830v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.45862v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.48217v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.47872v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.47505v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Knowing Is Not Doing: Reducing the Knowing-Doing Gap of Driving VLAs with Attention-Guided Distillation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36909v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Ordered Action Transport for Generative Robot Policies",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37738v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36361v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-25 · From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41997v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-27 · PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43639v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Deixis: Following Counterfactual Robot Instructions through Two Points",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46275v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.47436v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · Why does $π_0$ forget to speak? Model stitching locates different captioning failures in $π_0$ and $π_{0.5}$",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.47722v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37219v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36166v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · Parallelizing Flows for One-Pass Action Generation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37079v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · PER: Learning Active Perception for Bimanual Manipulation via Role and Viewpoint Prediction",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37531v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.37657v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.38396v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43201v2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.38688v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.38559v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-23 · Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40013v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40976v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · GRAM: Geometric Relational Action Model for Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40603v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41128v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40741v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40948v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40330v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-25 · DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.41909v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-25 · EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42242v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42549v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42946v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43021v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · Narua-0: An Agentic-Native Model for Embodied Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42510v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42774v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42533v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-27 · Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.43096v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.45040v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · Failure-Driven Flywheel",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46009v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44595v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · Paidex: Dense Interaction Caption is All You Need",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44304v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.45377v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46224v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46016v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.45925v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.47340v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · Interject: Measuring the Value of Interrupting a Robot Policy",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.48327v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.47917v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-30 · When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.48454v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36576v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36753v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-22 · HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.36163v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-24 · Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.40608v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-26 · FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.42822v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44705v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-28 · RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.44596v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · RegICL: In-Context Robot Learning with Region-Level Retrieval",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46574v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "tag": "list_item",
+          "children": [
+            {
+              "tag": "text",
+              "text": {
+                "content": "2026-12-29 · TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+                "link": {
+                  "url": "https://arxiv.org/abs/2612.46047v1"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
